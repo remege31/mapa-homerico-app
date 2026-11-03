@@ -1,0 +1,105 @@
+{
+  "id": "mileto_caria",
+  "name": "Mileto de Caria",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 37.5292,
+  "lng": 27.2775,
+  "pleiades_id": "599799",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de los carios en la costa de Asia Menor, junto al Meandro; aliada de Troya. Distinta de la Mileto cretense. Identificación firme.",
+  "altitude": "Costa jónico-caria",
+  "climate": "Mediterráneo; junto al Meandro.",
+  "resources": [
+    "Puertos",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Plaza de los carios, aliados de Troya, en el extremo sur del frente asiático.",
+  "otherInhabitants": [
+    {
+      "id": "carios",
+      "name": "Carios",
+      "description": "Pueblo de bárbaro lenguaje asentado en Mileto y el valle del Meandro.",
+      "group": "pueblo aliado"
+    },
+    {
+      "id": "aliados-nastes",
+      "name": "Aliados de Nastes",
+      "description": "El contingente cario mandado por Nastes y Anfímaco.",
+      "group": "aliados troyanos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "carios-mileto",
+      "title": "Los carios de Mileto",
+      "date": "época heroica",
+      "description": "Los carios, dueños de Mileto y del Meandro, siguen a Nastes y Anfímaco a la guerra de Troya.",
+      "references": [
+        "Ilíada, 2.867"
+      ],
+      "keyCharacters": [
+        "nastes",
+        "anfimaco"
+      ]
+    },
+    {
+      "id": "caudillo-vanidoso",
+      "title": "El caudillo vanidoso",
+      "date": "época heroica",
+      "description": "Anfímaco marcha a la guerra cubierto de oro como una doncella, y muere a manos de Aquiles.",
+      "references": [
+        "Ilíada, 2.872"
+      ],
+      "keyCharacters": [
+        "anfimaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "nastes",
+      "name": "Nastes",
+      "role": "caudillo cario",
+      "period": "all",
+      "description": "Jefe de los carios de Mileto, aliados de Troya.",
+      "references": [
+        "Ilíada, 2.867"
+      ],
+      "route": []
+    },
+    {
+      "id": "anfimaco",
+      "name": "Anfímaco",
+      "role": "caudillo cario",
+      "period": "all",
+      "description": "Marcha a la guerra ataviado de oro; su vanidad no lo salva de Aquiles.",
+      "references": [
+        "Ilíada, 2.872"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El confín del frente: los carios de lengua extraña combaten en el ala más lejana de Troya.",
+    "presentGroups": [
+      "Carios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de los carios junto al Meandro (Mileto de Caria), distinta de la homónima cretense; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.867",
+      "quote": "Los que ocupaban la ciudad de Mileto, el frondoso Ptiro, las orillas del Meandro y las altas cumbres de Micale tenían por caudillos a Nastes y Anfímaco",
+      "translator": "Segalá",
+      "epithet": "los carios de bárbaro lenguaje"
+    }
+  ]
+}

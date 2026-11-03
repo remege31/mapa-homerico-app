@@ -1,0 +1,106 @@
+{
+  "id": "eubea",
+  "name": "Eubea",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 38.53,
+  "lng": 23.87,
+  "pleiades_id": "540775",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Gran isla alargada frente a la costa oriental de Grecia; patria de los belicosos abantes. Identificación firme con la actual Eubea.",
+  "altitude": "Isla montañosa",
+  "climate": "Egeo occidental; estrecho del Euripo.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado",
+    "Vides"
+  ],
+  "strategicImportance": "Isla vecina del continente que aporta cuarenta naves; escala en la ruta de los regresos aqueos.",
+  "otherInhabitants": [
+    {
+      "id": "abantes",
+      "name": "Abantes",
+      "description": "Guerreros de larga cabellera, ansiosos de combate cuerpo a cuerpo.",
+      "group": "pueblo"
+    },
+    {
+      "id": "ciudades-eubea",
+      "name": "Ciudades de Eubea",
+      "description": "Calcis, Eretria, Histiea y las demás plazas de la isla.",
+      "group": "ciudades"
+    }
+  ],
+  "stories": [
+    {
+      "id": "abantes-eubea",
+      "title": "Los abantes de Eubea",
+      "date": "época heroica",
+      "description": "Los abantes de Calcis, Eretria y otras ciudades envían cuarenta naves bajo Elefénor.",
+      "references": [
+        "Ilíada, 2.536"
+      ],
+      "keyCharacters": [
+        "elefenor"
+      ]
+    },
+    {
+      "id": "escala-regreso",
+      "title": "La escala del regreso",
+      "date": "época heroica",
+      "description": "Los nostoi aqueos pasan frente a Eubea; allí arriba Néstor en su vuelta.",
+      "references": [
+        "Odisea, 3.174"
+      ],
+      "keyCharacters": [
+        "elefenor"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "elefenor",
+      "name": "Elefénor",
+      "role": "caudillo de los abantes",
+      "period": "all",
+      "description": "Jefe de los eubeos ante Troya; cae pronto en la batalla.",
+      "references": [
+        "Ilíada, 2.540"
+      ],
+      "route": []
+    },
+    {
+      "id": "abantes-col",
+      "name": "Abantes",
+      "role": "guerreros de Eubea",
+      "period": "all",
+      "description": "Pueblo aguerrido de larga melena, diestro en la lucha con lanza.",
+      "references": [
+        "Ilíada, 2.542"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Los vecinos del Euripo: isla belicosa y paso obligado de los regresos.",
+    "presentGroups": [
+      "Abantes"
+    ],
+    "themes": []
+  },
+  "notes": "Gran isla frente a la costa oriental de Grecia (actual Eubea); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.536",
+      "quote": "Los abantes de Eubea, que residían en Calcis, Eretria, Histiea en uvas abundosa",
+      "translator": "Segalá",
+      "epithet": "los abantes"
+    }
+  ]
+}

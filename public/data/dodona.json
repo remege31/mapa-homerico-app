@@ -1,0 +1,106 @@
+{
+  "id": "dodona",
+  "name": "Dodona",
+  "type": "place",
+  "pinType": "lugar_sagrado",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.546,
+  "lng": 20.788,
+  "pleiades_id": "530843",
+  "weight": 2,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Santuario de Zeus en el Epiro, el oráculo más antiguo de Grecia; el dios respondía por el susurro de una encina sagrada. Identificación firme.",
+  "altitude": 630,
+  "climate": "De montaña; Epiro interior.",
+  "resources": [
+    "Oráculo",
+    "Encina sagrada"
+  ],
+  "strategicImportance": "Oráculo de Zeus, el más antiguo de Grecia, consultado por héroes de ambos poemas.",
+  "otherInhabitants": [
+    {
+      "id": "selos",
+      "name": "Selos",
+      "description": "Sacerdotes de Zeus en Dodona, que no se lavan los pies y duermen en el suelo.",
+      "group": "sacerdocio"
+    },
+    {
+      "id": "peregrinos-dodona",
+      "name": "Peregrinos del oráculo",
+      "description": "Quienes acuden a Dodona a consultar la voluntad de Zeus.",
+      "group": "fieles"
+    }
+  ],
+  "stories": [
+    {
+      "id": "plegaria-aquiles",
+      "title": "La plegaria de Aquiles",
+      "date": "época heroica",
+      "description": "Aquiles invoca a Zeus de Dodona, servido por los selos, al enviar a Patroclo al combate.",
+      "references": [
+        "Ilíada, 16.233"
+      ],
+      "keyCharacters": [
+        "zeus",
+        "selos-col"
+      ]
+    },
+    {
+      "id": "oraculo-encina",
+      "title": "El oráculo de la encina",
+      "date": "época heroica",
+      "description": "Según la Odisea, Odiseo habría ido a Dodona a conocer la voluntad de Zeus por su alta encina.",
+      "references": [
+        "Odisea, 14.327"
+      ],
+      "keyCharacters": [
+        "zeus"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "role": "dios oracular de Dodona",
+      "period": "all",
+      "description": "Desde su encina del Epiro dicta a los hombres su voluntad.",
+      "references": [
+        "Ilíada, 16.233"
+      ],
+      "route": []
+    },
+    {
+      "id": "selos-col",
+      "name": "Selos",
+      "role": "sacerdotes de Zeus",
+      "period": "all",
+      "description": "Intérpretes del oráculo de Dodona, austeros y descalzos.",
+      "references": [
+        "Ilíada, 16.234"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El oráculo más antiguo: en Dodona, Zeus habla por el rumor de una encina.",
+    "presentGroups": [
+      "Selos"
+    ],
+    "themes": []
+  },
+  "notes": "Santuario de Zeus en el Epiro, el oráculo más antiguo de Grecia; el dios respondía por el susurro de una encina. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "16.233",
+      "quote": "¡Júpiter soberano, Dodoneo, Pelásgico, que vives lejos y reinas en Dodona, de frío invierno, donde moran los selos, tus intérpretes, que no se lavan los pies y duermen en el suelo!",
+      "translator": "Segalá",
+      "epithet": "Zeus de Dodona"
+    }
+  ]
+}

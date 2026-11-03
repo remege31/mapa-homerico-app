@@ -1,0 +1,131 @@
+{
+  "id": "cnosos",
+  "name": "Cnosos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 35.298,
+  "lng": 25.163,
+  "pleiades_id": "589872",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Principal ciudad de Creta, reino de Idomeneo; sede legendaria del rey Minos. Identificación firme con Cnosos, junto a la actual Heraclión.",
+  "altitude": 85,
+  "climate": "Mediterráneo; fértil isla.",
+  "resources": [
+    "Cereal",
+    "Ganado",
+    "Bronce"
+  ],
+  "strategicImportance": "Capital de la Creta de las cien ciudades, que envía un fuerte contingente a Troya bajo Idomeneo.",
+  "otherInhabitants": [
+    {
+      "id": "cretenses",
+      "name": "Cretenses",
+      "description": "Habitantes de la isla de las cien ciudades, hábiles marinos y arqueros.",
+      "group": "pueblo cretense"
+    },
+    {
+      "id": "casa-minos",
+      "name": "Casa de Minos",
+      "description": "El linaje del legendario rey y legislador de Cnosos.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-idomeneo",
+      "title": "El contingente de Idomeneo",
+      "date": "época heroica",
+      "description": "Creta, con sus cien ciudades encabezadas por Cnosos, envía ochenta naves a Troya bajo Idomeneo.",
+      "references": [
+        "Ilíada, 2.645",
+        "Ilíada, 2.649"
+      ],
+      "keyCharacters": [
+        "idomeneo"
+      ]
+    },
+    {
+      "id": "coartada-odiseo",
+      "title": "La coartada cretense",
+      "date": "época heroica",
+      "description": "Disfrazado, Odiseo se inventa un pasado como noble cretense de la casa de Minos, en sus relatos falsos.",
+      "references": [
+        "Odisea, 19.178"
+      ],
+      "keyCharacters": [
+        "minos",
+        "odiseo-disfrazado"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "idomeneo",
+      "name": "Idomeneo",
+      "role": "rey de Creta",
+      "period": "all",
+      "description": "Caudillo cretense, nieto de Minos; de los mejores lanceros aqueos ante Troya.",
+      "references": [
+        "Ilíada, 2.645"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "cnosos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minos",
+      "name": "Minos",
+      "role": "rey legendario de Cnosos",
+      "period": "all",
+      "description": "Legislador y juez, figura fundacional del poder cretense en el mito.",
+      "references": [
+        "Odisea, 19.178"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo-disfrazado",
+      "name": "Odiseo",
+      "role": "rey de Ítaca (de incógnito)",
+      "period": "all",
+      "description": "En Ítaca, se hace pasar por cretense de Cnosos para ocultar su identidad.",
+      "references": [
+        "Odisea, 19.172"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El prestigio cretense: Cnosos aporta a la epopeya el eco de un poder marítimo antiguo y legendario.",
+    "presentGroups": [
+      "Cretenses"
+    ],
+    "themes": []
+  },
+  "notes": "Principal ciudad de Creta (junto a Heraclión); sede legendaria de Minos. Identificación firme; el laberinto es tradición legendaria.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.646",
+      "quote": "Los que vivían en Cnoso, Gortina amurallada, Licto, Mileto, blanca Licasto, Festo y Ritio, ciudades populosas",
+      "translator": "Segalá",
+      "epithet": "reino de Idomeneo"
+    }
+  ]
+}

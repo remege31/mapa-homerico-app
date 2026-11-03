@@ -1,0 +1,107 @@
+{
+  "id": "lirneso",
+  "name": "Lirneso",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.5082,
+  "lng": 27.082,
+  "pleiades_id": "550703",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de la Tróade saqueada por Aquiles, patria de Briseida. Se sitúa cerca del golfo Adramiteno, sin emplazamiento seguro.",
+  "altitude": "Costa de la Tróade",
+  "climate": "Egeo; llano costero.",
+  "resources": [
+    "Tierras de labor",
+    "Botín"
+  ],
+  "strategicImportance": "De su saqueo sale Briseida, cuya confiscación por Agamenón desata la cólera de Aquiles y la trama de la Ilíada.",
+  "otherInhabitants": [
+    {
+      "id": "lirnesios",
+      "name": "Habitantes de Lirneso",
+      "description": "Pobladores de la ciudad arrasada por Aquiles en sus campañas por la Tróade.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "cautivas-lirneso",
+      "name": "Cautivas del saqueo",
+      "description": "Mujeres de Lirneso repartidas como botín, entre ellas Briseida.",
+      "group": "cautivas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "saqueo-lirneso",
+      "title": "El saqueo de Lirneso",
+      "date": "época heroica",
+      "description": "Aquiles destruye Lirneso y toma cautiva a Briseida, futuro origen de su disputa con Agamenón.",
+      "references": [
+        "Ilíada, 2.690",
+        "Ilíada, 19.60"
+      ],
+      "keyCharacters": [
+        "aquiles",
+        "briseida"
+      ]
+    },
+    {
+      "id": "botin-disputado",
+      "title": "El botín disputado",
+      "date": "época heroica",
+      "description": "Briseida, arrebatada de Lirneso, se convierte en la causa inmediata de la cólera de Aquiles.",
+      "references": [
+        "Ilíada, 1.184"
+      ],
+      "keyCharacters": [
+        "briseida",
+        "aquiles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "caudillo mirmidón",
+      "period": "all",
+      "description": "Arrasa Lirneso y gana a Briseida, luego confiscada por Agamenón.",
+      "references": [
+        "Ilíada, 2.690"
+      ],
+      "route": []
+    },
+    {
+      "id": "briseida",
+      "name": "Briseida",
+      "role": "cautiva de Lirneso",
+      "period": "all",
+      "description": "Su pérdida a manos de Agamenón desencadena la cólera que abre la Ilíada.",
+      "references": [
+        "Ilíada, 1.184"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La chispa lejana: una ciudad saqueada de la Tróade encierra el origen del conflicto central del poema.",
+    "presentGroups": [
+      "Habitantes de Lirneso"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de la Tróade saqueada por Aquiles, patria de Briseida; cerca del golfo Adramiteno, sin emplazamiento seguro.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.690",
+      "quote": "a la cual hiciera cautiva en Lirneso, cuando después de grandes fatigas destruyó esta ciudad",
+      "translator": "Segalá",
+      "epithet": "saqueada por Aquiles"
+    }
+  ]
+}

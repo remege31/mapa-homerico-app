@@ -1,0 +1,120 @@
+{
+  "id": "pilos",
+  "name": "Pilos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 36.9521,
+  "lng": 21.6599,
+  "pleiades_id": "570640",
+  "weight": 5,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Reino de Néstor, en la costa occidental del Peloponeso. Su emplazamiento se discute; se favorece la Pilos mesenia (bahía de Navarino), con el 'palacio de Néstor' micénico.",
+  "altitude": "Costa y colinas",
+  "climate": "Mediterráneo; playas amplias.",
+  "resources": [
+    "Ganado",
+    "Puertos"
+  ],
+  "strategicImportance": "Corte del más anciano y sabio de los aqueos; primera etapa de Telémaco en busca de noticias de su padre.",
+  "otherInhabitants": [
+    {
+      "id": "pilios",
+      "name": "Pilios",
+      "description": "Súbditos de Néstor, reunidos en la playa para el gran sacrificio a Poseidón.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-nestor",
+      "name": "Casa de Néstor",
+      "description": "La familia del anciano rey, que hospeda a Telémaco con generosidad.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "telemaco-nestor",
+      "title": "Telémaco ante Néstor",
+      "date": "época heroica",
+      "description": "Telémaco llega a Pilos y encuentra a Néstor durante un sacrificio a Poseidón en la orilla.",
+      "references": [
+        "Odisea, 3.4",
+        "Odisea, 3.31"
+      ],
+      "keyCharacters": [
+        "nestor",
+        "telemaco"
+      ]
+    },
+    {
+      "id": "relato-regresos",
+      "title": "El relato de los regresos",
+      "date": "época heroica",
+      "description": "Néstor cuenta a Telémaco los nostoi de los héroes tras Troya y lo envía a Esparta.",
+      "references": [
+        "Odisea, 3.103"
+      ],
+      "keyCharacters": [
+        "nestor",
+        "telemaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "nestor",
+      "name": "Néstor",
+      "role": "rey de Pilos",
+      "period": "all",
+      "description": "El más anciano y elocuente de los aqueos; consejero venerado que hospeda a Telémaco.",
+      "references": [
+        "Odisea, 3.68"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "pilos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "telemaco",
+      "name": "Telémaco",
+      "role": "hijo de Odiseo",
+      "period": "all",
+      "description": "Emprende su viaje de madurez buscando la suerte de su padre.",
+      "references": [
+        "Odisea, 3.14"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La memoria de los mayores: en Pilos, el saber del anciano guía al hijo que busca a su padre.",
+    "presentGroups": [
+      "Pilios"
+    ],
+    "themes": []
+  },
+  "notes": "Reino de Néstor. Su emplazamiento se discute entre la Pilos mesenia (bahía de Navarino, con palacio micénico) y otras candidatas; se favorece Mesenia.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "3.4",
+      "quote": "Pilos, la bien construída ciudad de Neleo",
+      "translator": "Segalá",
+      "epithet": "reino de Néstor"
+    }
+  ]
+}

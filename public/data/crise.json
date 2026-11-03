@@ -1,0 +1,119 @@
+{
+  "id": "crise",
+  "name": "Crise",
+  "type": "place",
+  "pinType": "lugar_sagrado",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 39.5213,
+  "lng": 26.0829,
+  "pleiades_id": "550500",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Pequeña ciudad de la Tróade con santuario de Apolo, patria de Crises y de Criseida; suele situarse en la costa frente a Ténedos. Identificación tradicional.",
+  "altitude": "Costa de la Tróade",
+  "climate": "Egeo; costa vecina de Troya.",
+  "resources": [
+    "Santuario de Apolo",
+    "Puerto"
+  ],
+  "strategicImportance": "Origen de la cólera que abre la Ilíada: la afrenta al sacerdote de Apolo, natural de Crise, desata la peste y la disputa entre Agamenón y Aquiles.",
+  "otherInhabitants": [
+    {
+      "id": "crisenses",
+      "name": "Habitantes de Crise",
+      "description": "Pobladores de la ciudad, en torno al santuario de Apolo.",
+      "group": "pueblo"
+    },
+    {
+      "id": "sacerdocio-apolo",
+      "name": "Sacerdocio de Apolo",
+      "description": "El culto local que Crises encarna como sacerdote del dios.",
+      "group": "culto"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ofensa-crises",
+      "title": "La ofensa a Crises",
+      "date": "época heroica",
+      "description": "Agamenón rechaza con desprecio el rescate que el sacerdote Crises ofrece por su hija Criseida.",
+      "references": [
+        "Ilíada, 1.11",
+        "Ilíada, 1.22"
+      ],
+      "keyCharacters": [
+        "crises",
+        "agamenon"
+      ]
+    },
+    {
+      "id": "peste-restitucion",
+      "title": "La peste y la restitución",
+      "date": "época heroica",
+      "description": "Apolo asola nueve días el campamento; Criseida es devuelta a Crise con una hecatombe que aplaca al dios.",
+      "references": [
+        "Ilíada, 1.43",
+        "Ilíada, 1.430"
+      ],
+      "keyCharacters": [
+        "crises",
+        "criseida"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "crises",
+      "name": "Crises",
+      "role": "sacerdote de Apolo",
+      "period": "all",
+      "description": "Padre de Criseida; su súplica desairada provoca la peste sobre los aqueos.",
+      "references": [
+        "Ilíada, 1.11"
+      ],
+      "route": []
+    },
+    {
+      "id": "criseida",
+      "name": "Criseida",
+      "role": "hija de Crises",
+      "period": "all",
+      "description": "Cautiva de Agamenón cuya retención desencadena la cólera de Apolo.",
+      "references": [
+        "Ilíada, 1.111"
+      ],
+      "route": []
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Su negativa a devolver a Criseida abre la crisis del ejército aqueo.",
+      "references": [
+        "Ilíada, 1.24"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La chispa del poema: una ofensa religiosa en Crise pone en marcha toda la cólera de la Ilíada.",
+    "presentGroups": [
+      "Culto de Apolo"
+    ],
+    "themes": []
+  },
+  "notes": "Pequeña ciudad de la Tróade con santuario de Apolo, patria de Crises y Criseida; suele situarse en la costa frente a Ténedos. Identificación tradicional.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "1.37",
+      "quote": "¡Óyeme, tú que llevas arco de plata, proteges a Crisa y a la divina Cila, e imperas en Ténedos poderosamente!",
+      "translator": "Segalá",
+      "epithet": "Crisa la sagrada"
+    }
+  ]
+}

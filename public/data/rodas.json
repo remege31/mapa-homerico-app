@@ -1,0 +1,116 @@
+{
+  "id": "rodas",
+  "name": "Rodas",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 36.4431,
+  "lng": 28.2276,
+  "pleiades_id": "590031",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla del Egeo suroriental, dividida en tres ciudades (Lindo, Yaliso, Camiro); reino de Tlepólemo, hijo de Heracles. Identificación firme.",
+  "altitude": "Isla montañosa",
+  "climate": "Egeo meridional; soleado.",
+  "resources": [
+    "Puertos",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Isla heraclida que aporta nueve naves a Troya; en el mito, colmada de riqueza por Zeus.",
+  "otherInhabitants": [
+    {
+      "id": "rodios",
+      "name": "Rodios",
+      "description": "Habitantes de la isla, repartidos en tres pueblos y tres ciudades.",
+      "group": "pueblo dorio"
+    },
+    {
+      "id": "heraclidas",
+      "name": "Descendientes de Heracles",
+      "description": "Estirpe de Tlepólemo que gobierna la isla.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "naves-tlepolemo",
+      "title": "Las naves de Tlepólemo",
+      "date": "época heroica",
+      "description": "Tlepólemo Heraclida conduce nueve naves de los fieros rodios a la guerra de Troya.",
+      "references": [
+        "Ilíada, 2.653"
+      ],
+      "keyCharacters": [
+        "tlepolemo"
+      ]
+    },
+    {
+      "id": "favor-zeus",
+      "title": "El favor de Zeus",
+      "date": "época heroica",
+      "description": "La tradición hace de Rodas isla amada por Zeus, que la colma de riqueza sobre sus tres pueblos.",
+      "references": [
+        "Ilíada, 2.670"
+      ],
+      "keyCharacters": [
+        "heracles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "tlepolemo",
+      "name": "Tlepólemo",
+      "role": "rey de Rodas",
+      "period": "all",
+      "description": "Hijo de Heracles; caudillo del contingente rodio, muere ante Sarpedón.",
+      "references": [
+        "Ilíada, 2.653"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "rodas",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heracles",
+      "name": "Heracles",
+      "role": "héroe fundador",
+      "period": "all",
+      "description": "Padre de Tlepólemo; su estirpe funda el poder rodio.",
+      "references": [
+        "Ilíada, 2.658"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La herencia de Heracles: Rodas entra en la epopeya como reino dorio de estirpe heroica.",
+    "presentGroups": [
+      "Rodios"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del Egeo suroriental (Lindo, Yaliso, Camiro); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.654",
+      "quote": "Tlepólemo Heraclida, valiente y alto de cuerpo, condujo en nueve buques a los fieros rodios que vivían, divididos en tres pueblos, en Lindo, Yaliso y Camiro la blanca.",
+      "translator": "Segalá",
+      "epithet": "los fieros rodios"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mar-jonico",
+  "name": "Mar Jónico",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 38.3,
+  "lng": 18.6,
+  "pleiades_id": "1046",
+  "weight": 4,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Mar al oeste de Grecia, entre el talón de Italia y el Peloponeso; en él se sitúan Ítaca y las islas del reino de Odiseo (Duliquio, Samos, Zacinto).",
+  "altitude": 0,
+  "climate": "Marítimo mediterráneo; abierto a los vientos del oeste.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación",
+    "Islas del reino de Odiseo"
+  ],
+  "strategicImportance": "Mar del reino de Odiseo: escenario de Ítaca y de las rutas de ida y vuelta del nostos.",
+  "otherInhabitants": [
+    {
+      "id": "islas-odiseo",
+      "name": "Islas del reino de Odiseo",
+      "description": "Ítaca y sus vecinas Duliquio, Samos y Zacinto, corazón del dominio del héroe.",
+      "group": "archipiélago"
+    },
+    {
+      "id": "feacios-corcira",
+      "name": "Feacios",
+      "description": "En su umbral septentrional (Corcira), el pueblo marinero que devuelve a Odiseo a casa.",
+      "group": "pueblo mítico"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Mar del regreso: sus islas forman el reino de Odiseo y su horizonte occidental toca el mundo maravilloso de los feacios.",
+    "presentGroups": [
+      "Itacenses",
+      "Feacios"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar al oeste de Grecia, entre Italia y el Peloponeso; mar del reino de Odiseo."
+}

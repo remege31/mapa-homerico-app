@@ -1,0 +1,120 @@
+{
+  "id": "same",
+  "name": "Samos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 38.2546,
+  "lng": 20.6589,
+  "pleiades_id": "531093",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Isla próxima a Ítaca, patria de veinticuatro pretendientes; suele identificarse con la actual Cefalonia (o parte de ella). Homero la llama Same y Segalá la traduce a veces como Samos; no es la Samos del Egeo, junto a Icaria.",
+  "altitude": "Isla montuosa",
+  "climate": "Mediterráneo insular.",
+  "resources": [
+    "Pastos",
+    "Puertos"
+  ],
+  "strategicImportance": "Isla del reino de Odiseo; en el estrecho que la separa de Ítaca acechan los pretendientes a Telémaco.",
+  "otherInhabitants": [
+    {
+      "id": "sameos",
+      "name": "Sameos",
+      "description": "Habitantes de Samos, dentro del ámbito del reino de Odiseo.",
+      "group": "pueblo jónico"
+    },
+    {
+      "id": "pretendientes-same",
+      "name": "Pretendientes de Samos",
+      "description": "Veinticuatro jóvenes de la isla entre los que cortejan a Penélope.",
+      "group": "pretendientes"
+    }
+  ],
+  "stories": [
+    {
+      "id": "pretendientes-same",
+      "title": "Los pretendientes de Samos",
+      "date": "época heroica",
+      "description": "Veinticuatro pretendientes de Samos figuran entre los que asedian a Penélope.",
+      "references": [
+        "Odisea, 16.249"
+      ],
+      "keyCharacters": [
+        "pretendientes-col"
+      ]
+    },
+    {
+      "id": "emboscada-telemaco",
+      "title": "La emboscada a Telémaco",
+      "date": "época heroica",
+      "description": "Los pretendientes acechan a Telémaco en el estrecho entre Ítaca y Samos para matarlo a su regreso.",
+      "references": [
+        "Odisea, 4.671",
+        "Odisea, 15.29"
+      ],
+      "keyCharacters": [
+        "telemaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "telemaco",
+      "name": "Telémaco",
+      "role": "hijo de Odiseo",
+      "period": "all",
+      "description": "Regresa de Pilos y Esparta esquivando la emboscada tendida junto a Samos.",
+      "references": [
+        "Odisea, 15.29"
+      ],
+      "route": []
+    },
+    {
+      "id": "pretendientes-col",
+      "name": "Pretendientes",
+      "role": "jóvenes de las islas",
+      "period": "all",
+      "description": "Nobles de Duliquio, Samos, Zacinto e Ítaca que dilapidan la casa de Odiseo.",
+      "references": [
+        "Odisea, 16.249"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La amenaza vecina: desde Samos parte una parte del acoso a la familia de Odiseo.",
+    "presentGroups": [
+      "Sameos"
+    ],
+    "themes": []
+  },
+  "notes": "Isla próxima a Ítaca; suele identificarse con Cefalonia. Identificación tradicional, no segura.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.24",
+      "quote": "en contorno hay muchas islas cercanas entre sí como Duliquio, Same y la selvosa Zacinto",
+      "translator": "Segalá",
+      "epithet": "vecina de Ítaca"
+    },
+    {
+      "corpus": "odisea",
+      "ref": "4.669–672",
+      "quote": "proporcionadme ligero bajel y veinte compañeros, y le armaré una emboscada cuando vuelva, acechando su retorno en el estrecho que separa a Ítaca de la escabrosa Samos",
+      "translator": "Segalá",
+      "epithet": "el estrecho de la emboscada"
+    },
+    {
+      "corpus": "odisea",
+      "ref": "4.844–846",
+      "quote": "Hay en el mar una isla pedregosa, en medio de Ítaca y de la áspera Same—Ásteris—",
+      "translator": "Segalá",
+      "epithet": "la áspera Same"
+    }
+  ]
+}

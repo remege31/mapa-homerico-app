@@ -1,0 +1,104 @@
+{
+  "id": "egina",
+  "name": "Egina",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.7501,
+  "lng": 23.4237,
+  "pleiades_id": "579844",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla del golfo Sarónico frente al Ática; en el catálogo aporta hombres al contingente de Diomedes. Identificación firme con la actual Egina.",
+  "altitude": 30,
+  "climate": "Egeo sarónico; isla rocosa.",
+  "resources": [
+    "Puertos",
+    "Cerámica"
+  ],
+  "strategicImportance": "Isla del golfo Sarónico integrada en el contingente argivo de Diomedes.",
+  "otherInhabitants": [
+    {
+      "id": "eginetas",
+      "name": "Eginetas",
+      "description": "Habitantes de la isla, en el ámbito del contingente argivo.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "linaje-eaco",
+      "name": "Linaje de Éaco",
+      "description": "La estirpe del legendario rey Éaco, abuelo de Aquiles.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-diomedes",
+      "title": "En el contingente de Diomedes",
+      "date": "época heroica",
+      "description": "Los jóvenes aqueos de Egina y Masete siguen a Diomedes a la guerra de Troya.",
+      "references": [
+        "Ilíada, 2.562"
+      ],
+      "keyCharacters": [
+        "diomedes"
+      ]
+    },
+    {
+      "id": "isla-saronico",
+      "title": "La isla del Sarónico",
+      "date": "época heroica",
+      "description": "Egina, plaza marítima entre el Ática y el Peloponeso, se cuenta en el dominio argivo.",
+      "references": [
+        "Ilíada, 2.562"
+      ],
+      "keyCharacters": [
+        "eaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "diomedes",
+      "name": "Diomedes",
+      "role": "rey de Argos",
+      "period": "all",
+      "description": "Caudillo del contingente que incluye a los hombres de Egina.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "route": []
+    },
+    {
+      "id": "eaco",
+      "name": "Éaco",
+      "role": "rey legendario de Egina",
+      "period": "all",
+      "description": "Hijo de Zeus y abuelo de Aquiles; figura fundacional de la isla.",
+      "references": [
+        "Ilíada, 21.189"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La isla del Sarónico: pequeña plaza de linaje heroico en la órbita de Argos.",
+    "presentGroups": [
+      "Eginetas"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del golfo Sarónico frente al Ática (actual Egina); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.562",
+      "quote": "los jóvenes aqueos de Egina y Masete",
+      "translator": "Segalá",
+      "epithet": "en el golfo Sarónico"
+    }
+  ]
+}

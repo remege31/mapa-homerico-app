@@ -1,0 +1,129 @@
+{
+  "id": "cos",
+  "name": "Cos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 36.8936,
+  "lng": 27.2899,
+  "pleiades_id": "599581",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla del Dodecaneso, ciudad de Eurípilo; contingente de Fidipo y Antifo. Ligada en el mito a una aventura de Heracles. Identificación firme.",
+  "altitude": "Isla fértil",
+  "climate": "Egeo meridional; templado.",
+  "resources": [
+    "Vino",
+    "Trigo"
+  ],
+  "strategicImportance": "Isla del sudeste egeo que aporta, con las vecinas, treinta naves a la expedición aquea.",
+  "otherInhabitants": [
+    {
+      "id": "coos",
+      "name": "Habitantes de Cos",
+      "description": "Pobladores de la isla de Eurípilo y de las islas Calidnas.",
+      "group": "pueblo"
+    },
+    {
+      "id": "contingente-cos",
+      "name": "Contingente de Fidipo y Antifo",
+      "description": "Las tripulaciones del sudeste egeo mandadas por los Heraclidas.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-cos",
+      "title": "El contingente de Cos",
+      "date": "época heroica",
+      "description": "Cos, ciudad de Eurípilo, con las islas vecinas, envía treinta naves bajo Fidipo y Antifo.",
+      "references": [
+        "Ilíada, 2.676"
+      ],
+      "keyCharacters": [
+        "fidipo",
+        "antifo"
+      ]
+    },
+    {
+      "id": "paso-heracles",
+      "title": "El paso de Heracles",
+      "date": "época heroica",
+      "description": "La tradición recuerda que Heracles, arrojado por una tempestad, asoló Cos al volver de Troya.",
+      "references": [
+        "Ilíada, 14.255"
+      ],
+      "keyCharacters": [
+        "fidipo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "fidipo",
+      "name": "Fidipo",
+      "role": "caudillo de Cos",
+      "period": "all",
+      "description": "Hijo de Tésalo Heraclida; conduce con su hermano el contingente insular.",
+      "references": [
+        "Ilíada, 2.678"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "cos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "antifo",
+      "name": "Ántifo",
+      "role": "caudillo de Cos",
+      "period": "all",
+      "description": "Hermano de Fidipo; comanda a los hombres de Cos y las Calidnas.",
+      "references": [
+        "Ilíada, 2.678"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "cos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "Las islas heraclidas del sudeste: contingentes menores pero de linaje heroico.",
+    "presentGroups": [
+      "Habitantes de Cos"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del Dodecaneso; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.677",
+      "quote": "Los que habitaban en Nísiro, Crápato, Caso, Cos, ciudad de Eurípilo, y las islas Calidnas, tenían por jefes a Fidipo y Ántifo, hijos del rey Tésalo Heraclida.",
+      "translator": "Segalá",
+      "epithet": "Cos, ciudad de Eurípilo"
+    }
+  ]
+}

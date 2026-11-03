@@ -1,0 +1,129 @@
+{
+  "id": "orcomeno",
+  "name": "Orcómeno",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.4956,
+  "lng": 22.9641,
+  "pleiades_id": "540987",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Rica ciudad de los minias en Beocia, junto al lago Copais; símbolo homérico de opulencia. Identificación firme con Orcómeno.",
+  "altitude": 100,
+  "climate": "Continental; junto al lago Copais.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado"
+  ],
+  "strategicImportance": "Ciudad proverbial por su riqueza, que aporta con Aspledón treinta naves a la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "minias",
+      "name": "Minias",
+      "description": "Pueblo de la próspera Orcómeno, célebre por su opulencia.",
+      "group": "pueblo"
+    },
+    {
+      "id": "subditos-ares",
+      "name": "Súbditos de Ascálafo y Yálmeno",
+      "description": "El contingente mandado por los hijos de Ares.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "orcomeno-minias",
+      "title": "Orcómeno de los minias",
+      "date": "época heroica",
+      "description": "La ciudad envía, con Aspledón, treinta naves bajo Ascálafo y Yálmeno, hijos de Ares.",
+      "references": [
+        "Ilíada, 2.511"
+      ],
+      "keyCharacters": [
+        "ascalafo",
+        "yalmeno"
+      ]
+    },
+    {
+      "id": "riqueza-proverbial",
+      "title": "Riqueza proverbial",
+      "date": "época heroica",
+      "description": "Aquiles cita Orcómeno, junto a Tebas de Egipto, como colmo de tesoros.",
+      "references": [
+        "Ilíada, 9.381"
+      ],
+      "keyCharacters": [
+        "ascalafo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ascalafo",
+      "name": "Ascálafo",
+      "role": "caudillo de Orcómeno",
+      "period": "all",
+      "description": "Hijo de Ares; conduce con su hermano el contingente minio.",
+      "references": [
+        "Ilíada, 2.512"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "orcomeno",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yalmeno",
+      "name": "Yálmeno",
+      "role": "caudillo de Orcómeno",
+      "period": "all",
+      "description": "Hijo de Ares; comanda junto a Ascálafo a los hombres de Orcómeno.",
+      "references": [
+        "Ilíada, 2.512"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "orcomeno",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "La opulencia de los minias: Orcómeno es, con Tebas de Egipto, medida homérica de la riqueza.",
+    "presentGroups": [
+      "Minias"
+    ],
+    "themes": []
+  },
+  "notes": "Rica ciudad de los minias en Beocia, junto al Copais; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.511",
+      "quote": "De los que habitaban en Aspledón y Orcómeno Minieo eran caudillos Ascálafo y Yálmeno",
+      "translator": "Segalá",
+      "epithet": "Orcómeno de los minias"
+    }
+  ]
+}

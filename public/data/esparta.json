@@ -1,0 +1,132 @@
+{
+  "id": "esparta",
+  "name": "Esparta",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 37.0821,
+  "lng": 22.4237,
+  "pleiades_id": "570685",
+  "weight": 5,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Reino de Menelao en Lacedemonia, en el valle del Eurotas. La Esparta histórica es posterior; la sede heroica se asocia a la zona (p. ej. el Menelaion, en Terapne).",
+  "altitude": 210,
+  "climate": "Mediterráneo continental; valle fértil entre montañas.",
+  "resources": [
+    "Tierras de labor",
+    "Caballos"
+  ],
+  "strategicImportance": "Corte de Menelao y Helena; segunda etapa de Telémaco, donde recibe noticias de que Odiseo vive.",
+  "otherInhabitants": [
+    {
+      "id": "lacedemonios",
+      "name": "Lacedemonios",
+      "description": "Súbditos de Menelao en el valle del Eurotas.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "palacio-menelao",
+      "name": "Casa de Menelao",
+      "description": "La corte del rey y de Helena, de lujo deslumbrante, que acoge a Telémaco.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "telemaco-menelao",
+      "title": "Telémaco en la corte de Menelao",
+      "date": "época heroica",
+      "description": "Telémaco es acogido en Esparta, donde Menelao y Helena evocan los días de Troya.",
+      "references": [
+        "Odisea, 4.1",
+        "Odisea, 4.120"
+      ],
+      "keyCharacters": [
+        "menelao",
+        "helena",
+        "telemaco"
+      ]
+    },
+    {
+      "id": "noticias-odiseo",
+      "title": "Las noticias de Odiseo",
+      "date": "época heroica",
+      "description": "Menelao transmite lo que le reveló Proteo: Odiseo vive, retenido por Calipso en una isla.",
+      "references": [
+        "Odisea, 4.555"
+      ],
+      "keyCharacters": [
+        "menelao",
+        "telemaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "menelao",
+      "name": "Menelao",
+      "role": "rey de Esparta",
+      "period": "all",
+      "description": "Esposo de Helena; su regreso desde Egipto le dio noticia de la suerte de los aqueos.",
+      "references": [
+        "Odisea, 4.30"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "esparta",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "helena",
+      "name": "Helena",
+      "role": "reina de Esparta",
+      "period": "all",
+      "description": "De vuelta en el hogar, recuerda a Telémaco su parecido con Odiseo.",
+      "references": [
+        "Odisea, 4.121"
+      ],
+      "route": []
+    },
+    {
+      "id": "telemaco",
+      "name": "Telémaco",
+      "role": "hijo de Odiseo",
+      "period": "all",
+      "description": "Recibe en Esparta la primera prueba firme de que su padre sigue vivo.",
+      "references": [
+        "Odisea, 4.290"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El hogar restaurado tras la guerra: en Esparta, la memoria de Troya convive con la esperanza del regreso ajeno.",
+    "presentGroups": [
+      "Lacedemonios"
+    ],
+    "themes": []
+  },
+  "notes": "Reino de Menelao en Lacedemonia (valle del Eurotas). La Esparta histórica es posterior; la sede heroica suele asociarse a la zona (Terapne/Menelaion).",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "4.1",
+      "quote": "Apenas llegaron a la vasta y cavernosa Lacedemonia, fuéronse derechos a la mansión del glorioso Menelao",
+      "translator": "Segalá",
+      "epithet": "la vasta Lacedemonia"
+    }
+  ]
+}

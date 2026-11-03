@@ -1,0 +1,129 @@
+{
+  "id": "trica",
+  "name": "Trica",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.5564,
+  "lng": 21.7647,
+  "pleiades_id": "541163",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Tesalia occidental, reino de los hijos de Asclepio, médicos del ejército aqueo. Identificación firme, en la actual Trícala.",
+  "altitude": 110,
+  "climate": "Continental; llanura tesalia.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado"
+  ],
+  "strategicImportance": "Patria de Podalirio y Macaón, los médicos hijos de Asclepio que curan al ejército aqueo.",
+  "otherInhabitants": [
+    {
+      "id": "triqueos",
+      "name": "Habitantes de Trica",
+      "description": "Pobladores de la ciudad tesalia de los Asclepíadas.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-asclepio",
+      "name": "Casa de Asclepio",
+      "description": "El linaje de los médicos hijos de Asclepio.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "medicos-trica",
+      "title": "Los médicos de Trica",
+      "date": "época heroica",
+      "description": "Trica y sus ciudades vecinas aportan treinta naves bajo Podalirio y Macaón, hijos de Asclepio.",
+      "references": [
+        "Ilíada, 2.729"
+      ],
+      "keyCharacters": [
+        "macaon",
+        "podalirio"
+      ]
+    },
+    {
+      "id": "medico-herido",
+      "title": "El médico herido",
+      "date": "época heroica",
+      "description": "Macaón, herido en la batalla, es rescatado del campo por Néstor: tan valioso es un buen médico.",
+      "references": [
+        "Ilíada, 11.512"
+      ],
+      "keyCharacters": [
+        "macaon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "macaon",
+      "name": "Macaón",
+      "role": "médico y caudillo",
+      "period": "all",
+      "description": "Hijo de Asclepio; cura la herida de Menelao y es él mismo rescatado al caer herido.",
+      "references": [
+        "Ilíada, 4.193"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "trica",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "podalirio",
+      "name": "Podalirio",
+      "role": "médico y caudillo",
+      "period": "all",
+      "description": "Hijo de Asclepio; con su hermano conduce el contingente de Trica.",
+      "references": [
+        "Ilíada, 2.732"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "trica",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "La ciudad de los médicos: de Trica salen los sanadores hijos de Asclepio.",
+    "presentGroups": [
+      "Habitantes de Trica"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Tesalia occidental (actual Trícala), reino de los hijos de Asclepio; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.729",
+      "quote": "De los de Trica, Itoma de quebrado suelo, y Ecalia, ciudad de Eurito el ecaleo, eran capitanes dos hijos de Esculapio y excelentes médicos: Podalirio y Macaón.",
+      "translator": "Segalá",
+      "epithet": "patria de los Asclepíadas"
+    }
+  ]
+}

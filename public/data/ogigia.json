@@ -1,0 +1,112 @@
+{
+  "id": "ogigia",
+  "name": "Ogigia",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 36.05,
+  "lng": 14.25,
+  "weight": 4,
+  "coordNote": "Isla mítica; ubicación puramente hipotética.",
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Isla legendaria de la ninfa Calipso, rodeada de bosques y una gruta; un lugar fuera del mundo conocido.",
+  "altitude": "desconocida",
+  "climate": "Idílico, siempre templado.",
+  "resources": [
+    "Manantiales",
+    "Bosques de aliso y ciprés"
+  ],
+  "strategicImportance": "Prisión dorada de Odiseo durante siete años antes de su regreso.",
+  "otherInhabitants": [
+    {
+      "id": "doncellas-calipso",
+      "name": "Doncellas de Calipso",
+      "description": "Las ninfas servidoras que atienden a la diosa en su gruta.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "calipso",
+      "title": "Odiseo y Calipso",
+      "date": "tiempo mítico",
+      "description": "Siete años de retención hasta que los dioses ordenan su liberación.",
+      "references": [
+        "Odisea, 5.13"
+      ],
+      "keyCharacters": [
+        "calipso"
+      ]
+    },
+    {
+      "id": "orden-zeus-partida",
+      "title": "La orden de Zeus y la partida",
+      "date": "época mítica",
+      "description": "Hermes lleva a Calipso la orden de Zeus de dejar partir a Odiseo, que construye una balsa y abandona la isla.",
+      "references": [
+        "Odisea, 5.28",
+        "Odisea, 5.234"
+      ],
+      "keyCharacters": [
+        "hermes",
+        "calipso"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "calipso",
+      "name": "Calipso",
+      "role": "ninfa",
+      "period": "all",
+      "description": "Hija de Atlas; ofrece la inmortalidad a Odiseo.",
+      "references": [
+        "Odisea, 5.85"
+      ],
+      "route": []
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "role": "mensajero de los dioses",
+      "period": "all",
+      "description": "Portador de la orden de Zeus que libera a Odiseo de la isla.",
+      "references": [
+        "Odisea, 5.28"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Retenido siete años por Calipso, que le ofrece la inmortalidad; añora Ítaca y rechaza el don.",
+      "references": [
+        "Odisea, 5.13",
+        "Odisea, 5.215"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Morada divina, al margen de la geografía humana.",
+    "presentGroups": [
+      "Divinidades"
+    ],
+    "themes": []
+  },
+  "notes": "Puramente mítica; toda ubicación real es especulativa.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "1.51",
+      "quote": "isla poblada de árboles, en la cual tiene su mansión una diosa, la hija del terrible Atlante",
+      "translator": "Segalá",
+      "epithet": "isla poblada de árboles"
+    }
+  ]
+}

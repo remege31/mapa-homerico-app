@@ -1,0 +1,106 @@
+{
+  "id": "delfos",
+  "name": "Delfos",
+  "type": "place",
+  "pinType": "lugar_sagrado",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 38.4823,
+  "lng": 22.5012,
+  "pleiades_id": "540726",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Santuario de Apolo en las faldas del Parnaso, llamado Pito en Homero; sede del oráculo más famoso de Grecia. Identificación firme con Delfos.",
+  "altitude": 570,
+  "climate": "De montaña; laderas del Parnaso.",
+  "resources": [
+    "Tesoro del santuario",
+    "Oráculo"
+  ],
+  "strategicImportance": "Sede del oráculo de Apolo y proverbio de riqueza sagrada ya en Homero.",
+  "otherInhabitants": [
+    {
+      "id": "sacerdocio-apolo",
+      "name": "Sacerdocio de Apolo",
+      "description": "Los servidores del santuario de Pito, guardianes del oráculo.",
+      "group": "culto"
+    },
+    {
+      "id": "peregrinos",
+      "name": "Peregrinos del oráculo",
+      "description": "Quienes acuden a Pito a consultar la voluntad del dios.",
+      "group": "fieles"
+    }
+  ],
+  "stories": [
+    {
+      "id": "tesoro-pito",
+      "title": "El tesoro de Pito",
+      "date": "época heroica",
+      "description": "Homero evoca la riqueza guardada en el pétreo umbral de Apolo en Pito como colmo de opulencia.",
+      "references": [
+        "Ilíada, 9.404"
+      ],
+      "keyCharacters": [
+        "apolo"
+      ]
+    },
+    {
+      "id": "oraculo-consultado",
+      "title": "El oráculo consultado",
+      "date": "época heroica",
+      "description": "Según la Odisea, ya Agamenón consultó el oráculo de Apolo en Pito antes de la guerra.",
+      "references": [
+        "Odisea, 8.79"
+      ],
+      "keyCharacters": [
+        "apolo",
+        "agamenon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "apolo",
+      "name": "Apolo",
+      "role": "dios oracular",
+      "period": "all",
+      "description": "Señor de Pito; desde su santuario dicta profecías a los hombres.",
+      "references": [
+        "Ilíada, 9.404"
+      ],
+      "route": []
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Consulta el oráculo de Pito, cuya respuesta lo alienta a la guerra.",
+      "references": [
+        "Odisea, 8.80"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La voz del dios: Pito reúne oráculo y tesoro, centro sagrado del mundo griego.",
+    "presentGroups": [
+      "Sacerdocio de Apolo"
+    ],
+    "themes": []
+  },
+  "notes": "Santuario de Apolo en el Parnaso (Delfos), llamado Pito en Homero; sede del gran oráculo. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "9.404",
+      "quote": "ni cuanto contiene el lapídeo templo del flechador Apolo en la rocosa Pito",
+      "translator": "Segalá",
+      "epithet": "la rocosa Pito"
+    }
+  ]
+}

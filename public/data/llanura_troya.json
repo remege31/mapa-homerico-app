@@ -1,0 +1,109 @@
+{
+  "id": "llanura_troya",
+  "name": "Llanura de Troya",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 39.93,
+  "lng": 26.27,
+  "pleiades_id": "550946",
+  "weight": 5,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Llanura entre la ciudad de Troya (Hisarlik) y el mar, regada por el Escamandro y el Simoente; escenario de casi toda la guerra, entre las naves varadas y las murallas.",
+  "altitude": "Llanura aluvial",
+  "climate": "Templado; campo abierto batido por los vientos.",
+  "resources": [
+    "Tierra de labor",
+    "Vados de los ríos"
+  ],
+  "strategicImportance": "Teatro de la Ilíada: sobre esta llanura se libran diez años de combates entre aqueos y troyanos.",
+  "otherInhabitants": [
+    {
+      "id": "huestes-aqueas",
+      "name": "Huestes aqueas",
+      "description": "El ejército griego acampado junto a las naves, que sale a diario a la llanura.",
+      "group": "ejército aqueo"
+    },
+    {
+      "id": "huestes-troyanas",
+      "name": "Huestes troyanas",
+      "description": "Los defensores de Troya y sus aliados, que combaten entre la ciudad y el río.",
+      "group": "ejército troyano"
+    }
+  ],
+  "stories": [
+    {
+      "id": "campo-batalla",
+      "title": "El campo de batalla",
+      "date": "época heroica",
+      "description": "Aqueos y troyanos, innumerables como las hojas de primavera, chocan una y otra vez en la llanura del Escamandro.",
+      "references": [
+        "Ilíada, 2.464",
+        "Ilíada, 4.446"
+      ],
+      "keyCharacters": [
+        "hector",
+        "aquiles"
+      ]
+    },
+    {
+      "id": "duelo-hector-aquiles",
+      "title": "El duelo de Héctor y Aquiles",
+      "date": "época heroica",
+      "description": "Aquiles persigue a Héctor en torno a las murallas y lo mata en la llanura, ante los ojos de Troya.",
+      "references": [
+        "Ilíada, 22.131",
+        "Ilíada, 22.326"
+      ],
+      "keyCharacters": [
+        "aquiles",
+        "hector"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "hector",
+      "name": "Héctor",
+      "role": "príncipe de Troya",
+      "period": "all",
+      "description": "Máximo defensor troyano; cae ante Aquiles al pie de las murallas.",
+      "references": [
+        "Ilíada, 22.161"
+      ],
+      "route": []
+    },
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "caudillo mirmidón",
+      "period": "all",
+      "description": "El más fuerte de los aqueos; su cólera y su venganza dominan la llanura.",
+      "references": [
+        "Ilíada, 22.326"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La guerra como escenario absoluto: la llanura entre el río y las naves ordena toda la acción de la Ilíada.",
+    "presentGroups": [
+      "Aqueos",
+      "Troyanos"
+    ],
+    "themes": []
+  },
+  "notes": "Llanura entre Troya (Hisarlik) y el mar, regada por el Escamandro y el Simoente; escenario de la guerra, en torno a Hisarlik (Tróade).",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.467",
+      "quote": "Y los que en el florido prado del Escamandro llegaron a juntarse fueron innumerables; tantos, cuantas son las hojas y flores que en la primavera nacen.",
+      "translator": "Segalá",
+      "epithet": "el florido prado del Escamandro"
+    }
+  ]
+}

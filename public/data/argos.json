@@ -1,0 +1,118 @@
+{
+  "id": "argos",
+  "name": "Argos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "historico",
+  "lat": 37.63,
+  "lng": 22.72,
+  "pleiades_id": "570106",
+  "weight": 5,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de la Argólide, en el nordeste del Peloponeso; reino de Diomedes y uno de los grandes centros aqueos. Ciudad histórica de emplazamiento cierto.",
+  "altitude": 40,
+  "climate": "Mediterráneo; llanura fértil junto al golfo.",
+  "resources": [
+    "Caballos",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Potencia aquea que aporta un fuerte contingente a Troya y, en sentido amplio, nombra a todos los griegos ('argivos').",
+  "otherInhabitants": [
+    {
+      "id": "argivos",
+      "name": "Argivos",
+      "description": "Súbditos de Diomedes; por extensión, nombre homérico de todos los aqueos.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "aqueos-argolide",
+      "name": "Aqueos de la Argólide",
+      "description": "Guerreros de las ciudades vecinas alistados bajo los caudillos argivos.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "reino-diomedes",
+      "title": "El reino de Diomedes",
+      "date": "época heroica",
+      "description": "Argos y sus ciudades aportan ochenta naves a la guerra bajo el mando de Diomedes.",
+      "references": [
+        "Ilíada, 2.559",
+        "Ilíada, 5.1"
+      ],
+      "keyCharacters": [
+        "diomedes",
+        "agamenon"
+      ]
+    },
+    {
+      "id": "cetro-agamenon",
+      "title": "Bajo el cetro de Agamenón",
+      "date": "época heroica",
+      "description": "La 'Argos aquea' pertenece al dominio heredado por Agamenón, corazón del poder de los Atridas.",
+      "references": [
+        "Ilíada, 2.108"
+      ],
+      "keyCharacters": [
+        "agamenon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "diomedes",
+      "name": "Diomedes",
+      "role": "rey de Argos",
+      "period": "all",
+      "description": "Uno de los mejores guerreros aqueos; caudillo del contingente argivo.",
+      "references": [
+        "Ilíada, 5.1"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "argos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Señor supremo cuyo cetro alcanza a Argos y a muchas islas.",
+      "references": [
+        "Ilíada, 2.108"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El nombre que abarca a todos: Argos designa a la vez una ciudad, una región y al conjunto de los griegos.",
+    "presentGroups": [
+      "Argivos"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de la Argólide, en el Peloponeso; reino de Diomedes y centro aqueo. Ciudad histórica de emplazamiento cierto.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.108",
+      "quote": "Tiestes lo dejó a Agamenón para que reinara en muchas islas y en todo el país de Argos",
+      "translator": "Segalá",
+      "epithet": "el país de Argos"
+    }
+  ]
+}

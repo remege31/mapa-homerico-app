@@ -1,0 +1,105 @@
+{
+  "id": "tebas_beocia",
+  "name": "Tebas de Beocia",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.3199,
+  "lng": 23.3177,
+  "pleiades_id": "541138",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Beocia, la 'de siete puertas', célebre por la saga de los Siete y de Edipo; en la Ilíada, ya arrasada antes de la guerra de Troya. Identificación firme.",
+  "altitude": 215,
+  "climate": "Continental; llanura beocia.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado"
+  ],
+  "strategicImportance": "Gran ciudad de la generación anterior, recordada por los aqueos como plaza tomada por sus padres.",
+  "otherInhabitants": [
+    {
+      "id": "tebanos",
+      "name": "Tebanos",
+      "description": "Habitantes de la ciudad beocia de las siete puertas.",
+      "group": "pueblo"
+    },
+    {
+      "id": "casa-cadmo",
+      "name": "Casa de Cadmo",
+      "description": "El linaje fundador de Tebas, ligado a la saga trágica de la ciudad.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "siete-puertas",
+      "title": "Tebas la de siete puertas",
+      "date": "época heroica",
+      "description": "La ciudad es recordada por los aqueos como plaza tomada por la generación anterior.",
+      "references": [
+        "Ilíada, 4.406"
+      ],
+      "keyCharacters": [
+        "tideo"
+      ]
+    },
+    {
+      "id": "embajada-tideo",
+      "title": "La embajada de Tideo",
+      "date": "época heroica",
+      "description": "Tideo, padre de Diomedes, va como emisario a Tebas y sale airoso de una emboscada.",
+      "references": [
+        "Ilíada, 4.382"
+      ],
+      "keyCharacters": [
+        "tideo",
+        "polinices"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "tideo",
+      "name": "Tideo",
+      "role": "héroe argivo",
+      "period": "all",
+      "description": "Padre de Diomedes; su gesta ante Tebas es modelo de valor para la generación anterior.",
+      "references": [
+        "Ilíada, 4.384"
+      ],
+      "route": []
+    },
+    {
+      "id": "polinices",
+      "name": "Polinices",
+      "role": "príncipe tebano exiliado",
+      "period": "all",
+      "description": "Conduce a Tideo a Tebas en busca de aliados para reclamar el trono.",
+      "references": [
+        "Ilíada, 4.377"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La gran saga previa: Tebas, ciudad de Edipo y de los Siete, resuena como epopeya anterior a Troya.",
+    "presentGroups": [
+      "Tebanos"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Beocia (la de siete puertas), ligada a la saga de los Siete y de Edipo; en la Ilíada ya arrasada antes de Troya. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "4.406",
+      "quote": "Tebas, la de las siete puertas",
+      "translator": "Segalá",
+      "epithet": "la de siete puertas"
+    }
+  ]
+}

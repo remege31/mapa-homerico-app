@@ -1,0 +1,105 @@
+{
+  "id": "lesbos",
+  "name": "Lesbos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 39.2,
+  "lng": 26.3,
+  "pleiades_id": "550696",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Gran isla del Egeo oriental, ligada en el mito a Mácar; saqueada por Aquiles durante la guerra. Isla histórica de emplazamiento cierto.",
+  "altitude": "Isla montañosa",
+  "climate": "Egeo oriental; fértil, célebre por su vino.",
+  "resources": [
+    "Viñedos",
+    "Ciudades ricas"
+  ],
+  "strategicImportance": "Plaza de la Tróade tomada por Aquiles; sus cautivas figuran entre los dones ofrecidos para aplacar su cólera.",
+  "otherInhabitants": [
+    {
+      "id": "lesbios",
+      "name": "Lesbios",
+      "description": "Habitantes de la isla, en el recuerdo mítico súbditos de Mácar.",
+      "group": "pueblo"
+    },
+    {
+      "id": "cautivas-lesbos",
+      "name": "Cautivas de Lesbos",
+      "description": "Siete mujeres de la isla, repartidas como botín tras el saqueo aqueo.",
+      "group": "cautivas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "saqueo-lesbos",
+      "title": "El saqueo de Lesbos",
+      "date": "época heroica",
+      "description": "Aquiles toma Lesbos; siete cautivas de la isla figuran entre los dones que Agamenón le ofrece para aplacarlo.",
+      "references": [
+        "Ilíada, 9.129",
+        "Ilíada, 9.271"
+      ],
+      "keyCharacters": [
+        "aquiles"
+      ]
+    },
+    {
+      "id": "reino-macar",
+      "title": "El reino de Mácar",
+      "date": "época heroica",
+      "description": "En el recuerdo de Aquiles, Lesbos, sede de Mácar, marca el límite de la antigua dicha de Príamo.",
+      "references": [
+        "Ilíada, 24.544"
+      ],
+      "keyCharacters": [
+        "macar"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "caudillo mirmidón",
+      "period": "all",
+      "description": "Toma Lesbos en sus campañas en torno a Troya; sus cautivas serán moneda de reconciliación.",
+      "references": [
+        "Ilíada, 9.129"
+      ],
+      "route": []
+    },
+    {
+      "id": "macar",
+      "name": "Mácar",
+      "role": "rey legendario",
+      "period": "all",
+      "description": "Fundador mítico cuyo reino en Lesbos define, para Homero, el confín de la prosperidad de Príamo.",
+      "references": [
+        "Ilíada, 24.544"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Riqueza y despojo: isla próspera del mito, Lesbos entra en la Ilíada como botín de guerra.",
+    "presentGroups": [
+      "Lesbios"
+    ],
+    "themes": []
+  },
+  "notes": "Gran isla del Egeo oriental, ligada a Mácar en el mito; saqueada por Aquiles en la guerra. Isla histórica de emplazamiento cierto.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "24.544",
+      "quote": "en el espacio que comprende Lesbos, donde reinó Mácar, y más arriba la Frigia hasta el Helesponto inmenso, descollabas entre todos por tu riqueza",
+      "translator": "Segalá",
+      "epithet": "sede de Mácar"
+    }
+  ]
+}

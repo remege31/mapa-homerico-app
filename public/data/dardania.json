@@ -1,0 +1,104 @@
+{
+  "id": "dardania",
+  "name": "Dardania",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 40.086,
+  "lng": 26.3725,
+  "pleiades_id": "501393",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Asentamiento al pie del Ida, fundado por Dárdano antes de Ilión; cuna de la estirpe dardania (troyana). En la Tróade, sin emplazamiento seguro.",
+  "altitude": "Faldas del Ida",
+  "climate": "Continental; laderas boscosas.",
+  "resources": [
+    "Manantiales",
+    "Pastos de montaña"
+  ],
+  "strategicImportance": "Origen dinástico de Troya: de Dardania desciende la casa real troyana y el linaje de Eneas.",
+  "otherInhabitants": [
+    {
+      "id": "dardanos",
+      "name": "Dárdanos",
+      "description": "Estirpe fundada por Dárdano al pie del Ida, tronco de los troyanos.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "casa-dardano",
+      "name": "Linaje de Dárdano",
+      "description": "La dinastía que, de Dardania, dará origen a Ilión.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "fundacion-dardano",
+      "title": "La fundación de Dárdano",
+      "date": "época heroica",
+      "description": "Dárdano, hijo de Zeus, funda Dardania al pie del Ida, antes de que existiera la sagrada Ilión.",
+      "references": [
+        "Ilíada, 20.215"
+      ],
+      "keyCharacters": [
+        "dardano"
+      ]
+    },
+    {
+      "id": "linaje-eneas",
+      "title": "El linaje de Eneas",
+      "date": "época heroica",
+      "description": "Eneas, jefe de los dárdanos, desciende de aquel primer fundador de la estirpe.",
+      "references": [
+        "Ilíada, 20.230"
+      ],
+      "keyCharacters": [
+        "eneas"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "dardano",
+      "name": "Dárdano",
+      "role": "fundador de Dardania",
+      "period": "all",
+      "description": "Hijo de Zeus; primer asentado al pie del Ida, tronco de la casa troyana.",
+      "references": [
+        "Ilíada, 20.215"
+      ],
+      "route": []
+    },
+    {
+      "id": "eneas",
+      "name": "Eneas",
+      "role": "caudillo de los dárdanos",
+      "period": "all",
+      "description": "Descendiente de Dárdano; jefe del contingente dardanio aliado de Troya.",
+      "references": [
+        "Ilíada, 2.819"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La raíz de Troya: antes de la ciudad hubo Dardania, cuna del linaje troyano.",
+    "presentGroups": [
+      "Dárdanos"
+    ],
+    "themes": []
+  },
+  "notes": "Asentamiento legendario al pie del Ida, cuna de la estirpe troyana; en la Tróade, sin emplazamiento seguro.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "20.216",
+      "quote": "Primero Júpiter, que amontona las nubes, engendró a Dárdano, y éste fundó la Dardania al pie del Ida, en manantiales abundoso",
+      "translator": "Segalá",
+      "epithet": "fundada por Dárdano"
+    }
+  ]
+}

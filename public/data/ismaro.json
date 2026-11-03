@@ -1,0 +1,107 @@
+{
+  "id": "ismaro",
+  "name": "Ísmaro",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 40.9,
+  "lng": 25.5,
+  "pleiades_id": "507409",
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Ciudad de los cícones en la costa de Tracia, aliados de Troya. Suele situarse cerca de la moderna Marónea, al pie del Ródope.",
+  "altitude": "Costa y colinas",
+  "climate": "Egeo septentrional; viñedos famosos.",
+  "resources": [
+    "Vino",
+    "Botín de guerra"
+  ],
+  "strategicImportance": "Primer episodio del regreso: un saqueo que se vuelve desastre y de donde sale el vino con que Odiseo cegará a Polifemo.",
+  "otherInhabitants": [
+    {
+      "id": "cicones",
+      "name": "Cícones",
+      "description": "Pueblo tracio aliado de Troya que se rehace y contraataca a los saqueadores.",
+      "group": "pueblo tracio"
+    },
+    {
+      "id": "casa-maron",
+      "name": "Casa de Marón",
+      "description": "El sacerdote de Apolo y los suyos, respetados por Odiseo, que le regalan vino en pago.",
+      "group": "sacerdocio"
+    }
+  ],
+  "stories": [
+    {
+      "id": "saqueo-cicones",
+      "title": "El saqueo de los cícones",
+      "date": "época heroica",
+      "description": "Tras Troya, Odiseo asalta Ísmaro; los cícones vecinos acuden y matan a seis hombres por nave.",
+      "references": [
+        "Odisea, 9.39",
+        "Odisea, 9.59"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "cicones"
+      ]
+    },
+    {
+      "id": "vino-maron",
+      "title": "El vino de Marón",
+      "date": "época heroica",
+      "description": "El sacerdote Marón regala a Odiseo un vino dulce y potente, el mismo que luego embriagará a Polifemo.",
+      "references": [
+        "Odisea, 9.196"
+      ],
+      "keyCharacters": [
+        "maron",
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "maron",
+      "name": "Marón",
+      "role": "sacerdote de Apolo",
+      "period": "all",
+      "description": "Perdonado por Odiseo, le entrega el vino prodigioso que decidirá el episodio del cíclope.",
+      "references": [
+        "Odisea, 9.197"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Su codicia y demora tras la victoria le cuestan hombres a manos de los cícones.",
+      "references": [
+        "Odisea, 9.43"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La guerra prolongada en pillaje: el exceso del vencedor se paga caro.",
+    "presentGroups": [
+      "Cícones"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de los cícones, aliados de Troya, en la costa de Tracia; suele situarse cerca de la moderna Marónea. Identificación probable, no segura.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.39",
+      "quote": "Habiendo partido de Ilión, llevóme el viento al país de los cícones, a Ismaro",
+      "translator": "Segalá",
+      "epithet": "ciudad de los cícones"
+    }
+  ]
+}

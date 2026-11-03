@@ -1,0 +1,105 @@
+{
+  "id": "sicion",
+  "name": "Sición",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.9834,
+  "lng": 22.7145,
+  "pleiades_id": "570668",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad del norte del Peloponeso, entre Corinto y Acaya; en Homero, donde antiguamente reinó Adrasto. Parte del dominio de Agamenón. Identificación firme.",
+  "altitude": 100,
+  "climate": "Mediterráneo; golfo de Corinto.",
+  "resources": [
+    "Tierras de labor",
+    "Olivares"
+  ],
+  "strategicImportance": "Plaza del golfo de Corinto integrada en el gran dominio de Agamenón.",
+  "otherInhabitants": [
+    {
+      "id": "sicionios",
+      "name": "Sicionios",
+      "description": "Habitantes de la ciudad del golfo de Corinto, súbditos de Agamenón.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-adrasto",
+      "name": "Casa de Adrasto",
+      "description": "El linaje del antiguo rey Adrasto, que reinó en Sición.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "reino-adrasto",
+      "title": "Donde reinó Adrasto",
+      "date": "época heroica",
+      "description": "Sición, antigua sede del rey Adrasto, figura en el dominio de Agamenón.",
+      "references": [
+        "Ilíada, 2.572"
+      ],
+      "keyCharacters": [
+        "adrasto",
+        "agamenon"
+      ]
+    },
+    {
+      "id": "contingente-micenico",
+      "title": "En el contingente micénico",
+      "date": "época heroica",
+      "description": "La ciudad aporta hombres al gran contingente de cien naves de Agamenón.",
+      "references": [
+        "Ilíada, 2.569"
+      ],
+      "keyCharacters": [
+        "agamenon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "adrasto",
+      "name": "Adrasto",
+      "role": "rey legendario de Sición",
+      "period": "all",
+      "description": "Antiguo soberano de la ciudad, jefe de la saga de los Siete contra Tebas.",
+      "references": [
+        "Ilíada, 2.572"
+      ],
+      "route": []
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Su dominio abarca Sición entre las plazas del contingente argivo.",
+      "references": [
+        "Ilíada, 2.576"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La ciudad de Adrasto: plaza del golfo de Corinto en la órbita de Micenas.",
+    "presentGroups": [
+      "Sicionios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad del norte del Peloponeso (golfo de Corinto); en Homero, donde reinó Adrasto. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.572",
+      "quote": "los que cultivaban la tierra en Ornías, Aretirea deleitosa y Sición, donde antiguamente reinó Adrasto",
+      "translator": "Segalá",
+      "epithet": "donde reinó Adrasto"
+    }
+  ]
+}

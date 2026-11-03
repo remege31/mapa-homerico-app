@@ -1,0 +1,104 @@
+{
+  "id": "zelea",
+  "name": "Zelea",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 40.2036,
+  "lng": 27.5961,
+  "pleiades_id": "511461",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad al pie del Ida, a orillas del Esepo, patria del arquero Pándaro; aliada de Troya. En la Tróade, sin emplazamiento seguro.",
+  "altitude": "Faldas del Ida",
+  "climate": "Continental; junto al río Esepo.",
+  "resources": [
+    "Agua del Esepo",
+    "Pastos"
+  ],
+  "strategicImportance": "Patria de Pándaro, cuya flecha rompe la tregua y reanuda la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "teucros-zelea",
+      "name": "Teucros de Zelea",
+      "description": "Ricos habitantes de la ciudad al pie del Ida, que beben las aguas del Esepo.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "aliados-licaon",
+      "name": "Aliados de la casa de Licaón",
+      "description": "Los hombres de Zelea mandados por Pándaro, hijo de Licaón.",
+      "group": "aliados troyanos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-pandaro",
+      "title": "El contingente de Pándaro",
+      "date": "época heroica",
+      "description": "Los ricos teucros de Zelea, al pie del Ida, siguen a Pándaro a la guerra de Troya.",
+      "references": [
+        "Ilíada, 2.824"
+      ],
+      "keyCharacters": [
+        "pandaro"
+      ]
+    },
+    {
+      "id": "flecha-tregua",
+      "title": "La flecha que rompe la tregua",
+      "date": "época heroica",
+      "description": "Pándaro de Zelea hiere a Menelao con su arco y quiebra el juramento de paz entre los ejércitos.",
+      "references": [
+        "Ilíada, 4.104"
+      ],
+      "keyCharacters": [
+        "pandaro"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "pandaro",
+      "name": "Pándaro",
+      "role": "arquero de Zelea",
+      "period": "all",
+      "description": "Hijo de Licaón; su flecha rompe la tregua y reanuda la matanza.",
+      "references": [
+        "Ilíada, 2.826"
+      ],
+      "route": []
+    },
+    {
+      "id": "licaon",
+      "name": "Licaón",
+      "role": "padre de Pándaro",
+      "period": "all",
+      "description": "Señor de Zelea cuyo hijo conduce el contingente aliado.",
+      "references": [
+        "Ilíada, 4.89"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El arco que decide: de Zelea sale la flecha que rompe la paz y prolonga la guerra.",
+    "presentGroups": [
+      "Teucros de Zelea"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad al pie del Ida, junto al Esepo, patria de Pándaro; en la Tróade, sin emplazamiento seguro.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.824",
+      "quote": "Los ricos teucros que habitaban en Zelea, al pie del Ida, y bebían el agua del caudaloso Esepo, eran gobernados por Pándaro, hijo ilustre de Licaón",
+      "translator": "Segalá",
+      "epithet": "al pie del Ida"
+    }
+  ]
+}

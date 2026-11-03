@@ -1,0 +1,78 @@
+{
+  "id": "example-place",
+  "name": "Ciudad de Ejemplo",
+  "type": "place",
+  "pinType": "primary",
+  "lat": 0,
+  "lng": 0,
+  "weight": 1,
+  "coordNote": "Coordenada de ejemplo — reemplázala por la real.",
+  "activePeriods": ["periodo_1", "periodo_2"],
+  "corpora": [],
+  "geoDescription": "Descripción geográfica del lugar: relieve, hidrografía, posición respecto a rutas. Texto libre.",
+  "altitude": 0,
+  "climate": "Clima del lugar (texto libre).",
+  "resources": ["Recurso 1", "Recurso 2"],
+  "strategicImportance": "Por qué el lugar importó estratégicamente: cruce de rutas, defensa, puerto, etc.",
+  "otherInhabitants": [
+    {
+      "id": "pueblo-a",
+      "name": "Pueblo A",
+      "description": "Descripción breve del grupo que habitó o rodeó el lugar.",
+      "group": "afiliación cultural",
+      "period": "época en texto libre"
+    }
+  ],
+  "stories": [
+    {
+      "id": "historia-1",
+      "title": "Título de la historia",
+      "date": "época heroica",
+      "description": "Qué ocurrió aquí, en 2–4 frases.",
+      "references": ["Fuente 1, 1.1", "Fuente 2, 2.34"],
+      "keyCharacters": ["personaje-1"]
+    }
+  ],
+  "characters": [
+    {
+      "id": "personaje-1",
+      "name": "Personaje 1",
+      "role": "rol o cargo",
+      "period": "periodo_1",
+      "description": "Quién es y su relación con el lugar.",
+      "references": ["Fuente 1, 1.1"],
+      "route": ["example-place"],
+      "journeys": [
+        {
+          "name": "Nombre del viaje",
+          "route": ["example-place", "otro-lugar"],
+          "references": ["Fuente 3, 3.3"]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "Contexto cultural/religioso del lugar en 2–4 frases.",
+    "presentGroups": ["Tradición A", "Tradición B"],
+    "themes": [
+      {
+        "id": "tema-1",
+        "name": "Tema o mito comparado",
+        "appearsIn": { "tradition_a": true, "tradition_b": false },
+        "views": {
+          "tradition_a": {
+            "primarySource": "Fuente primaria (tradición A)",
+            "secondarySource": "Fuente secundaria",
+            "description": "Cómo la tradición A cuenta este tema.",
+            "differences": null,
+            "similarities": null,
+            "meaning": "Significado en la tradición A.",
+            "culturalLink": null
+          },
+          "tradition_b": null
+        }
+      }
+    ]
+  },
+  "notes": "Nota opcional al pie de la ficha del lugar."
+}

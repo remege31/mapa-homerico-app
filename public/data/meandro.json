@@ -1,0 +1,105 @@
+{
+  "id": "meandro",
+  "name": "Río Meandro",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.622,
+  "lng": 27.4713,
+  "pleiades_id": "599777",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Río de Caria y Jonia (actual Büyük Menderes), célebre por su curso sinuoso; riega el territorio de los carios, aliados de Troya. Identificación firme.",
+  "altitude": "Cauce de llanura",
+  "climate": "Fluvial; meandros célebres.",
+  "resources": [
+    "Agua",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Río de los carios: baña Mileto y el territorio del contingente de Nastes.",
+  "otherInhabitants": [
+    {
+      "id": "carios-m",
+      "name": "Carios",
+      "description": "Pueblo de bárbaro lenguaje asentado en el valle del Meandro.",
+      "group": "pueblo aliado"
+    },
+    {
+      "id": "ninfas-meandro",
+      "name": "Ninfas del Meandro",
+      "description": "Divinidades del río sinuoso de Caria.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "rio-carios",
+      "title": "El río de los carios",
+      "date": "época heroica",
+      "description": "Los carios de Mileto habitan las orillas del Meandro y las cumbres de Micale.",
+      "references": [
+        "Ilíada, 2.869"
+      ],
+      "keyCharacters": [
+        "nastes",
+        "anfimaco-m"
+      ]
+    },
+    {
+      "id": "curso-sinuoso",
+      "title": "El curso sinuoso",
+      "date": "época heroica",
+      "description": "El Meandro, proverbial por sus vueltas, dará su nombre a los recodos de todo río.",
+      "references": [
+        "Ilíada, 2.869"
+      ],
+      "keyCharacters": [
+        "nastes"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "nastes",
+      "name": "Nastes",
+      "role": "caudillo cario",
+      "period": "all",
+      "description": "Jefe de los carios del Meandro, aliados de Troya.",
+      "references": [
+        "Ilíada, 2.867"
+      ],
+      "route": []
+    },
+    {
+      "id": "anfimaco-m",
+      "name": "Anfímaco",
+      "role": "caudillo cario",
+      "period": "all",
+      "description": "Marcha a la guerra cubierto de oro; muere a manos de Aquiles.",
+      "references": [
+        "Ilíada, 2.872"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El río de los recodos: el Meandro riega a los carios de lengua extraña, aliados de Troya.",
+    "presentGroups": [
+      "Carios"
+    ],
+    "themes": []
+  },
+  "notes": "Río de Caria y Jonia (actual Büyük Menderes), de curso sinuoso; riega el territorio cario. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.869",
+      "quote": "las orillas del Meandro y las altas cumbres de Micale",
+      "translator": "Segalá",
+      "epithet": "río de los carios"
+    }
+  ]
+}

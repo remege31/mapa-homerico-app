@@ -1,0 +1,105 @@
+{
+  "id": "teba_hipoplacia",
+  "name": "Teba Hipoplacia",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.5974,
+  "lng": 27.0202,
+  "pleiades_id": "550919",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de los cilicios al pie del monte Placo, reino de Eetión, padre de Andrómaca; saqueada por Aquiles. En la Tróade meridional, sin emplazamiento seguro.",
+  "altitude": "Al pie del Placo",
+  "climate": "Continental; laderas boscosas.",
+  "resources": [
+    "Tierras de labor",
+    "Caballos"
+  ],
+  "strategicImportance": "Patria de Andrómaca: su destrucción por Aquiles antecede y ensombrece el drama de Héctor y su esposa.",
+  "otherInhabitants": [
+    {
+      "id": "cilicios",
+      "name": "Cilicios",
+      "description": "Pueblo de la Tróade meridional gobernado por Eetión.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "casa-eetion",
+      "name": "Casa de Eetión",
+      "description": "La familia de Andrómaca, aniquilada por Aquiles en el saqueo.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "caida-teba",
+      "title": "La caída de Teba",
+      "date": "época heroica",
+      "description": "Aquiles toma la populosa ciudad de los cilicios y mata a Eetión y a sus siete hijos.",
+      "references": [
+        "Ilíada, 6.414"
+      ],
+      "keyCharacters": [
+        "eetion",
+        "andromaca"
+      ]
+    },
+    {
+      "id": "duelo-andromaca",
+      "title": "El duelo de Andrómaca",
+      "date": "época heroica",
+      "description": "Andrómaca, hija de Eetión, pierde en Teba a toda su familia antes de casar con Héctor.",
+      "references": [
+        "Ilíada, 6.395"
+      ],
+      "keyCharacters": [
+        "andromaca"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "eetion",
+      "name": "Eetión",
+      "role": "rey de Teba",
+      "period": "all",
+      "description": "Padre de Andrómaca; muerto por Aquiles, que respeta sus armas al enterrarlo.",
+      "references": [
+        "Ilíada, 6.396"
+      ],
+      "route": []
+    },
+    {
+      "id": "andromaca",
+      "name": "Andrómaca",
+      "role": "princesa de Teba",
+      "period": "all",
+      "description": "Hija de Eetión y esposa de Héctor; encarna el dolor de las víctimas de la guerra.",
+      "references": [
+        "Ilíada, 6.395"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El dolor que precede al dolor: la ruina de Teba prefigura la que caerá sobre Troya.",
+    "presentGroups": [
+      "Cilicios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de los cilicios al pie del Placo, reino de Eetión y patria de Andrómaca; en la Tróade meridional, sin emplazamiento seguro.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "6.415",
+      "quote": "a mi padre matóle el divino Aquiles cuando tomó la populosa ciudad de los cilicios, Tebas, la de altas puertas",
+      "translator": "Segalá",
+      "epithet": "ciudad de los cilicios"
+    }
+  ]
+}

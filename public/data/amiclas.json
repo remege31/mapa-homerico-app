@@ -1,0 +1,104 @@
+{
+  "id": "amiclas",
+  "name": "Amiclas",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.0363,
+  "lng": 22.4502,
+  "pleiades_id": "570074",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Antigua ciudad de Laconia junto a Esparta, en el reino de Menelao; sede del culto de Apolo Amicleo. Identificación firme, al sur de Esparta.",
+  "altitude": 200,
+  "climate": "Mediterráneo; valle del Eurotas.",
+  "resources": [
+    "Tierras de labor",
+    "Santuario de Apolo"
+  ],
+  "strategicImportance": "Plaza laconia del reino de Menelao, junto a Esparta; antiguo centro del culto de Apolo.",
+  "otherInhabitants": [
+    {
+      "id": "amicleos",
+      "name": "Amicleos",
+      "description": "Habitantes de la vieja plaza laconia, súbditos de Menelao.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "culto-apolo-amicleo",
+      "name": "Culto de Apolo Amicleo",
+      "description": "El antiguo santuario del dios en la ciudad.",
+      "group": "culto"
+    }
+  ],
+  "stories": [
+    {
+      "id": "reino-menelao-am",
+      "title": "En el reino de Menelao",
+      "date": "época heroica",
+      "description": "Amiclas, con Esparta y Helos, aporta hombres al contingente de Menelao.",
+      "references": [
+        "Ilíada, 2.584"
+      ],
+      "keyCharacters": [
+        "menelao"
+      ]
+    },
+    {
+      "id": "culto-apolo-am",
+      "title": "El culto de Apolo",
+      "date": "época heroica",
+      "description": "La tradición hace de Amiclas sede antigua del culto de Apolo Amicleo.",
+      "references": [
+        "Ilíada, 2.584"
+      ],
+      "keyCharacters": [
+        "apolo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "menelao",
+      "name": "Menelao",
+      "role": "rey de Esparta",
+      "period": "all",
+      "description": "Señor de Laconia, cuyo reino comprende Amiclas.",
+      "references": [
+        "Ilíada, 2.586"
+      ],
+      "route": []
+    },
+    {
+      "id": "apolo",
+      "name": "Apolo",
+      "role": "dios arquero",
+      "period": "all",
+      "description": "Honrado en Amiclas con antiguo culto (Apolo Amicleo).",
+      "references": [
+        "Ilíada, 1.43"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El viejo culto laconio: junto a Esparta, Amiclas guarda un santuario antiguo de Apolo.",
+    "presentGroups": [
+      "Amicleos"
+    ],
+    "themes": []
+  },
+  "notes": "Antigua ciudad de Laconia junto a Esparta; sede del culto de Apolo Amicleo. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.584",
+      "quote": "poseían las ciudades de Amiclas y Helos marítima",
+      "translator": "Segalá",
+      "epithet": "junto a Esparta"
+    }
+  ]
+}

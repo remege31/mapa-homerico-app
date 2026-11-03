@@ -1,0 +1,117 @@
+{
+  "id": "salamina",
+  "name": "Salamina",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 37.9488,
+  "lng": 23.5303,
+  "pleiades_id": "580101",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla del golfo Sarónico frente al Ática; patria de Ayante Telamonio. Identificación firme con la actual Salamina.",
+  "altitude": "Isla baja",
+  "climate": "Egeo sarónico; templado.",
+  "resources": [
+    "Puertos",
+    "Astilleros"
+  ],
+  "strategicImportance": "Patria del segundo mejor guerrero aqueo tras Aquiles; sus naves se alinean junto a las atenienses.",
+  "otherInhabitants": [
+    {
+      "id": "salaminios",
+      "name": "Salaminios",
+      "description": "Habitantes de la isla, súbditos de Telamón y de su hijo Ayante.",
+      "group": "pueblo"
+    },
+    {
+      "id": "casa-telamon",
+      "name": "Casa de Telamón",
+      "description": "El linaje de Ayante y Teucro, señores de Salamina.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "naves-ayante",
+      "title": "Las naves de Ayante",
+      "date": "época heroica",
+      "description": "Ayante trae doce naves de Salamina y las sitúa junto a las de los atenienses.",
+      "references": [
+        "Ilíada, 2.557"
+      ],
+      "keyCharacters": [
+        "ayante"
+      ]
+    },
+    {
+      "id": "muralla-aqueos",
+      "title": "El baluarte de los aqueos",
+      "date": "época heroica",
+      "description": "Ayante de Salamina, escudo de siete pieles, destaca en la defensa de las naves.",
+      "references": [
+        "Ilíada, 7.206"
+      ],
+      "keyCharacters": [
+        "ayante",
+        "teucro"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ayante",
+      "name": "Ayante Telamonio",
+      "role": "rey de Salamina",
+      "period": "all",
+      "description": "El más fuerte de los aqueos tras Aquiles; muralla del ejército en la defensa.",
+      "references": [
+        "Ilíada, 7.206"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "salamina",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teucro",
+      "name": "Teucro",
+      "role": "arquero de Salamina",
+      "period": "all",
+      "description": "Hermanastro de Ayante; certero con el arco, protegido tras su escudo.",
+      "references": [
+        "Ilíada, 8.281"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La isla del gran Ayante: pequeña plaza que da a la epopeya a uno de sus mayores héroes.",
+    "presentGroups": [
+      "Salaminios"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del golfo Sarónico frente al Ática (actual Salamina); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.557",
+      "quote": "Ayax había partido de Salamina con doce naves",
+      "translator": "Segalá",
+      "epithet": "patria de Ayante"
+    }
+  ]
+}

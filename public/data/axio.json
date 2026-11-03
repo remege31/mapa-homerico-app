@@ -1,0 +1,104 @@
+{
+  "id": "axio",
+  "name": "Río Axio",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 40.7223,
+  "lng": 22.6611,
+  "pleiades_id": "491534",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Gran río de Macedonia (actual Vardar); de sus orillas vienen los peonios, aliados de Troya. Identificación firme.",
+  "altitude": "Cauce de llanura",
+  "climate": "Fluvial; corriente ancha.",
+  "resources": [
+    "Agua",
+    "Tierras ribereñas"
+  ],
+  "strategicImportance": "Río de los peonios: de sus orillas parte el contingente de Pirecmes en auxilio de Troya.",
+  "otherInhabitants": [
+    {
+      "id": "peonios",
+      "name": "Peonios",
+      "description": "Pueblo de las orillas del Axio, arqueros aliados de Troya.",
+      "group": "pueblo aliado"
+    },
+    {
+      "id": "ninfas-axio",
+      "name": "Ninfas del Axio",
+      "description": "Divinidades del gran río macedonio.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "peonios-axio",
+      "title": "Los peonios del Axio",
+      "date": "época heroica",
+      "description": "Pirecmes conduce a los peonios desde las orillas del anchuroso Axio en auxilio de Troya.",
+      "references": [
+        "Ilíada, 2.848"
+      ],
+      "keyCharacters": [
+        "pirecmes"
+      ]
+    },
+    {
+      "id": "rio-limpidas",
+      "title": "El río de límpidas aguas",
+      "date": "época heroica",
+      "description": "El Axio, cuyas aguas se esparcen por la tierra, es en el mito padre de héroes peonios como Asteropeo.",
+      "references": [
+        "Ilíada, 21.141"
+      ],
+      "keyCharacters": [
+        "asteropeo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "pirecmes",
+      "name": "Pirecmes",
+      "role": "caudillo peonio",
+      "period": "all",
+      "description": "Conduce a los peonios de corvos arcos desde el Axio a la guerra de Troya.",
+      "references": [
+        "Ilíada, 2.848"
+      ],
+      "route": []
+    },
+    {
+      "id": "asteropeo",
+      "name": "Asteropeo",
+      "role": "guerrero peonio",
+      "period": "all",
+      "description": "Nieto del río Axio; se enfrenta a Aquiles junto al Escamandro.",
+      "references": [
+        "Ilíada, 21.140"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El río de los peonios: del Axio bajan los arqueros que auxilian a Troya.",
+    "presentGroups": [
+      "Peonios"
+    ],
+    "themes": []
+  },
+  "notes": "Gran río de Macedonia (actual Vardar); patria de los peonios aliados de Troya. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.849",
+      "quote": "Pirecmes condujo los peonios, de corvos arcos, desde la lejana Amidón, de la ribera del anchuroso Axio, cuyas límpidas aguas se esparcen por la tierra.",
+      "translator": "Segalá",
+      "epithet": "de límpidas aguas"
+    }
+  ]
+}

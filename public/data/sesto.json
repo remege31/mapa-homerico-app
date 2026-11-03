@@ -1,0 +1,105 @@
+{
+  "id": "sesto",
+  "name": "Sesto",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 40.2284,
+  "lng": 26.4172,
+  "pleiades_id": "501609",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad a orillas del Helesponto, en la ribera europea, frente a Abido; guarda el paso más estrecho del estrecho. Identificación firme.",
+  "altitude": 20,
+  "climate": "Marino; corrientes del Helesponto.",
+  "resources": [
+    "Paso del estrecho",
+    "Pesca"
+  ],
+  "strategicImportance": "Plaza del cruce europeo del Helesponto, frente a Abido; aliada de Troya bajo Asio.",
+  "otherInhabitants": [
+    {
+      "id": "sestios",
+      "name": "Sestios",
+      "description": "Pobladores de la ribera europea del Helesponto, aliados de Troya.",
+      "group": "pueblo aliado"
+    },
+    {
+      "id": "aliados-asio-s",
+      "name": "Aliados de Asio",
+      "description": "El contingente de Percote, Sesto, Abido y Arisbe mandado por Asio.",
+      "group": "aliados troyanos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "cruce-helesponto",
+      "title": "El cruce del Helesponto",
+      "date": "época heroica",
+      "description": "Sesto, frente a Abido, domina el paso más estrecho del estrecho entre Europa y Asia.",
+      "references": [
+        "Ilíada, 2.836"
+      ],
+      "keyCharacters": [
+        "asio"
+      ]
+    },
+    {
+      "id": "aliados-asio-story",
+      "title": "Los aliados de Asio",
+      "date": "época heroica",
+      "description": "Sesto, con Abido y Arisbe, aporta aliados a Troya bajo Asio Hirtácida.",
+      "references": [
+        "Ilíada, 2.837"
+      ],
+      "keyCharacters": [
+        "asio",
+        "hirtaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "asio",
+      "name": "Asio Hirtácida",
+      "role": "caudillo aliado",
+      "period": "all",
+      "description": "Manda el contingente de la ribera del Helesponto en auxilio de Troya.",
+      "references": [
+        "Ilíada, 2.837"
+      ],
+      "route": []
+    },
+    {
+      "id": "hirtaco",
+      "name": "Hírtaco",
+      "role": "padre de Asio",
+      "period": "all",
+      "description": "Señor de la ribera del Helesponto cuyo hijo conduce a los aliados.",
+      "references": [
+        "Ilíada, 2.837"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La otra orilla del estrecho: Sesto guarda, frente a Abido, el cruce entre Europa y Asia.",
+    "presentGroups": [
+      "Sestios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad a orillas del Helesponto (ribera europea), frente a Abido; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.836",
+      "quote": "los que habitaban en Sesto, Abido y la divina Arisbe eran mandados por Asio Hirtácida",
+      "translator": "Segalá",
+      "epithet": "frente a Abido"
+    }
+  ]
+}

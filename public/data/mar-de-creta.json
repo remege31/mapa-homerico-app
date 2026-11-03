@@ -1,0 +1,45 @@
+{
+  "id": "mar-de-creta",
+  "name": "Mar de Creta",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 35.8,
+  "lng": 25.0,
+  "pleiades_id": "589749",
+  "weight": 3,
+  "corpora": [],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Mar al sur del Egeo, entre las Cícladas y Creta; ruta de los regresos hacia el sur y de las tormentas del cabo Malea.",
+  "altitude": 0,
+  "climate": "Marítimo mediterráneo; agitado en torno al cabo Malea.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Paso del sur del Egeo: por él se dispersan las naves en los nostoi, y la tormenta de Malea arroja a Menelao hacia Egipto y a Odiseo a la deriva.",
+  "otherInhabitants": [
+    {
+      "id": "cretenses-mar",
+      "name": "Cretenses",
+      "description": "Los pobladores de Creta, que cierra este mar por el sur.",
+      "group": "pueblo cretense"
+    },
+    {
+      "id": "cicladas-mar",
+      "name": "Cícladas",
+      "description": "Las islas del centro del Egeo que lo bordean al norte.",
+      "group": "archipiélago"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Mar de los regresos difíciles: sus tormentas dispersan a los héroes hacia el sur y lo desconocido.",
+    "presentGroups": [
+      "Cretenses"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar entre las Cícladas y Creta; Homero no lo nombra como tal."
+}

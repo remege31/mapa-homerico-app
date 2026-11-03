@@ -1,0 +1,118 @@
+{
+  "id": "lemnos",
+  "name": "Lemnos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.9,
+  "lng": 25.2,
+  "pleiades_id": "550693",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla del norte del Egeo (actual Límnos), ligada al culto de Hefesto y al abandono de Filoctetes camino de Troya. Isla histórica.",
+  "altitude": "Isla volcánica",
+  "climate": "Egeo septentrional; suelos volcánicos.",
+  "resources": [
+    "Fraguas de Hefesto",
+    "Viñedos"
+  ],
+  "strategicImportance": "Isla del dios herrero y escala de la expedición: en ella los aqueos abandonan a Filoctetes, cuyo arco será luego decisivo.",
+  "otherInhabitants": [
+    {
+      "id": "sinties",
+      "name": "Sinties",
+      "description": "Primeros pobladores que recogen y cuidan a Hefesto tras su caída del Olimpo.",
+      "group": "pueblo antiguo"
+    },
+    {
+      "id": "lemnios",
+      "name": "Lemnios",
+      "description": "Habitantes de la isla, ligados al culto del dios herrero.",
+      "group": "pueblo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "caida-hefesto",
+      "title": "La caída de Hefesto",
+      "date": "época heroica",
+      "description": "Arrojado del Olimpo por Zeus, Hefesto cae un día entero y da en Lemnos, donde los sinties lo recogen medio muerto.",
+      "references": [
+        "Ilíada, 1.590",
+        "Ilíada, 1.593"
+      ],
+      "keyCharacters": [
+        "hefesto"
+      ]
+    },
+    {
+      "id": "abandono-filoctetes",
+      "title": "El abandono de Filoctetes",
+      "date": "época heroica",
+      "description": "Camino de Troya, los aqueos dejan en Lemnos a Filoctetes, aquejado por la herida de una serpiente.",
+      "references": [
+        "Ilíada, 2.721"
+      ],
+      "keyCharacters": [
+        "filoctetes"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "hefesto",
+      "name": "Hefesto",
+      "role": "dios herrero",
+      "period": "all",
+      "description": "Caído del cielo en Lemnos; la isla queda consagrada a su culto y a sus fraguas.",
+      "references": [
+        "Ilíada, 1.593"
+      ],
+      "route": []
+    },
+    {
+      "id": "filoctetes",
+      "name": "Filoctetes",
+      "role": "arquero aqueo",
+      "period": "all",
+      "description": "Abandonado en la isla por su herida; su arco será necesario para tomar Troya.",
+      "references": [
+        "Ilíada, 2.721"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "lemnos",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "Isla del fuego y del abandono: refugio del dios herrero y prisión del héroe herido.",
+    "presentGroups": [
+      "Sinties",
+      "Lemnios"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del norte del Egeo (actual Límnos); ligada al culto de Hefesto y al abandono de Filoctetes. Isla histórica.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "1.592",
+      "quote": "Todo el día fuí rodando y a la puesta del sol caí en Lemnos.",
+      "translator": "Segalá",
+      "epithet": "donde cayó Hefesto"
+    }
+  ]
+}

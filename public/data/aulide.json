@@ -1,0 +1,106 @@
+{
+  "id": "aulide",
+  "name": "Áulide",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 38.4303,
+  "lng": 23.5937,
+  "pleiades_id": "579889",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Puerto de Beocia, en el Euripo, donde se congregó la flota aquea antes de zarpar hacia Troya. Se localiza cerca de la moderna Áulide. Emplazamiento probable.",
+  "altitude": "Puerto de estrecho",
+  "climate": "Marino; el paso del Euripo, de corrientes cambiantes.",
+  "resources": [
+    "Fondeadero",
+    "Fuente junto al altar"
+  ],
+  "strategicImportance": "Punto de reunión y partida de la expedición: en Áulide se juntan las naves y se anuncia, por un prodigio, la duración de la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "ejercito-aqueo",
+      "name": "Ejército aqueo reunido",
+      "description": "Las huestes de toda Grecia congregadas en el puerto antes de zarpar.",
+      "group": "ejército aqueo"
+    },
+    {
+      "id": "adivinos",
+      "name": "Calcas y los adivinos",
+      "description": "Los intérpretes de prodigios que guían las decisiones del ejército.",
+      "group": "adivinos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "prodigio-serpiente",
+      "title": "El prodigio de la serpiente",
+      "date": "época heroica",
+      "description": "Mientras los aqueos sacrifican, una serpiente devora ocho polluelos y a su madre; Calcas anuncia nueve años de guerra y la caída al décimo.",
+      "references": [
+        "Ilíada, 2.303",
+        "Ilíada, 2.323"
+      ],
+      "keyCharacters": [
+        "calcas",
+        "agamenon"
+      ]
+    },
+    {
+      "id": "flota-detenida",
+      "title": "La flota a la espera",
+      "date": "época heroica",
+      "description": "La hueste aguarda en Áulide el momento y los vientos propicios para partir hacia Troya.",
+      "references": [
+        "Ilíada, 2.303"
+      ],
+      "keyCharacters": [
+        "agamenon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "calcas",
+      "name": "Calcas",
+      "role": "adivino de los aqueos",
+      "period": "all",
+      "description": "Interpreta el prodigio de Áulide y, más tarde, la causa de la peste ante Troya.",
+      "references": [
+        "Ilíada, 2.322"
+      ],
+      "route": []
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Caudillo supremo que reúne y conduce la expedición desde Áulide.",
+      "references": [
+        "Ilíada, 2.612"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El presagio del comienzo: en Áulide, un signo divino fija de antemano la larga duración de la guerra.",
+    "presentGroups": [
+      "Ejército aqueo"
+    ],
+    "themes": []
+  },
+  "notes": "Puerto de Beocia, en el Euripo, donde se congregó la flota aquea antes de zarpar; se localiza cerca de la moderna Áulide. Emplazamiento probable.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.303",
+      "quote": "sois testigos de lo que ocurrió en Áulide cuando se reunieron las naves aqueas",
+      "translator": "Segalá",
+      "epithet": "donde se reunió la flota aquea"
+    }
+  ]
+}

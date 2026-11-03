@@ -1,0 +1,118 @@
+{
+  "id": "escila_caribdis",
+  "name": "Escila y Caribdis",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 38.25,
+  "lng": 15.63,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón; solidez alta",
+  "geoDescription": "Estrecho canal entre dos escollos enfrentados: en el alto, la cueva de Escila, monstruo de seis cabezas; en el bajo, bajo una higuera, el remolino de Caribdis, que sorbe y vomita el mar. La tradición lo identifica con el estrecho de Mesina, entre Italia y Sicilia.",
+  "altitude": "Escollos del estrecho",
+  "climate": "Mediterráneo; corrientes violentas y remolinos.",
+  "resources": [
+    "Corrientes del estrecho"
+  ],
+  "strategicImportance": "Paso obligado tras las Sirenas. Circe aconseja ceñirse a Escila —y perder seis hombres— antes que arriesgar toda la nave en Caribdis.",
+  "otherInhabitants": [
+    {
+      "id": "escila",
+      "name": "Escila",
+      "description": "Monstruo de doce pies y seis cuellos con horribles cabezas, oculto en una cueva alta desde la que pesca delfines y hombres.",
+      "group": "monstruo marino"
+    },
+    {
+      "id": "caribdis",
+      "name": "Caribdis",
+      "description": "Remolino que tres veces al día sorbe y vomita las aguas del mar, tragando cuanto pasa a su alcance.",
+      "group": "monstruo marino"
+    }
+  ],
+  "stories": [
+    {
+      "id": "paso-estrecho",
+      "title": "El paso del estrecho",
+      "date": "época heroica",
+      "description": "Para no perder la nave en Caribdis, Odiseo bordea el escollo de Escila, que arrebata y devora a seis de sus compañeros mientras el resto rema despavorido.",
+      "references": [
+        "Odisea, 12.234",
+        "Odisea, 12.245"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "escila"
+      ]
+    },
+    {
+      "id": "higuera-caribdis",
+      "title": "La higuera sobre Caribdis",
+      "date": "época heroica",
+      "description": "Tras el naufragio final, Odiseo pasa de nuevo por Caribdis y se salva aferrándose a la higuera que cuelga sobre el remolino hasta que el mar devuelve los restos de su balsa.",
+      "references": [
+        "Odisea, 12.431"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "caribdis"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "escila",
+      "name": "Escila",
+      "role": "monstruo de seis cabezas",
+      "period": "all",
+      "description": "Ser de doce pies y seis cuellos larguísimos que arrebata marinos desde su cueva.",
+      "references": [
+        "Odisea, 12.85"
+      ],
+      "route": []
+    },
+    {
+      "id": "caribdis",
+      "name": "Caribdis",
+      "role": "remolino devorador",
+      "period": "all",
+      "description": "Sima que sorbe y vomita el mar tres veces al día, capaz de tragar una nave entera.",
+      "references": [
+        "Odisea, 12.104"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Elige el mal menor y sacrifica a seis hombres para salvar la nave; más tarde escapa a Caribdis colgado de la higuera.",
+      "references": [
+        "Odisea, 12.244"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El dilema del mal menor: entre dos amenazas ineludibles, el mando exige elegir la pérdida más soportable.",
+    "presentGroups": [
+      "Escila",
+      "Caribdis"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Desde la Antigüedad se identifica con el estrecho de Mesina, entre Italia y Sicilia; es identificación legendaria, no probada.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "12.89",
+      "quote": "doce pies, todos deformes, y seis cuellos larguísimos, cada cual con una horrible cabeza en cuya boca hay tres filas de abundantes y apretados dientes, llenos de negra muerte.",
+      "translator": "Segalá",
+      "epithet": "Escila"
+    }
+  ]
+}

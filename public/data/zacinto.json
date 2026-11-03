@@ -1,0 +1,106 @@
+{
+  "id": "zacinto",
+  "name": "Zacinto",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 37.7872,
+  "lng": 20.8921,
+  "pleiades_id": "531155",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Isla boscosa del mar Jónico, al sur de Cefalonia; parte del reino de Odiseo y patria de veinte pretendientes. Identificación firme con la actual Zante.",
+  "altitude": "Isla boscosa",
+  "climate": "Mediterráneo insular; verdes colinas.",
+  "resources": [
+    "Bosques",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Isla del reino de Odiseo, mencionada en ambos poemas entre sus dominios y en el catálogo de las naves.",
+  "otherInhabitants": [
+    {
+      "id": "zacintios",
+      "name": "Zacintios",
+      "description": "Habitantes de la selvosa isla, súbditos del reino de Odiseo.",
+      "group": "pueblo jónico"
+    },
+    {
+      "id": "pretendientes-zacinto",
+      "name": "Pretendientes de Zacinto",
+      "description": "Veinte jóvenes de la isla entre los pretendientes de Penélope.",
+      "group": "pretendientes"
+    }
+  ],
+  "stories": [
+    {
+      "id": "selvosa-zacinto",
+      "title": "La selvosa Zacinto",
+      "date": "época heroica",
+      "description": "Zacinto figura entre las islas del reino de Odiseo y en el catálogo de las naves aqueas.",
+      "references": [
+        "Odisea, 9.24",
+        "Ilíada, 2.634"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    },
+    {
+      "id": "pretendientes-zacinto",
+      "title": "Los pretendientes de Zacinto",
+      "date": "época heroica",
+      "description": "Veinte pretendientes de Zacinto se cuentan entre los que cortejan a Penélope.",
+      "references": [
+        "Odisea, 16.250"
+      ],
+      "keyCharacters": [
+        "pretendientes-col"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Su reino abarca la boscosa Zacinto entre las islas del Jónico.",
+      "references": [
+        "Odisea, 9.24"
+      ],
+      "route": []
+    },
+    {
+      "id": "pretendientes-col",
+      "name": "Pretendientes",
+      "role": "jóvenes de las islas",
+      "period": "all",
+      "description": "Nobles de las islas vecinas que asedian la casa de Odiseo.",
+      "references": [
+        "Odisea, 16.250"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La isla verde del reino jónico: dominio de Odiseo y semillero de pretendientes.",
+    "presentGroups": [
+      "Zacintios"
+    ],
+    "themes": []
+  },
+  "notes": "Isla del mar Jónico (actual Zante); identificación firme.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.24",
+      "quote": "en contorno hay muchas islas cercanas entre sí como Duliquio, Same y la selvosa Zacinto",
+      "translator": "Segalá",
+      "epithet": "la selvosa Zacinto"
+    }
+  ]
+}

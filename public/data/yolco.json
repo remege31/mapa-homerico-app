@@ -1,0 +1,116 @@
+{
+  "id": "yolco",
+  "name": "Yolco",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.3663,
+  "lng": 22.9689,
+  "pleiades_id": "540837",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad-puerto de Tesalia, en el golfo Pagasético; en el mito, de donde zarpó la nave Argo. Contingente de Eumelo. Identificación firme, junto a la actual Volos.",
+  "altitude": 20,
+  "climate": "Continental costero; golfo Pagasético.",
+  "resources": [
+    "Puerto",
+    "Astilleros"
+  ],
+  "strategicImportance": "Puerto tesalio célebre por la partida de los Argonautas; aporta naves bajo Eumelo.",
+  "otherInhabitants": [
+    {
+      "id": "yolcios",
+      "name": "Yolcios",
+      "description": "Habitantes del puerto tesalio del golfo Pagasético.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-pelias",
+      "name": "Casa de Pelias",
+      "description": "El linaje real de Yolco, que envió a Jasón por el vellocino.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "puerto-argonautas",
+      "title": "El puerto de los Argonautas",
+      "date": "época heroica",
+      "description": "De Yolco, según la tradición, zarpó Jasón con la nave Argo en busca del vellocino de oro.",
+      "references": [
+        "Ilíada, 2.712"
+      ],
+      "keyCharacters": [
+        "jason"
+      ]
+    },
+    {
+      "id": "contingente-eumelo-y",
+      "title": "En el contingente de Eumelo",
+      "date": "época heroica",
+      "description": "Yolco, con Feras, aporta once naves tesalias bajo Eumelo.",
+      "references": [
+        "Ilíada, 2.712"
+      ],
+      "keyCharacters": [
+        "eumelo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "jason",
+      "name": "Jasón",
+      "role": "capitán de los Argonautas",
+      "period": "all",
+      "description": "Zarpa de Yolco con la Argo; su hijo Euneo abastecerá de vino a los aqueos.",
+      "references": [
+        "Ilíada, 7.469"
+      ],
+      "route": []
+    },
+    {
+      "id": "eumelo",
+      "name": "Eumelo",
+      "role": "caudillo tesalio",
+      "period": "all",
+      "description": "Conduce el contingente de Yolco y Feras ante Troya.",
+      "references": [
+        "Ilíada, 2.714"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "yolco",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "El puerto de la Argo: Yolco enlaza la gesta de los Argonautas con la guerra de Troya.",
+    "presentGroups": [
+      "Yolcios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad-puerto de Tesalia en el golfo Pagasético (junto a Volos); cuna de los Argonautas. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.712",
+      "quote": "Beba, Gláfiras y Yaolco bien edificada",
+      "translator": "Segalá",
+      "epithet": "Yaolco bien edificada"
+    }
+  ]
+}

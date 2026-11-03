@@ -1,0 +1,117 @@
+{
+  "id": "filace",
+  "name": "Fílace",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.321,
+  "lng": 22.799,
+  "pleiades_id": "541053",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Tesalia (Ftiótide), reino de Protesilao, el primer aqueo muerto en Troya. En Tesalia, sin emplazamiento seguro.",
+  "altitude": "Llano tesalio",
+  "climate": "Continental; llanura fértil.",
+  "resources": [
+    "Tierras de labor",
+    "Caballos"
+  ],
+  "strategicImportance": "Patria de Protesilao, cuya muerte al desembarcar abre el cómputo de las pérdidas aqueas.",
+  "otherInhabitants": [
+    {
+      "id": "filacenses",
+      "name": "Habitantes de Fílace",
+      "description": "Pobladores de la ciudad tesalia y de sus plazas vecinas.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "subditos-protesilao",
+      "name": "Súbditos de Protesilao",
+      "description": "Las cuarenta naves quedadas sin su rey tras su muerte.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "reino-protesilao",
+      "title": "El reino de Protesilao",
+      "date": "época heroica",
+      "description": "Fílace y sus ciudades vecinas envían cuarenta naves a Troya bajo Protesilao.",
+      "references": [
+        "Ilíada, 2.695"
+      ],
+      "keyCharacters": [
+        "protesilao"
+      ]
+    },
+    {
+      "id": "primero-caer",
+      "title": "El primero en caer",
+      "date": "época heroica",
+      "description": "Protesilao de Fílace, primero en saltar a tierra troyana, es también el primero en morir.",
+      "references": [
+        "Ilíada, 2.701"
+      ],
+      "keyCharacters": [
+        "protesilao",
+        "podarces"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "protesilao",
+      "name": "Protesilao",
+      "role": "rey de Fílace",
+      "period": "all",
+      "description": "Primer aqueo muerto en la guerra; su túmulo se alza junto al Helesponto.",
+      "references": [
+        "Ilíada, 2.698"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "filace",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "podarces",
+      "name": "Podarces",
+      "role": "hermano de Protesilao",
+      "period": "all",
+      "description": "Toma el mando del contingente de Fílace tras la muerte de su hermano.",
+      "references": [
+        "Ilíada, 2.704"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El primer duelo: de Fílace parte el héroe cuya muerte inaugura las pérdidas de la guerra.",
+    "presentGroups": [
+      "Habitantes de Fílace"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Tesalia (Ftiótide), reino de Protesilao; sin emplazamiento seguro.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.695",
+      "quote": "Los que habitaban en Fílace, Píraso florida",
+      "translator": "Segalá",
+      "epithet": "patria de Protesilao"
+    }
+  ]
+}

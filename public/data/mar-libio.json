@@ -1,0 +1,48 @@
+{
+  "id": "mar-libio",
+  "name": "Mar Libio",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 34.2,
+  "lng": 24.5,
+  "pleiades_id": "716590",
+  "weight": 2,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Mar al sur de Creta, hacia la costa de Libia (norte de África); en la Odisea, aguas de las derivas meridionales hacia los lotófagos.",
+  "altitude": 0,
+  "climate": "Marítimo cálido; próximo al litoral africano.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Aguas meridionales de las errancias: rumbo de la deriva hacia los lotófagos y de la ruta egipcia de Menelao.",
+  "otherInhabitants": [
+    {
+      "id": "libios-lotofagos",
+      "name": "Libios y lotófagos",
+      "description": "Pueblos de la costa africana, entre ellos los comedores de loto.",
+      "group": "pueblos"
+    },
+    {
+      "id": "cretenses-libio",
+      "name": "Cretenses",
+      "description": "Los pobladores de Creta, que cierra este mar por el norte.",
+      "group": "pueblo cretense"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Mar del sur y del olvido: hacia sus costas africanas deriva Odiseo, al país de los lotófagos.",
+    "presentGroups": [
+      "Libios",
+      "Lotófagos"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar al sur de Creta, hacia Libia; Homero nombra la tierra de Libia, no este mar como tal."
+}

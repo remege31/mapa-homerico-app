@@ -1,0 +1,106 @@
+{
+  "id": "sirenas",
+  "name": "Isla de las Sirenas",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 40.58,
+  "lng": 14.43,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón; solidez alta",
+  "geoDescription": "Escollos junto a un prado florido donde las Sirenas cantan rodeadas de osamentas de los marinos que hechizaron. La tradición los sitúa en los islotes Sirenusas (Li Galli), frente a la península sorrentina.",
+  "altitude": "Islotes rocosos",
+  "climate": "Mediterráneo; mar en calma cuando cantan las Sirenas.",
+  "resources": [
+    "Prado costero"
+  ],
+  "strategicImportance": "Prueba de la seducción mortal del canto: Odiseo escucha atado al mástil mientras sus hombres reman con los oídos taponados con cera.",
+  "otherInhabitants": [
+    {
+      "id": "sirenas-seres",
+      "name": "Sirenas",
+      "description": "Seres de canto irresistible que atraen a los navegantes hacia la muerte; en Homero moran en una pradera sembrada de huesos.",
+      "group": "seres míticos"
+    },
+    {
+      "id": "marinos-perdidos",
+      "name": "Marinos hechizados",
+      "description": "Navegantes que, cautivados por el canto, murieron en el prado y cuyos huesos se pudren al sol.",
+      "group": "víctimas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "canto-sirenas",
+      "title": "El canto de las Sirenas",
+      "date": "época heroica",
+      "description": "Siguiendo el consejo de Circe, Odiseo tapa con cera los oídos de sus hombres y se hace atar al mástil para oír el canto sin perderse. Cuanto más suplica ser desatado, más fuerte lo amarran hasta rebasar los escollos.",
+      "references": [
+        "Odisea, 12.166",
+        "Odisea, 12.184"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "sirenas-seres"
+      ]
+    },
+    {
+      "id": "prado-huesos",
+      "title": "El prado de los huesos",
+      "date": "época heroica",
+      "description": "Circe había advertido del prado florido donde las Sirenas cantan entre montones de huesos y pieles resecas de sus víctimas.",
+      "references": [
+        "Odisea, 12.45"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "sirenas-seres"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "sirenas-seres",
+      "name": "Las Sirenas",
+      "role": "cantoras del mar",
+      "period": "all",
+      "description": "Voces que prometen todo saber —incluso lo ocurrido en Troya— para retener y perder al navegante.",
+      "references": [
+        "Odisea, 12.184"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Único mortal que oye el canto y sobrevive, atado al mástil por su propio mandato.",
+      "references": [
+        "Odisea, 12.178"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El deseo de saberlo todo como trampa: la promesa de conocimiento absoluto conduce a la muerte si no se domina.",
+    "presentGroups": [
+      "Sirenas"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. La tradición sitúa a las Sirenas en los islotes Sirenusas (Li Galli), frente a la península sorrentina, o cerca de Capri; es localización legendaria, no probada.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "12.184",
+      "quote": "¡Ea, célebre Ulises, gloria insigne de los aqueos! Acércate y detén la nave para que oigas nuestra voz.",
+      "translator": "Segalá",
+      "epithet": "el canto de las Sirenas"
+    }
+  ]
+}

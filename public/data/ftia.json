@@ -1,0 +1,104 @@
+{
+  "id": "ftia",
+  "name": "Ftía",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.2883,
+  "lng": 22.3869,
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Región del sur de Tesalia, patria de Aquiles y los mirmidones; tierra fértil, 'criadora de hombres'. En la Ftiótide, sin capital segura.",
+  "altitude": "Llanura tesalia",
+  "climate": "Continental; tierra fértil.",
+  "resources": [
+    "Tierras de labor",
+    "Caballos"
+  ],
+  "strategicImportance": "Hogar de Aquiles: el lugar al que amenaza con volver y que evoca como refugio frente a la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "mirmidones",
+      "name": "Mirmidones",
+      "description": "Pueblo de Aquiles, guerreros de la Ftía que combaten a sus órdenes.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "subditos-peleo",
+      "name": "Súbditos de Peleo",
+      "description": "Los hombres del reino del anciano Peleo, padre de Aquiles.",
+      "group": "pueblo aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "patria-aquiles",
+      "title": "La patria de Aquiles",
+      "date": "época heroica",
+      "description": "Ftía, tierra de Peleo y de los mirmidones, es el hogar al que Aquiles amenaza con volver.",
+      "references": [
+        "Ilíada, 1.155"
+      ],
+      "keyCharacters": [
+        "aquiles",
+        "peleo"
+      ]
+    },
+    {
+      "id": "regreso-sonado",
+      "title": "El regreso soñado",
+      "date": "época heroica",
+      "description": "En su cólera, Aquiles evoca la fértil Ftía como refugio lejos de la afrenta y la guerra.",
+      "references": [
+        "Ilíada, 9.363"
+      ],
+      "keyCharacters": [
+        "aquiles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "príncipe de los mirmidones",
+      "period": "all",
+      "description": "El mayor guerrero aqueo; su patria es la fértil Ftía, a la que anhela volver.",
+      "references": [
+        "Ilíada, 1.155"
+      ],
+      "route": []
+    },
+    {
+      "id": "peleo",
+      "name": "Peleo",
+      "role": "rey de Ftía",
+      "period": "all",
+      "description": "Anciano padre de Aquiles; su reino es el hogar lejano del héroe.",
+      "references": [
+        "Ilíada, 9.252"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El hogar del héroe: la fértil Ftía es el contrapunto pacífico de la cólera de Aquiles.",
+    "presentGroups": [
+      "Mirmidones"
+    ],
+    "themes": []
+  },
+  "notes": "Región del sur de Tesalia (Ftiótide), patria de Aquiles y los mirmidones; sin capital segura.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "1.155",
+      "quote": "la fértil Ptía, criadora de hombres",
+      "translator": "Segalá",
+      "epithet": "patria de Aquiles"
+    }
+  ]
+}

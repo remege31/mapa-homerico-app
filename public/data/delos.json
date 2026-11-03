@@ -1,0 +1,117 @@
+{
+  "id": "delos",
+  "name": "Delos",
+  "type": "place",
+  "pinType": "lugar_sagrado",
+  "importance": "primario",
+  "status": "historico",
+  "lat": 37.3947,
+  "lng": 25.2708,
+  "pleiades_id": "599588",
+  "weight": 4,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Pequeña isla de las Cícladas, santuario panhelénico de Apolo y lugar de su nacimiento junto a Ártemis.",
+  "altitude": 112,
+  "climate": "Mediterráneo insular, árido.",
+  "resources": [
+    "Santuario y peregrinación",
+    "Puerto sagrado"
+  ],
+  "strategicImportance": "Centro religioso del Egeo; Odiseo evoca el altar de Apolo en Delos.",
+  "otherInhabitants": [
+    {
+      "id": "sacerdotes-delos",
+      "name": "Sacerdotes de Apolo",
+      "description": "Guardianes del santuario.",
+      "group": "culto de Apolo"
+    },
+    {
+      "id": "peregrinos-delos",
+      "name": "Peregrinos panhelénicos",
+      "description": "Griegos de muchas ciudades que acuden al santuario de Apolo en Delos.",
+      "group": "peregrinos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "palmera-delos",
+      "title": "La palmera de Delos",
+      "date": "época heroica",
+      "description": "Odiseo compara a Nausícaa con la joven palmera que vio junto al altar de Apolo en Delos.",
+      "references": [
+        "Odisea, 6.162"
+      ],
+      "keyCharacters": [
+        "apolo"
+      ]
+    },
+    {
+      "id": "cuna-apolo",
+      "title": "Cuna de Apolo y Ártemis",
+      "date": "época mítica",
+      "description": "La tradición hace de Delos la isla donde Leto dio a luz a Apolo y a Ártemis, de ahí su rango de santuario panhelénico.",
+      "references": [
+        "Himno homérico a Apolo, 14"
+      ],
+      "keyCharacters": [
+        "leto",
+        "apolo",
+        "artemis"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "apolo",
+      "name": "Apolo",
+      "role": "dios de Delos",
+      "period": "all",
+      "description": "Nacido en Delos según el Himno homérico a Apolo.",
+      "references": [
+        "Himno a Apolo, 16"
+      ],
+      "route": []
+    },
+    {
+      "id": "leto",
+      "name": "Leto (Latona)",
+      "role": "madre de Apolo y Ártemis",
+      "period": "all",
+      "description": "Diosa que, errante, halló en Delos el lugar para dar a luz a sus mellizos divinos.",
+      "references": [
+        "Himno homérico a Apolo, 25"
+      ],
+      "route": []
+    },
+    {
+      "id": "artemis",
+      "name": "Ártemis",
+      "role": "diosa cazadora",
+      "period": "all",
+      "description": "Hermana melliza de Apolo, nacida en Delos.",
+      "references": [
+        "Himno homérico a Apolo, 15"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Santuario panhelénico; oráculo y culto de Apolo.",
+    "presentGroups": [
+      "Culto de Apolo"
+    ],
+    "themes": []
+  },
+  "notes": "Isla histórica con extenso yacimiento arqueológico.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "6.162",
+      "quote": "un joven retoño de palmera, que creció en Delos, junto al ara de Apolo",
+      "translator": "Segalá",
+      "epithet": "junto al ara de Apolo"
+    }
+  ]
+}

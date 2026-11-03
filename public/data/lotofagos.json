@@ -1,0 +1,105 @@
+{
+  "id": "lotofagos",
+  "name": "Tierra de los Lotófagos",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 33.8,
+  "lng": 10.85,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Heródoto (tradición); solidez media",
+  "geoDescription": "Costa de un pueblo pacífico que se alimenta del loto, fruto que borra el deseo de regresar. La tradición (Heródoto) la sitúa en el litoral de Libia, hacia la isla de los Lotófagos (Djerba).",
+  "altitude": "Costa baja",
+  "climate": "Cálido y seco, litoral norteafricano.",
+  "resources": [
+    "Loto (fruto del olvido)"
+  ],
+  "strategicImportance": "Primera escala tras la tormenta del cabo Malea; el loto amenaza el nostos al disolver la memoria del hogar.",
+  "otherInhabitants": [
+    {
+      "id": "lotofagos-pueblo",
+      "name": "Lotófagos",
+      "description": "Pueblo apacible que ofrece a los forasteros el loto en vez de hacerles daño.",
+      "group": "pueblo mítico"
+    },
+    {
+      "id": "companeros-loto",
+      "name": "Compañeros hechizados",
+      "description": "Marinos que, tras probar el loto, solo quieren quedarse a comerlo y olvidan la vuelta.",
+      "group": "víctimas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "fruto-olvido",
+      "title": "El fruto del olvido",
+      "date": "época heroica",
+      "description": "Tres exploradores prueban el loto y pierden la voluntad de volver; Odiseo los arrastra atados a las naves.",
+      "references": [
+        "Odisea, 9.82",
+        "Odisea, 9.94"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "lotofagos-col"
+      ]
+    },
+    {
+      "id": "primer-peligro",
+      "title": "El primer peligro del regreso",
+      "date": "época heroica",
+      "description": "El loto es una amenaza sin violencia: disuelve el recuerdo de la patria y del propio nombre.",
+      "references": [
+        "Odisea, 9.97"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Salva a los suyos arrancándolos por la fuerza a la dulzura del loto.",
+      "references": [
+        "Odisea, 9.98"
+      ],
+      "route": []
+    },
+    {
+      "id": "lotofagos-col",
+      "name": "Lotófagos",
+      "role": "pueblo del loto",
+      "period": "all",
+      "description": "Comedores del florido manjar que hospedan sin malicia pero encadenan por el olvido.",
+      "references": [
+        "Odisea, 9.84"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La seducción del olvido: el mayor peligro no es la violencia, sino renunciar al regreso.",
+    "presentGroups": [
+      "Lotófagos"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Heródoto situó a los lotófagos en la costa de Libia (hacia la isla de Djerba); es identificación legendaria. No se sabe con certeza.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.92",
+      "quote": "los lotófagos, que no tramaron ciertamente la perdición de nuestros amigos; pero les dieron a comer loto",
+      "translator": "Segalá",
+      "epithet": "los que comen loto"
+    }
+  ]
+}

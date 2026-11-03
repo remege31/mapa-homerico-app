@@ -1,0 +1,104 @@
+{
+  "id": "citera",
+  "name": "Citera",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 36.15,
+  "lng": 23.0,
+  "pleiades_id": "570186",
+  "weight": 3,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Isla al sur del cabo Malea, primer punto que Odiseo no logra doblar cuando la tormenta lo arroja hacia el mundo de las maravillas. Identificación firme con la actual Citera (Kýthira).",
+  "altitude": "Isla rocosa",
+  "climate": "Mediterráneo; expuesta a los vientos de Malea.",
+  "resources": [
+    "Puertos",
+    "Púrpura"
+  ],
+  "strategicImportance": "Umbral entre el mundo conocido y las tierras fabulosas: al no doblar Citera, Odiseo entra en nueve días de deriva.",
+  "otherInhabitants": [
+    {
+      "id": "citerios",
+      "name": "Citerios",
+      "description": "Habitantes de la isla, en la ruta marítima del sur del Peloponeso.",
+      "group": "pueblo"
+    },
+    {
+      "id": "companeros-deriva",
+      "name": "Compañeros a la deriva",
+      "description": "La tripulación de Odiseo arrastrada más allá de Citera por la tempestad.",
+      "group": "marineros"
+    }
+  ],
+  "stories": [
+    {
+      "id": "desvio-malea",
+      "title": "El desvío en Malea",
+      "date": "época heroica",
+      "description": "Al doblar el cabo Malea, el Bóreas y la corriente arrastran a Odiseo más allá de Citera, hacia lo desconocido.",
+      "references": [
+        "Odisea, 9.80"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    },
+    {
+      "id": "umbral-desconocido",
+      "title": "Umbral de lo desconocido",
+      "date": "época heroica",
+      "description": "Citera marca el límite entre el mar conocido y las tierras fabulosas del regreso.",
+      "references": [
+        "Odisea, 9.82"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "La tempestad lo aparta de Citera y lo lanza al mundo de los prodigios.",
+      "references": [
+        "Odisea, 9.80"
+      ],
+      "route": []
+    },
+    {
+      "id": "companeros-col",
+      "name": "Compañeros de Odiseo",
+      "role": "tripulación",
+      "period": "all",
+      "description": "Arrastrados con su capitán fuera de las rutas conocidas.",
+      "references": [
+        "Odisea, 9.82"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El punto de no retorno: pasado Malea y Citera, empieza el mundo maravilloso de las errancias.",
+    "presentGroups": [
+      "Citerios"
+    ],
+    "themes": []
+  },
+  "notes": "Isla al sur del cabo Malea (actual Kýthira); identificación firme.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.81",
+      "quote": "la corriente de las olas y el Bóreas, que me desviaron al doblar el cabo de Malea, no me hubieran obligado a vagar lejos de Citera",
+      "translator": "Segalá",
+      "epithet": "más allá del cabo Malea"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "nerito",
+  "name": "Monte Nérito",
+  "type": "nature",
+  "pinType": "montania",
+  "importance": "terciario",
+  "status": "semi-legendario",
+  "lat": 38.42,
+  "lng": 20.7,
+  "weight": 2,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada; monte no localizado con certeza (D3).",
+  "geoDescription": "Monte principal de Ítaca, frondoso y visible desde el mar; hito con que Odiseo identifica su patria. Identificación ligada al macizo de la Ítaca homérica.",
+  "altitude": 800,
+  "climate": "Mediterráneo insular; laderas boscosas.",
+  "resources": [
+    "Bosques",
+    "Pastos de cabras"
+  ],
+  "strategicImportance": "Cumbre emblemática de Ítaca: el rasgo con que Odiseo reconoce y nombra su hogar.",
+  "otherInhabitants": [
+    {
+      "id": "itacenses-n",
+      "name": "Itacenses",
+      "description": "Súbditos de Odiseo que habitan al pie del monte.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "cabras-nerito",
+      "name": "Cabras del monte",
+      "description": "Rebaños salvajes de las laderas boscosas del Nérito.",
+      "group": "fauna"
+    }
+  ],
+  "stories": [
+    {
+      "id": "monte-itaca",
+      "title": "El monte de Ítaca",
+      "date": "época heroica",
+      "description": "Odiseo nombra el Nérito, frondoso y conspicuo, al describir su isla a los feacios.",
+      "references": [
+        "Odisea, 9.21"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    },
+    {
+      "id": "patria-reconocible",
+      "title": "La patria reconocible",
+      "date": "época heroica",
+      "description": "El Nérito hace de Ítaca una isla que se ve de lejos; seña de identidad del hogar de Odiseo.",
+      "references": [
+        "Odisea, 13.351"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "atenea"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Reconoce su patria por el frondoso Nérito que la corona.",
+      "references": [
+        "Odisea, 9.21"
+      ],
+      "route": []
+    },
+    {
+      "id": "atenea",
+      "name": "Atenea",
+      "role": "diosa protectora",
+      "period": "all",
+      "description": "Muestra a Odiseo, a su vuelta, los rasgos de Ítaca, entre ellos su monte.",
+      "references": [
+        "Odisea, 13.344"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La seña del hogar: el Nérito hace de Ítaca una isla reconocible desde el mar.",
+    "presentGroups": [
+      "Itacenses"
+    ],
+    "themes": []
+  },
+  "notes": "Monte principal de Ítaca, frondoso y visible; hito con que Odiseo identifica su patria. Identificación ligada a la Ítaca homérica.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.21",
+      "quote": "en ella está el monte Nérito, frondoso y espléndido",
+      "translator": "Segalá",
+      "epithet": "frondoso y espléndido"
+    }
+  ]
+}

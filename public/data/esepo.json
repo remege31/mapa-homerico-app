@@ -1,0 +1,104 @@
+{
+  "id": "esepo",
+  "name": "Río Esepo",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 40.2674,
+  "lng": 27.6022,
+  "pleiades_id": "511141",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Río de la Tróade que baja del Ida; en sus orillas se asienta Zelea, patria de Pándaro. Identificación con el actual Gönen.",
+  "altitude": "Cauce de montaña",
+  "climate": "Fluvial; caudaloso.",
+  "resources": [
+    "Agua",
+    "Pastos ribereños"
+  ],
+  "strategicImportance": "Río de la Tróade nororiental; riega Zelea, de donde parte el arquero Pándaro.",
+  "otherInhabitants": [
+    {
+      "id": "teucros-esepo",
+      "name": "Teucros de Zelea",
+      "description": "Habitantes de las orillas del Esepo, al pie del Ida.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "ninfas-esepo",
+      "name": "Ninfas del Esepo",
+      "description": "Divinidades del río troyano, como Abarbárea.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "aguas-zelea",
+      "title": "Las aguas de Zelea",
+      "date": "época heroica",
+      "description": "Los ricos teucros de Zelea beben el agua del caudaloso Esepo, al pie del Ida.",
+      "references": [
+        "Ilíada, 2.825"
+      ],
+      "keyCharacters": [
+        "pandaro"
+      ]
+    },
+    {
+      "id": "rio-troade",
+      "title": "El río de la Tróade",
+      "date": "época heroica",
+      "description": "El Esepo, que baja del Ida, marca el confín nororiental del país troyano.",
+      "references": [
+        "Ilíada, 12.21"
+      ],
+      "keyCharacters": [
+        "abarbarea"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "pandaro",
+      "name": "Pándaro",
+      "role": "arquero de Zelea",
+      "period": "all",
+      "description": "Señor de las tierras del Esepo; su flecha rompe la tregua.",
+      "references": [
+        "Ilíada, 2.826"
+      ],
+      "route": []
+    },
+    {
+      "id": "abarbarea",
+      "name": "Abarbárea",
+      "role": "ninfa del Esepo",
+      "period": "all",
+      "description": "Náyade del río, madre de guerreros troyanos.",
+      "references": [
+        "Ilíada, 6.22"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El río al pie del Ida: el Esepo riega a los teucros de Zelea y da ninfas al país troyano.",
+    "presentGroups": [
+      "Teucros de Zelea"
+    ],
+    "themes": []
+  },
+  "notes": "Río de la Tróade que baja del Ida (actual Gönen); riega Zelea. Identificación tradicional.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.825",
+      "quote": "Los ricos teucros que habitaban en Zelea, al pie del Ida, y bebían el agua del caudaloso Esepo",
+      "translator": "Segalá",
+      "epithet": "el caudaloso Esepo"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "tmolo",
+  "name": "Monte Tmolo",
+  "type": "nature",
+  "pinType": "montania",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.3237,
+  "lng": 28.1016,
+  "pleiades_id": "550937",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Monte de Lidia (Asia Menor), sobre Sardes; al pie moran los meonios, aliados de Troya. Identificación firme.",
+  "altitude": 2159,
+  "climate": "De montaña; Lidia interior.",
+  "resources": [
+    "Bosques",
+    "Oro del Pactolo"
+  ],
+  "strategicImportance": "Monte de los meonios, aliados de Troya; en la tradición, escenario de certámenes divinos.",
+  "otherInhabitants": [
+    {
+      "id": "meonios",
+      "name": "Meonios",
+      "description": "Pueblo lidio nacido al pie del nevado Tmolo, aliado de Troya.",
+      "group": "pueblo aliado"
+    },
+    {
+      "id": "ninfas-tmolo",
+      "name": "Ninfas del Tmolo",
+      "description": "Divinidades del monte lidio.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "meonios-tmolo",
+      "title": "Los meonios del Tmolo",
+      "date": "época heroica",
+      "description": "Los meonios, nacidos al pie del nevado Tmolo, acuden en auxilio de Troya bajo Mestles y Antifo.",
+      "references": [
+        "Ilíada, 2.866"
+      ],
+      "keyCharacters": [
+        "mestles",
+        "antifo-m"
+      ]
+    },
+    {
+      "id": "monte-oro",
+      "title": "El monte de oro",
+      "date": "época heroica",
+      "description": "Al pie del Tmolo corre el Pactolo, río de arenas de oro en la tradición lidia.",
+      "references": [
+        "Ilíada, 2.865"
+      ],
+      "keyCharacters": [
+        "mestles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "mestles",
+      "name": "Mestles",
+      "role": "caudillo meonio",
+      "period": "all",
+      "description": "Jefe, con Antifo, de los meonios del Tmolo aliados de Troya.",
+      "references": [
+        "Ilíada, 2.864"
+      ],
+      "route": []
+    },
+    {
+      "id": "antifo-m",
+      "name": "Antifo",
+      "role": "caudillo meonio",
+      "period": "all",
+      "description": "Con Mestles, conduce a los lidios del Tmolo.",
+      "references": [
+        "Ilíada, 2.864"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El monte de los lidios: al pie del Tmolo nacen los meonios y corre el oro del Pactolo.",
+    "presentGroups": [
+      "Meonios"
+    ],
+    "themes": []
+  },
+  "notes": "Monte de Lidia sobre Sardes; al pie moran los meonios. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.866",
+      "quote": "Tales eran los jefes de los meonios, nacidos al pie del Tmolo.",
+      "translator": "Segalá",
+      "epithet": "al pie del Tmolo"
+    }
+  ]
+}

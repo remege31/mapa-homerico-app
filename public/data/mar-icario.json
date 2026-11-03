@@ -1,0 +1,57 @@
+{
+  "id": "mar-icario",
+  "name": "Mar Icario",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 37.5,
+  "lng": 26.1,
+  "pleiades_id": "599668",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Sector del Egeo suroriental, junto a las islas egeas de Samos e Icaria; toma su nombre de la caída de Ícaro. En Homero, símil del mar embravecido.",
+  "altitude": 0,
+  "climate": "Marítimo; célebre por su fuerte oleaje.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Proverbial por su oleaje: Homero lo usa como imagen del mar agitado por los vientos.",
+  "otherInhabitants": [
+    {
+      "id": "samos-icaria",
+      "name": "Samos e Icaria",
+      "description": "Las islas del Egeo suroriental que dan nombre y borde a este mar.",
+      "group": "islas"
+    },
+    {
+      "id": "euro-noto",
+      "name": "Euro y Noto",
+      "description": "Los vientos del este y del sur que en Homero levantan sus olas.",
+      "group": "vientos"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "El mar embravecido: el Icario entra en la epopeya como imagen del oleaje que los vientos alzan.",
+    "presentGroups": [
+      "Samios",
+      "Icarios"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del Egeo suroriental (Samos e Icaria); el único de estos mares que Homero nombra literalmente.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.144",
+      "quote": "Agitóse la junta como las grandes olas que en el mar Icario levantan el Euro y el Noto cayendo impetuosos de las nubes amontonadas por el padre Júpiter.",
+      "translator": "Segalá",
+      "epithet": "el mar Icario"
+    }
+  ]
+}

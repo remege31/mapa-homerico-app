@@ -1,0 +1,56 @@
+{
+  "id": "helesponto",
+  "name": "Helesponto",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 40.2,
+  "lng": 26.35,
+  "pleiades_id": "501434",
+  "weight": 4,
+  "corpora": [
+    "iliada"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Estrecho entre Europa y Asia (actuales Dardanelos), frontera del teatro de la guerra; junto a él vararon las naves aqueas. Accidente geográfico real.",
+  "altitude": "Estrecho marino",
+  "climate": "Marino; corrientes fuertes entre dos mares.",
+  "resources": [
+    "Paso marítimo",
+    "Playas de varada"
+  ],
+  "strategicImportance": "Retaguardia y frontera del campamento aqueo: la flota se alinea en su orilla durante los diez años del asedio.",
+  "otherInhabitants": [
+    {
+      "id": "tracios-orilla",
+      "name": "Tracios de la orilla",
+      "description": "Aliados de Troya asentados a orillas del alborotado Helesponto.",
+      "group": "pueblo tracio"
+    },
+    {
+      "id": "naves-aqueas",
+      "name": "Naves aqueas",
+      "description": "La flota griega varada en la playa, base logística del ejército.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Umbral entre continentes: el estrecho separa y une a los dos mundos que la guerra enfrenta.",
+    "presentGroups": [
+      "Tracios"
+    ],
+    "themes": []
+  },
+  "notes": "Estrecho entre Europa y Asia (actuales Dardanelos), frontera del teatro de la guerra; junto a él vararon las naves aqueas. Accidente geográfico real.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.844",
+      "quote": "A los tracios, que viven a orillas del alborotado Helesponto, los regían Acamante y el héroe Píroo.",
+      "translator": "Segalá",
+      "epithet": "el alborotado Helesponto"
+    }
+  ]
+}

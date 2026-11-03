@@ -1,0 +1,47 @@
+{
+  "id": "mar-tirreno",
+  "name": "Mar Tirreno",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 39.8,
+  "lng": 14.2,
+  "pleiades_id": "1356",
+  "weight": 2,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Mar al oeste de Italia; en la geografía tradicional de la Odisea, escenario de las aventuras occidentales (Eolo, Circe, las Sirenas, Escila y Caribdis).",
+  "altitude": 0,
+  "climate": "Marítimo mediterráneo occidental.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Mar de las maravillas occidentales de la Odisea, según la localización antigua de las errancias de Odiseo.",
+  "otherInhabitants": [
+    {
+      "id": "escenarios-tirreno",
+      "name": "Escenarios míticos de sus costas",
+      "description": "Eea de Circe, la isla de las Sirenas, Escila y Caribdis, situados en él por la tradición.",
+      "group": "escenarios míticos"
+    },
+    {
+      "id": "islas-eolias",
+      "name": "Islas Eolias",
+      "description": "El archipiélago de Eolo, guardián de los vientos, al norte de Sicilia.",
+      "group": "archipiélago"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "El mar de los prodigios: la tradición sitúa en el Tirreno las grandes aventuras occidentales de Odiseo.",
+    "presentGroups": [
+      "Escenarios míticos"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar al oeste de Italia; Homero no lo nombra, pero la tradición ubica en él las aventuras occidentales de la Odisea."
+}

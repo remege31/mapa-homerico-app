@@ -1,0 +1,104 @@
+{
+  "id": "epidauro",
+  "name": "Epidauro",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.6331,
+  "lng": 23.1617,
+  "pleiades_id": "570228",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de la Argólide, luego célebre por el santuario de Asclepio; en Homero, 'abundosa en vides', parte del reino de Diomedes. Identificación firme.",
+  "altitude": 10,
+  "climate": "Mediterráneo; costa argólica.",
+  "resources": [
+    "Viñedos",
+    "Puerto"
+  ],
+  "strategicImportance": "Plaza vitícola de la Argólide en el contingente de Diomedes; futuro gran santuario de Asclepio.",
+  "otherInhabitants": [
+    {
+      "id": "epidaurios",
+      "name": "Epidaurios",
+      "description": "Habitantes de la costa argólica, súbditos de Diomedes.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "santuario-asclepio",
+      "name": "Santuario de Asclepio",
+      "description": "El culto sanador que hará después famosa a la ciudad.",
+      "group": "culto"
+    }
+  ],
+  "stories": [
+    {
+      "id": "abundosa-vides",
+      "title": "Epidauro, abundosa en vides",
+      "date": "época heroica",
+      "description": "La ciudad figura, con Trecén y Eyonas, en el contingente argivo de Diomedes.",
+      "references": [
+        "Ilíada, 2.561"
+      ],
+      "keyCharacters": [
+        "diomedes"
+      ]
+    },
+    {
+      "id": "cuna-medicina",
+      "title": "La cuna de la medicina",
+      "date": "época heroica",
+      "description": "La tradición posterior hará de Epidauro el gran santuario de Asclepio, dios de la medicina.",
+      "references": [
+        "Ilíada, 2.561"
+      ],
+      "keyCharacters": [
+        "asclepio"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "diomedes",
+      "name": "Diomedes",
+      "role": "rey de Argos",
+      "period": "all",
+      "description": "Caudillo argivo cuyo dominio abarca la vitícola Epidauro.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "route": []
+    },
+    {
+      "id": "asclepio",
+      "name": "Asclepio",
+      "role": "dios de la medicina",
+      "period": "all",
+      "description": "Sanador cuyo culto convertirá a Epidauro en centro de curación.",
+      "references": [
+        "Ilíada, 2.731"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "De la vid a la salud: plaza argiva que la tradición hará santuario sanador.",
+    "presentGroups": [
+      "Epidaurios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de la Argólide (luego gran santuario de Asclepio); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.561",
+      "quote": "Epidauro en vides abundosa",
+      "translator": "Segalá",
+      "epithet": "abundosa en vides"
+    }
+  ]
+}

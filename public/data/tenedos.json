@@ -1,0 +1,105 @@
+{
+  "id": "tenedos",
+  "name": "Ténedos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 39.83,
+  "lng": 26.05,
+  "pleiades_id": "550912",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Isla frente a la Tróade (actual Bozcaada), con santuario de Apolo Esminteo; punto de referencia de la flota junto a Troya. Isla histórica.",
+  "altitude": "Isla montuosa",
+  "climate": "Egeo nororiental; vientos y buenos fondeaderos.",
+  "resources": [
+    "Santuario de Apolo",
+    "Viñedos"
+  ],
+  "strategicImportance": "Isla vecina de Troya y sede de Apolo, el dios que, ofendido por Agamenón, desata la peste sobre los aqueos.",
+  "otherInhabitants": [
+    {
+      "id": "tenedios",
+      "name": "Habitantes de Ténedos",
+      "description": "Pobladores de la isla, devotos de Apolo Esminteo.",
+      "group": "pueblo"
+    },
+    {
+      "id": "santuario-apolo",
+      "name": "Santuario de Apolo",
+      "description": "El culto isleño desde el que se invoca al dios arquero.",
+      "group": "culto"
+    }
+  ],
+  "stories": [
+    {
+      "id": "santuario-apolo",
+      "title": "El santuario de Apolo",
+      "date": "época heroica",
+      "description": "Crises invoca a Apolo, señor de Ténedos, que baja del Olimpo y siembra la peste en el campamento aqueo.",
+      "references": [
+        "Ilíada, 1.38",
+        "Ilíada, 1.43"
+      ],
+      "keyCharacters": [
+        "apolo"
+      ]
+    },
+    {
+      "id": "tenes-epónimo",
+      "title": "Tenes, héroe epónimo",
+      "date": "época heroica",
+      "description": "La tradición hace de Tenes el fundador epónimo de la isla, muerto por Aquiles al inicio de la campaña.",
+      "references": [
+        "Apolodoro, Epítome 3.26"
+      ],
+      "keyCharacters": [
+        "tenes"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "apolo",
+      "name": "Apolo",
+      "role": "dios arquero",
+      "period": "all",
+      "description": "Señor de Ténedos y de Crisa; castiga la afrenta a su sacerdote con la peste.",
+      "references": [
+        "Ilíada, 1.43"
+      ],
+      "route": []
+    },
+    {
+      "id": "tenes",
+      "name": "Tenes",
+      "role": "héroe epónimo",
+      "period": "all",
+      "description": "Figura legendaria que da nombre a la isla; la tradición lo hace caer a manos de Aquiles.",
+      "references": [
+        "Apolodoro, Epítome 3.26"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La isla del dios: vecina de Troya, Ténedos es ante todo dominio de Apolo, cuya cólera abre la Ilíada.",
+    "presentGroups": [
+      "Culto de Apolo"
+    ],
+    "themes": []
+  },
+  "notes": "Isla frente a la Tróade (actual Bozcaada); santuario de Apolo Esminteo y plaza vecina de Troya. Isla histórica. La figura de Tenes es legendaria.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "1.38",
+      "quote": "¡Óyeme, tú que llevas arco de plata, proteges a Crisa y a la divina Cila, e imperas en Ténedos poderosamente!",
+      "translator": "Segalá",
+      "epithet": "donde impera Apolo"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "abido",
+  "name": "Abido",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 40.1942,
+  "lng": 26.4113,
+  "pleiades_id": "501325",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad a orillas del Helesponto, en la ribera asiática, aliada de Troya; guarda el paso más estrecho del estrecho, frente a Sesto. Identificación firme.",
+  "altitude": "Costa del estrecho",
+  "climate": "Marino; corrientes del Helesponto.",
+  "resources": [
+    "Paso del estrecho",
+    "Pesca"
+  ],
+  "strategicImportance": "Plaza aliada de Troya que domina el cruce asiático del Helesponto, frente a Sesto.",
+  "otherInhabitants": [
+    {
+      "id": "abidenos",
+      "name": "Abidenos",
+      "description": "Pobladores de la ribera asiática del Helesponto, aliados de Troya.",
+      "group": "pueblo troyano"
+    },
+    {
+      "id": "aliados-asio",
+      "name": "Aliados de Asio",
+      "description": "El contingente de Percote, Sesto, Abido y Arisbe mandado por Asio.",
+      "group": "aliados troyanos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "aliados-helesponto",
+      "title": "Los aliados del Helesponto",
+      "date": "época heroica",
+      "description": "Abido, con Sesto y Arisbe, aporta aliados a Troya bajo Asio Hirtácida.",
+      "references": [
+        "Ilíada, 2.835"
+      ],
+      "keyCharacters": [
+        "asio"
+      ]
+    },
+    {
+      "id": "ribera-estrecho",
+      "title": "La ribera del estrecho",
+      "date": "época heroica",
+      "description": "Abido guarda el paso asiático del Helesponto, frente a Sesto en la orilla europea.",
+      "references": [
+        "Ilíada, 4.500"
+      ],
+      "keyCharacters": [
+        "democoonte"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "asio",
+      "name": "Asio Hirtácida",
+      "role": "caudillo aliado",
+      "period": "all",
+      "description": "Manda el contingente de la ribera del Helesponto en auxilio de Troya.",
+      "references": [
+        "Ilíada, 2.837"
+      ],
+      "route": []
+    },
+    {
+      "id": "democoonte",
+      "name": "Democoonte",
+      "role": "hijo de Príamo",
+      "period": "all",
+      "description": "Bastardo de Príamo llegado de Abido; cae ante Odiseo.",
+      "references": [
+        "Ilíada, 4.499"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El guardián del estrecho: Abido controla el cruce entre Asia y Europa.",
+    "presentGroups": [
+      "Abidenos"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad a orillas del Helesponto (ribera asiática), frente a Sesto; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.836",
+      "quote": "los que habitaban en Sesto, Abido y la divina Arisbe eran mandados por Asio Hirtácida",
+      "translator": "Segalá",
+      "epithet": "junto al Helesponto"
+    }
+  ]
+}

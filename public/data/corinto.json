@@ -1,0 +1,104 @@
+{
+  "id": "corinto",
+  "name": "Corinto",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 37.9054,
+  "lng": 22.8802,
+  "pleiades_id": "570182",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad del istmo que une el Peloponeso al continente, entre dos mares; en Homero, 'la opulenta Corinto', parte del reino de Agamenón. También llamada Éfira. Identificación firme.",
+  "altitude": 90,
+  "climate": "Mediterráneo; istmo entre dos golfos.",
+  "resources": [
+    "Comercio",
+    "Puertos en dos mares"
+  ],
+  "strategicImportance": "Ciudad rica del istmo, integrada en el dominio de Agamenón que aporta cien naves a la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "corintios",
+      "name": "Corintios",
+      "description": "Habitantes de la ciudad del istmo, súbditos de Agamenón.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-sisifo",
+      "name": "Casa de Sísifo",
+      "description": "El astuto linaje de la antigua Éfira, del que desciende Belerofonte.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "opulenta-corinto",
+      "title": "La opulenta Corinto",
+      "date": "época heroica",
+      "description": "Corinto figura, con Micenas, entre las ricas ciudades que aportan cien naves a Agamenón.",
+      "references": [
+        "Ilíada, 2.570"
+      ],
+      "keyCharacters": [
+        "agamenon"
+      ]
+    },
+    {
+      "id": "efira-sisifo",
+      "title": "Éfira, ciudad de Sísifo",
+      "date": "época heroica",
+      "description": "La tradición homérica recuerda la antigua Éfira (Corinto) como sede del astuto Sísifo, abuelo de Belerofonte.",
+      "references": [
+        "Ilíada, 6.152"
+      ],
+      "keyCharacters": [
+        "sisifo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Su dominio abarca la opulenta Corinto entre las plazas del contingente argivo.",
+      "references": [
+        "Ilíada, 2.570"
+      ],
+      "route": []
+    },
+    {
+      "id": "sisifo",
+      "name": "Sísifo",
+      "role": "rey legendario de Éfira",
+      "period": "all",
+      "description": "El más astuto de los hombres; funda el prestigio antiguo de la ciudad.",
+      "references": [
+        "Ilíada, 6.153"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La riqueza del istmo: encrucijada entre dos mares y plaza opulenta del mundo aqueo.",
+    "presentGroups": [
+      "Corintios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad del istmo entre dos mares (a veces llamada Éfira en Homero); identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.570",
+      "quote": "Los que poseían la bien construída ciudad de Micenas, la opulenta Corinto y la bien edificada Cleonas",
+      "translator": "Segalá",
+      "epithet": "la opulenta Corinto"
+    }
+  ]
+}

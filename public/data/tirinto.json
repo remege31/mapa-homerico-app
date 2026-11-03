@@ -1,0 +1,104 @@
+{
+  "id": "tirinto",
+  "name": "Tirinto",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.599,
+  "lng": 22.8,
+  "pleiades_id": "570740",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudadela de la Argólide, célebre por sus murallas ciclópeas; parte del reino de Diomedes. Sus ruinas confirman el gran centro micénico. Identificación firme.",
+  "altitude": 30,
+  "climate": "Mediterráneo; llanura argólica.",
+  "resources": [
+    "Ciudadela fortificada",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Plaza fuerte de la Argólide, integrada con Argos en el contingente de Diomedes.",
+  "otherInhabitants": [
+    {
+      "id": "tirintios",
+      "name": "Tirintios",
+      "description": "Habitantes de la ciudadela amurallada, súbditos de Diomedes.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "murallas-ciclopeas",
+      "name": "Murallas ciclópeas",
+      "description": "Los grandes muros de la ciudadela, atribuidos en el mito a los cíclopes.",
+      "group": "fortificación"
+    }
+  ],
+  "stories": [
+    {
+      "id": "tirinto-amurallada",
+      "title": "Tirinto amurallada",
+      "date": "época heroica",
+      "description": "La ciudad de las grandes murallas figura, con Argos, en el contingente de Diomedes.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "keyCharacters": [
+        "diomedes"
+      ]
+    },
+    {
+      "id": "cuna-heracles",
+      "title": "Cuna de Heracles",
+      "date": "época heroica",
+      "description": "La tradición hace de Tirinto la ciudad desde la que Heracles cumplió sus trabajos.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "keyCharacters": [
+        "heracles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "diomedes",
+      "name": "Diomedes",
+      "role": "rey de Argos",
+      "period": "all",
+      "description": "Caudillo del contingente argivo, que incluye la amurallada Tirinto.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "route": []
+    },
+    {
+      "id": "heracles",
+      "name": "Heracles",
+      "role": "héroe legendario",
+      "period": "all",
+      "description": "La tradición liga sus trabajos a Tirinto, plaza de la Argólide.",
+      "references": [
+        "Ilíada, 19.98"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La ciudadela de los muros ciclópeos: fuerza legendaria y centro micénico real.",
+    "presentGroups": [
+      "Tirintios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudadela de la Argólide de murallas ciclópeas; sus ruinas confirman el centro micénico. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.559",
+      "quote": "Los habitantes de Argos, Tirinto amurallada, Hermíona y Ásina",
+      "translator": "Segalá",
+      "epithet": "Tirinto amurallada"
+    }
+  ]
+}

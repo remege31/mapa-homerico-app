@@ -1,0 +1,107 @@
+{
+  "id": "eolia",
+  "name": "Eolia",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 38.47,
+  "lng": 14.95,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón/Polibio; solidez alta",
+  "geoDescription": "Isla flotante ceñida por una muralla de bronce, morada de Eolo, guardián de los vientos. La tradición antigua la identificó con las islas Eolias (Lípari), al norte de Sicilia.",
+  "altitude": "Isla amurallada",
+  "climate": "Marino; los vientos moran encerrados.",
+  "resources": [
+    "Ganado",
+    "Banquete perpetuo"
+  ],
+  "strategicImportance": "Eolo entrega a Odiseo el viento propicio para llegar a Ítaca; la codicia de los compañeros malogra el regreso ya a la vista de casa.",
+  "otherInhabitants": [
+    {
+      "id": "familia-eolo",
+      "name": "Familia de Eolo",
+      "description": "Seis hijos y seis hijas de Eolo, casados entre sí, que banquetean sin cesar en el palacio.",
+      "group": "casa real mítica"
+    },
+    {
+      "id": "vientos",
+      "name": "Los vientos",
+      "description": "Fuerzas del cielo que Eolo ata y suelta a voluntad, encerradas en un odre de piel.",
+      "group": "fuerzas naturales"
+    }
+  ],
+  "stories": [
+    {
+      "id": "odre-vientos",
+      "title": "El odre de los vientos",
+      "date": "época heroica",
+      "description": "Eolo encierra los vientos en un odre y da a Odiseo brisa propicia; a la vista de Ítaca, los compañeros lo abren y la tempestad los devuelve.",
+      "references": [
+        "Odisea, 10.19",
+        "Odisea, 10.47"
+      ],
+      "keyCharacters": [
+        "eolo",
+        "odiseo"
+      ]
+    },
+    {
+      "id": "rechazo-eolo",
+      "title": "El rechazo de Eolo",
+      "date": "época heroica",
+      "description": "Cuando Odiseo regresa suplicante, Eolo lo expulsa por juzgarlo aborrecido de los dioses.",
+      "references": [
+        "Odisea, 10.72"
+      ],
+      "keyCharacters": [
+        "eolo",
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "eolo",
+      "name": "Eolo",
+      "role": "guardián de los vientos",
+      "period": "all",
+      "description": "Hijo de Hípotas, caro a los dioses; ata y libera los vientos a su arbitrio.",
+      "references": [
+        "Odisea, 10.2"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Recibe el don de Eolo y lo pierde por el sueño y la codicia de sus hombres.",
+      "references": [
+        "Odisea, 10.31"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El azar y la confianza traicionada: el regreso, casi logrado, se deshace por un descuido humano.",
+    "presentGroups": [
+      "Casa de Eolo"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. La tradición antigua (Estrabón, Polibio) identificó Eolia con las islas Eolias (Lípari), al norte de Sicilia; es localización legendaria.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "10.1",
+      "quote": "Llegamos a la isla Eolia, donde moraba Éolo Hipótada, caro a los inmortales dioses",
+      "translator": "Segalá",
+      "epithet": "isla flotante de Eolo"
+    }
+  ]
+}

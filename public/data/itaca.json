@@ -1,0 +1,200 @@
+{
+  "id": "itaca",
+  "name": "Ítaca",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 38.4,
+  "lng": 20.71,
+  "pleiades_id": "530906",
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Isla escarpada del mar Jónico, reino de Odiseo; puertos abrigados y montes de cabras.",
+  "altitude": 380,
+  "climate": "Mediterráneo insular.",
+  "resources": [
+    "Ganado",
+    "Puertos naturales"
+  ],
+  "strategicImportance": "Hogar y meta del regreso (nostos) de Odiseo en la Odisea.",
+  "otherInhabitants": [
+    {
+      "id": "itacenses",
+      "name": "Itacenses",
+      "description": "Súbditos de Odiseo.",
+      "group": "aqueo"
+    },
+    {
+      "id": "pretendientes",
+      "name": "Los pretendientes",
+      "description": "Nobles de Ítaca y las islas que cortejan a Penélope y consumen la hacienda de Odiseo.",
+      "group": "pretendientes"
+    },
+    {
+      "id": "casa-odiseo",
+      "name": "Casa de Odiseo",
+      "description": "El palacio y la hacienda del rey, sostenidos por Penélope y el porquerizo Eumeo en su ausencia.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "regreso",
+      "title": "El regreso de Odiseo",
+      "date": "época heroica",
+      "description": "El fin del viaje y la matanza de los pretendientes.",
+      "references": [
+        "Odisea, 13.187"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    },
+    {
+      "id": "pretendientes-itaca",
+      "title": "Los pretendientes en el palacio",
+      "date": "época heroica",
+      "description": "En ausencia de Odiseo, los nobles de Ítaca y las islas vecinas cortejan a Penélope y consumen su hacienda.",
+      "references": [
+        "Odisea, 1.245",
+        "Odisea, 2.85"
+      ],
+      "keyCharacters": [
+        "penelope",
+        "telemaco"
+      ]
+    },
+    {
+      "id": "matanza-reencuentro",
+      "title": "La matanza y el reencuentro",
+      "date": "época heroica",
+      "description": "Odiseo, vuelto de incógnito, con Telémaco da muerte a los pretendientes y se reencuentra con Penélope.",
+      "references": [
+        "Odisea, 22.1",
+        "Odisea, 23.205"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "penelope",
+        "telemaco"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Héroe del regreso, astuto y paciente.",
+      "references": [
+        "Odisea, 1.1"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "itaca",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        },
+        {
+          "name": "El regreso de Troya",
+          "route": [
+            "troya",
+            "ismaro",
+            "citera",
+            "lotofagos",
+            "ciclopes",
+            "eolia",
+            "telepilo",
+            "eea",
+            "hades",
+            "sirenas",
+            "escila_caribdis",
+            "trinacia",
+            "ogigia",
+            "esqueria",
+            "itaca"
+          ],
+          "references": [
+            "Odisea, cantos 9-13 (relato de Odiseo a los feacios)"
+          ]
+        },
+        {
+          "name": "Los cuentos cretenses (mentira)",
+          "route": [
+            "itaca",
+            "cnosos"
+          ],
+          "references": [
+            "Odisea, 13.256-286; 14.199-359 (falso relato que inventa ya en Ítaca)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penelope",
+      "name": "Penélope",
+      "role": "reina de Ítaca",
+      "period": "all",
+      "description": "Esposa de Odiseo; teje y desteje el sudario de Laertes para aplazar a los pretendientes.",
+      "references": [
+        "Odisea, 2.93",
+        "Odisea, 23.205"
+      ],
+      "route": []
+    },
+    {
+      "id": "telemaco",
+      "name": "Telémaco",
+      "role": "hijo de Odiseo",
+      "period": "all",
+      "description": "Parte en busca de noticias de su padre y combate a su lado contra los pretendientes.",
+      "references": [
+        "Odisea, 1.113",
+        "Odisea, 22.108"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "La Telemaquia",
+          "route": [
+            "itaca",
+            "pilos",
+            "esparta",
+            "same",
+            "itaca"
+          ],
+          "references": [
+            "Odisea, cantos 1-4 y 15"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "Reino insular aqueo.",
+    "presentGroups": [
+      "Itacenses"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación real discutida: la Ítaca actual frente a hipótesis alternativas.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.21",
+      "quote": "Habito la bien visible Ítaca",
+      "translator": "Segalá",
+      "epithet": "áspera, pero buena criadora de hombres"
+    }
+  ]
+}

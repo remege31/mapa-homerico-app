@@ -1,0 +1,105 @@
+{
+  "id": "quios",
+  "name": "Quíos",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 38.37,
+  "lng": 26.14,
+  "pleiades_id": "550497",
+  "weight": 3,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Gran isla del Egeo oriental, junto a la costa de Asia Menor; punto de decisión en la ruta de regreso de la flota aquea. Identificación firme con la actual Quíos.",
+  "altitude": "Isla montañosa",
+  "climate": "Egeo oriental; célebre por su vino.",
+  "resources": [
+    "Viñedos",
+    "Puertos"
+  ],
+  "strategicImportance": "Encrucijada de los nostoi: ante Quíos, los caudillos aqueos discuten la ruta de vuelta y la flota se dispersa.",
+  "otherInhabitants": [
+    {
+      "id": "quiotas",
+      "name": "Quiotas",
+      "description": "Habitantes de la isla, en la ruta de regreso de la flota.",
+      "group": "pueblo jonio"
+    },
+    {
+      "id": "flota-regreso",
+      "name": "Flota aquea de regreso",
+      "description": "Las naves de los caudillos que deliberan su rumbo ante Quíos.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ruta-vuelta",
+      "title": "La ruta de vuelta",
+      "date": "época heroica",
+      "description": "Ante Quíos, los aqueos deliberan si cruzar por alta mar o costear; el desacuerdo dispersa la flota.",
+      "references": [
+        "Odisea, 3.170"
+      ],
+      "keyCharacters": [
+        "nestor",
+        "menelao"
+      ]
+    },
+    {
+      "id": "dispersion-nostoi",
+      "title": "La dispersión de los nostoi",
+      "date": "época heroica",
+      "description": "La decisión tomada ante Quíos precipita los rumbos separados y desiguales de los héroes.",
+      "references": [
+        "Odisea, 3.160"
+      ],
+      "keyCharacters": [
+        "nestor"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "nestor",
+      "name": "Néstor",
+      "role": "rey de Pilos",
+      "period": "all",
+      "description": "Toma la ruta de alta mar por Quíos y llega pronto a casa.",
+      "references": [
+        "Odisea, 3.165"
+      ],
+      "route": []
+    },
+    {
+      "id": "menelao",
+      "name": "Menelao",
+      "role": "rey de Esparta",
+      "period": "all",
+      "description": "Alcanza a la flota en Quíos, pero su vuelta se dilatará por Egipto.",
+      "references": [
+        "Odisea, 3.168"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La suerte desigual del regreso: un mismo mar reparte destinos opuestos a los vencedores.",
+    "presentGroups": [
+      "Quiotas"
+    ],
+    "themes": []
+  },
+  "notes": "Gran isla del Egeo oriental (actual Quíos); identificación firme.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "3.170",
+      "quote": "a saber, si pasaríamos por cima de la escabrosa Quíos, hacia la isla de Psiria para dejar esta última a la izquierda, o por debajo de la primera a lo largo del ventoso Mimante.",
+      "translator": "Segalá",
+      "epithet": "la escabrosa Quíos"
+    }
+  ]
+}

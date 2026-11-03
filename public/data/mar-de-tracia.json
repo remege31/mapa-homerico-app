@@ -1,0 +1,47 @@
+{
+  "id": "mar-de-tracia",
+  "name": "Mar de Tracia",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 40.1,
+  "lng": 24.6,
+  "pleiades_id": "501639",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Sector norte del Egeo, frente a Tracia y Macedonia; batido por el frío Bóreas y sembrado de islas septentrionales (Tasos, Samotracia, Imbros).",
+  "altitude": 0,
+  "climate": "Marítimo septentrional; vientos fríos del norte.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Mar del norte, de vientos fríos: de sus orillas vienen los tracios, aliados de Troya, y desde Samotracia Poseidón contempla la guerra.",
+  "otherInhabitants": [
+    {
+      "id": "tracios-mar",
+      "name": "Tracios",
+      "description": "Pueblo de la costa septentrional, aliado de Troya.",
+      "group": "pueblo tracio"
+    },
+    {
+      "id": "islas-norte",
+      "name": "Islas del norte",
+      "description": "Tasos, Samotracia e Imbros, plazas del Egeo septentrional.",
+      "group": "islas"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "El mar frío del norte: patria de aliados tracios y atalaya de Poseidón sobre Troya.",
+    "presentGroups": [
+      "Tracios"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del norte del Egeo, frente a Tracia; Homero nombra la región de Tracia, no este mar como tal."
+}

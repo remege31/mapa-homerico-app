@@ -1,0 +1,119 @@
+{
+  "id": "trinacia",
+  "name": "Trinacia",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 37.5,
+  "lng": 14.0,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: tradición antigua (Trinacria); solidez alta",
+  "geoDescription": "Isla donde pacen los rebaños inmortales del Sol, guardados por sus hijas. La tradición antigua la identificó con Sicilia (Trinacria, 'la de tres puntas').",
+  "altitude": "Isla con pastos",
+  "climate": "Mediterráneo; vientos que retienen la nave en la playa.",
+  "resources": [
+    "Vacas del Sol",
+    "Ovejas del Sol"
+  ],
+  "strategicImportance": "Última prueba antes del naufragio final: violar el ganado sagrado de Helios sella la perdición de todos los compañeros.",
+  "otherInhabitants": [
+    {
+      "id": "rebanos-sol",
+      "name": "Rebaños del Sol",
+      "description": "Siete hatos de vacas y siete de ovejas, inmortales y en número fijo, que nunca crían ni mueren.",
+      "group": "ganado sagrado"
+    },
+    {
+      "id": "hijas-helios",
+      "name": "Faetusa y Lampetía",
+      "description": "Ninfas hijas de Helios que apacientan y velan por el ganado divino.",
+      "group": "ninfas pastoras"
+    }
+  ],
+  "stories": [
+    {
+      "id": "vacas-sol",
+      "title": "Las vacas del Sol",
+      "date": "época heroica",
+      "description": "Retenidos por los vientos y agotadas las provisiones, los hombres, azuzados por Euríloco, sacrifican el ganado prohibido.",
+      "references": [
+        "Odisea, 12.127",
+        "Odisea, 12.343"
+      ],
+      "keyCharacters": [
+        "euriloco",
+        "helios"
+      ]
+    },
+    {
+      "id": "castigo-zeus",
+      "title": "El castigo de Zeus",
+      "date": "época heroica",
+      "description": "Helios exige venganza y Zeus hunde la nave con un rayo; solo Odiseo sobrevive.",
+      "references": [
+        "Odisea, 12.376",
+        "Odisea, 12.415"
+      ],
+      "keyCharacters": [
+        "helios",
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "helios",
+      "name": "Helios",
+      "role": "el Sol",
+      "period": "all",
+      "description": "Dueño de los rebaños inmortales; reclama a Zeus el castigo de la afrenta.",
+      "references": [
+        "Odisea, 12.374"
+      ],
+      "route": []
+    },
+    {
+      "id": "euriloco",
+      "name": "Euríloco",
+      "role": "compañero de Odiseo",
+      "period": "all",
+      "description": "Convence a los hambrientos de matar las vacas mientras Odiseo duerme.",
+      "references": [
+        "Odisea, 12.339"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Único superviviente por no haber tocado el ganado sagrado.",
+      "references": [
+        "Odisea, 12.397"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El límite sagrado: el hambre no excusa la transgresión, y su castigo alcanza a todos.",
+    "presentGroups": [
+      "Ganado de Helios"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. La tradición antigua identificó Trinacia/Trinacria con Sicilia; es identificación legendaria.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "12.127",
+      "quote": "Llegarás más tarde a la isla de Trinacria, donde pacen las muchas vacas y pingües ovejas del Sol.",
+      "translator": "Segalá",
+      "epithet": "las vacas del Sol"
+    }
+  ]
+}

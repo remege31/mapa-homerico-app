@@ -1,0 +1,117 @@
+{
+  "id": "tegea",
+  "name": "Tegea",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.464,
+  "lng": 22.429,
+  "pleiades_id": "570707",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Arcadia, en el interior del Peloponeso; contingente arcadio bajo Agapenor. Identificación firme.",
+  "altitude": 660,
+  "climate": "Continental; altiplano arcadio.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado"
+  ],
+  "strategicImportance": "Plaza arcadia cuyo contingente, sin experiencia marina, navega en naves prestadas por Agamenón.",
+  "otherInhabitants": [
+    {
+      "id": "tegeatas",
+      "name": "Tegeatas",
+      "description": "Habitantes de la ciudad arcadia del interior peninsular.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "arcadios-agapenor",
+      "name": "Arcadios de Agapenor",
+      "description": "El contingente de tierra adentro mandado por Agapenor.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "arcadios-tegea",
+      "title": "Los arcadios de Tegea",
+      "date": "época heroica",
+      "description": "Tegea y Mantinea aportan hombres bajo Agapenor, en naves cedidas por Agamenón.",
+      "references": [
+        "Ilíada, 2.607"
+      ],
+      "keyCharacters": [
+        "agapenor",
+        "agamenon"
+      ]
+    },
+    {
+      "id": "pueblo-interior",
+      "title": "Pueblo del interior",
+      "date": "época heroica",
+      "description": "Los arcadios, gente de tierra adentro, ignoraban las cosas del mar y necesitaron naves prestadas.",
+      "references": [
+        "Ilíada, 2.614"
+      ],
+      "keyCharacters": [
+        "agapenor"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "agapenor",
+      "name": "Agapenor",
+      "role": "caudillo arcadio",
+      "period": "all",
+      "description": "Jefe del contingente de Tegea y Arcadia ante Troya.",
+      "references": [
+        "Ilíada, 2.609"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "tegea",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Presta las naves a los arcadios, ajenos al mar.",
+      "references": [
+        "Ilíada, 2.612"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La gente sin mar: Arcadia aporta soldados de tierra adentro que dependen de naves ajenas.",
+    "presentGroups": [
+      "Tegeatas"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Arcadia, interior del Peloponeso; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.607",
+      "quote": "los que poseían las ciudades de Tegea, Mantinea deliciosa",
+      "translator": "Segalá",
+      "epithet": "en Arcadia"
+    }
+  ]
+}

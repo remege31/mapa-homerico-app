@@ -1,0 +1,106 @@
+{
+  "id": "pelion",
+  "name": "Monte Pelión",
+  "type": "nature",
+  "pinType": "montania",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.437,
+  "lng": 23.046,
+  "pleiades_id": "541021",
+  "weight": 2,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Monte boscoso de Tesalia, junto al golfo Pagasético; en el mito, morada del centauro Quirón y origen del fresno con que se hizo la lanza de Aquiles. Identificación firme.",
+  "altitude": 1624,
+  "climate": "De montaña; laderas boscosas.",
+  "resources": [
+    "Bosques de fresnos",
+    "Caza"
+  ],
+  "strategicImportance": "Monte de Quirón: de su fresno salió la lanza de Aquiles, y en él se educaron héroes.",
+  "otherInhabitants": [
+    {
+      "id": "centauros",
+      "name": "Centauros",
+      "description": "Seres mitad hombre mitad caballo que habitan las laderas del Pelión.",
+      "group": "seres míticos"
+    },
+    {
+      "id": "ninfas-pelion",
+      "name": "Ninfas del Pelión",
+      "description": "Divinidades del monte boscoso.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "fresno-lanza",
+      "title": "El fresno de la lanza",
+      "date": "época heroica",
+      "description": "Del Pelión se cortó el fresno de la lanza que solo Aquiles podía manejar, regalo de Quirón a Peleo.",
+      "references": [
+        "Ilíada, 16.143"
+      ],
+      "keyCharacters": [
+        "quiron",
+        "aquiles"
+      ]
+    },
+    {
+      "id": "morada-quiron",
+      "title": "La morada de Quirón",
+      "date": "época heroica",
+      "description": "La tradición hace del Pelión la cueva del sabio centauro Quirón, maestro de héroes.",
+      "references": [
+        "Ilíada, 16.143"
+      ],
+      "keyCharacters": [
+        "quiron"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "quiron",
+      "name": "Quirón",
+      "role": "centauro sabio",
+      "period": "all",
+      "description": "Maestro de héroes; da a Peleo el fresno del Pelión que será la lanza de Aquiles.",
+      "references": [
+        "Ilíada, 16.143"
+      ],
+      "route": []
+    },
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "príncipe de los mirmidones",
+      "period": "all",
+      "description": "Único capaz de blandir la pesada lanza de fresno del Pelión.",
+      "references": [
+        "Ilíada, 16.140"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El monte del centauro: bosque de Quirón y cuna de las armas y la crianza de los héroes.",
+    "presentGroups": [
+      "Centauros"
+    ],
+    "themes": []
+  },
+  "notes": "Monte boscoso de Tesalia junto al golfo Pagasético; morada mítica de Quirón. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "16.143",
+      "quote": "había sido cortada de un fresno de la cumbre del Pelión",
+      "translator": "Segalá",
+      "epithet": "el fresno del Pelión"
+    }
+  ]
+}

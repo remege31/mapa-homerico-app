@@ -1,0 +1,104 @@
+{
+  "id": "simoente",
+  "name": "Río Simoente",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.9617,
+  "lng": 26.248,
+  "pleiades_id": "550883",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Río de la Tróade que baja del Ida y se une al Escamandro en la llanura de Troya; escenario de combates. Identificación con el actual Dümrek.",
+  "altitude": "Cauce de llanura",
+  "climate": "Fluvial; crecidas de primavera.",
+  "resources": [
+    "Agua",
+    "Vados"
+  ],
+  "strategicImportance": "Segundo río de la llanura troyana; junto al Escamandro enmarca el campo de batalla.",
+  "otherInhabitants": [
+    {
+      "id": "ninfas-simoente",
+      "name": "Ninfas del Simoente",
+      "description": "Divinidades del río de la Tróade.",
+      "group": "ninfas"
+    },
+    {
+      "id": "caidos-simoente",
+      "name": "Caídos en sus riberas",
+      "description": "Guerreros muertos a orillas del río durante la guerra.",
+      "group": "difuntos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "rios-juntan",
+      "title": "Donde los ríos se juntan",
+      "date": "época heroica",
+      "description": "Hera detiene su carro donde el Simoente y el Escamandro unen sus aguas.",
+      "references": [
+        "Ilíada, 5.773"
+      ],
+      "keyCharacters": [
+        "hera"
+      ]
+    },
+    {
+      "id": "campo-simoente",
+      "title": "El campo de batalla",
+      "date": "época heroica",
+      "description": "A orillas del Simoente cae Simoisio, el joven troyano nacido junto a sus riberas.",
+      "references": [
+        "Ilíada, 4.474"
+      ],
+      "keyCharacters": [
+        "simoisio"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "simoisio",
+      "name": "Simoisio",
+      "role": "joven guerrero troyano",
+      "period": "all",
+      "description": "Nacido a orillas del Simoente, que le dio nombre; cae ante Ayante.",
+      "references": [
+        "Ilíada, 4.474"
+      ],
+      "route": []
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "role": "reina de los dioses",
+      "period": "all",
+      "description": "Detiene su carro donde el Simoente une sus aguas con el Escamandro.",
+      "references": [
+        "Ilíada, 5.773"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El segundo río de Troya: con el Escamandro, el Simoente ciñe el campo de batalla.",
+    "presentGroups": [
+      "Ninfas del Simoente"
+    ],
+    "themes": []
+  },
+  "notes": "Río de la Tróade que baja del Ida y se une al Escamandro en la llanura de Troya (actual Dümrek). Identificación tradicional.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "5.774",
+      "quote": "Juno paró el carro en el lugar donde el Símois y el Escamandro juntan sus aguas",
+      "translator": "Segalá",
+      "epithet": "el Simoente (Símois)"
+    }
+  ]
+}

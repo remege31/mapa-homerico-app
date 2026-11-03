@@ -1,0 +1,117 @@
+{
+  "id": "atenas",
+  "name": "Atenas",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.9716,
+  "lng": 23.7239,
+  "pleiades_id": "579885",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad del Ática, pueblo del legendario rey Erecteo; contingente menor en la guerra de Troya. Identificación firme con Atenas.",
+  "altitude": 150,
+  "climate": "Mediterráneo; llanura ática.",
+  "resources": [
+    "Olivares",
+    "Puertos"
+  ],
+  "strategicImportance": "Ciudad del Ática que aporta cincuenta naves bajo Menesteo, hábil en ordenar las tropas.",
+  "otherInhabitants": [
+    {
+      "id": "atenienses",
+      "name": "Atenienses",
+      "description": "Habitantes del Ática, pueblo del antiguo rey Erecteo.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "pueblo-erecteo",
+      "name": "Pueblo de Erecteo",
+      "description": "Los atenienses ligados al rey nutricio criado por Atenea.",
+      "group": "pueblo aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "pueblo-erecteo",
+      "title": "El pueblo de Erecteo",
+      "date": "época heroica",
+      "description": "Atenas envía cincuenta naves bajo Menesteo, sin rival en ordenar carros e infantes.",
+      "references": [
+        "Ilíada, 2.546",
+        "Ilíada, 2.552"
+      ],
+      "keyCharacters": [
+        "menesteo"
+      ]
+    },
+    {
+      "id": "rey-nutricio",
+      "title": "El rey nutricio",
+      "date": "época heroica",
+      "description": "Erecteo, criado por Atenea y honrado en su templo, funda el prestigio antiguo de la ciudad.",
+      "references": [
+        "Ilíada, 2.547"
+      ],
+      "keyCharacters": [
+        "erecteo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "menesteo",
+      "name": "Menesteo",
+      "role": "caudillo ateniense",
+      "period": "all",
+      "description": "Jefe del contingente de Atenas; insuperable en ordenar las tropas.",
+      "references": [
+        "Ilíada, 2.552"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "atenas",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "erecteo",
+      "name": "Erecteo",
+      "role": "rey legendario de Atenas",
+      "period": "all",
+      "description": "Criado por Atenea; figura fundacional de la ciudad.",
+      "references": [
+        "Ilíada, 2.547"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El prestigio antiguo del Ática: Atenas entra en la epopeya de la mano de Erecteo y Atenea.",
+    "presentGroups": [
+      "Atenienses"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad del Ática, pueblo de Erecteo; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.546",
+      "quote": "Los que habitaban en la bien edificada ciudad de Atenas y constituían el pueblo del magnánimo Erecteo",
+      "translator": "Segalá",
+      "epithet": "pueblo de Erecteo"
+    }
+  ]
+}

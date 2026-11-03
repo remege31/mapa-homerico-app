@@ -1,0 +1,150 @@
+{
+  "id": "troya",
+  "name": "Troya",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "primario",
+  "status": "historico",
+  "lat": 39.9575,
+  "lng": 26.2389,
+  "pleiades_id": "550595",
+  "weight": 5,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Ciudadela sobre la colina de Hisarlik, dominando la llanura del Escamandro y el acceso al Helesponto.",
+  "altitude": 40,
+  "climate": "Mediterráneo, veranos secos y calurosos.",
+  "resources": [
+    "Control del estrecho",
+    "Tierras de cultivo de la llanura"
+  ],
+  "strategicImportance": "Guardiana del paso entre el Egeo y el mar Negro; escenario de la guerra de la Ilíada.",
+  "otherInhabitants": [
+    {
+      "id": "troyanos",
+      "name": "Troyanos",
+      "description": "Pueblo de la ciudad de Príamo.",
+      "group": "troyano"
+    },
+    {
+      "id": "aliados-troyanos",
+      "name": "Aliados troyanos",
+      "description": "Contingentes que acuden en defensa de Troya: dárdanos, licios, carios y tracios.",
+      "group": "aliado"
+    },
+    {
+      "id": "casa-priamo",
+      "name": "Casa de Príamo",
+      "description": "La casa real, de cincuenta cámaras para sus hijos, en la ciudadela alta.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "asedio-troya",
+      "title": "El asedio aqueo",
+      "date": "época heroica",
+      "description": "Durante diez años los aqueos sitian la ciudad de Príamo; la Ilíada narra unas pocas semanas del último año, dominadas por la cólera de Aquiles.",
+      "references": [
+        "Ilíada, 1.1",
+        "Ilíada, 2.803"
+      ],
+      "keyCharacters": [
+        "hector",
+        "priamo"
+      ]
+    },
+    {
+      "id": "muerte-hector",
+      "title": "La muerte de Héctor",
+      "date": "época heroica",
+      "description": "Aquiles, vengando a Patroclo, persigue a Héctor en torno a las murallas y lo mata; después Príamo acude a la tienda aquea a rescatar el cadáver de su hijo.",
+      "references": [
+        "Ilíada, 22.131",
+        "Ilíada, 24.160"
+      ],
+      "keyCharacters": [
+        "hector",
+        "priamo"
+      ]
+    },
+    {
+      "id": "caida-ilion",
+      "title": "La caída de Ilión",
+      "date": "época heroica",
+      "description": "La ciudad no cae en la Ilíada: su destrucción mediante el caballo de madera se evoca en la Odisea, en el canto del aedo Demódoco y en el relato de Menelao y Helena.",
+      "references": [
+        "Odisea, 8.500",
+        "Odisea, 4.271"
+      ],
+      "keyCharacters": [
+        "paris",
+        "priamo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "hector",
+      "name": "Héctor",
+      "role": "príncipe troyano",
+      "period": "all",
+      "description": "Primogénito de Príamo y muro de la ciudad; su muerte a manos de Aquiles sella la suerte de Troya.",
+      "references": [
+        "Ilíada, 6.440",
+        "Ilíada, 22.131"
+      ],
+      "route": []
+    },
+    {
+      "id": "priamo",
+      "name": "Príamo",
+      "role": "rey de Troya",
+      "period": "all",
+      "description": "Anciano soberano de Ilión; suplica a Aquiles y recupera el cuerpo de Héctor.",
+      "references": [
+        "Ilíada, 24.160"
+      ],
+      "route": []
+    },
+    {
+      "id": "paris",
+      "name": "Paris (Alejandro)",
+      "role": "príncipe troyano",
+      "period": "all",
+      "description": "Su rapto de Helena, huésped de Menelao, desencadenó la guerra.",
+      "references": [
+        "Ilíada, 3.15",
+        "Ilíada, 6.503"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Ciudadela de Príamo y su corte; culto a Apolo, protector de la ciudad, y a Atenea. Escenario central de la Ilíada, entre la muralla, las Puertas Esceas y la llanura del Escamandro.",
+    "presentGroups": [
+      "Troyanos",
+      "Aliados troyanos"
+    ],
+    "themes": []
+  },
+  "notes": "Identificada con Hisarlik (Anatolia) por la arqueología.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "6.448",
+      "quote": "Día vendrá en que perezcan la sagrada Ilión, Príamo y su pueblo armado con lanzas de fresno.",
+      "translator": "Segalá",
+      "epithet": "la sagrada Ilión"
+    },
+    {
+      "corpus": "odisea",
+      "ref": "9.37–38",
+      "quote": "Pero voy a contarte mi vuelta, llena de trabajos, la cual me ordenó Júpiter desde que salí de Troya",
+      "translator": "Segalá",
+      "epithet": "el punto de partida del regreso"
+    }
+  ]
+}

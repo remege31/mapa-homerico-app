@@ -1,0 +1,106 @@
+{
+  "id": "telepilo",
+  "name": "Telépilo",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 41.2567,
+  "lng": 13.6058,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: tradición romana (Formias, Lacio); solidez media. Homero no da la distancia entre Telépilo y Eea",
+  "geoDescription": "Excelso puerto de los Lestrigones, gigantes antropófagos, ceñido por acantilados con una boca estrecha. La tradición la situó en el occidente; otra la lleva al Lacio (Formias).",
+  "altitude": "Puerto entre acantilados",
+  "climate": "Marino; noches y días casi sin tregua entre sí.",
+  "resources": [
+    "Fuente Artacia",
+    "Pastos"
+  ],
+  "strategicImportance": "Catástrofe mayor del viaje: los Lestrigones destruyen a pedradas once de las doce naves; solo escapa la de Odiseo.",
+  "otherInhabitants": [
+    {
+      "id": "lestrigones",
+      "name": "Lestrigones",
+      "description": "Pueblo de gigantes caníbales, altos como montañas, que apedrean las naves y ensartan a los hombres.",
+      "group": "pueblo mítico"
+    },
+    {
+      "id": "casa-antifates",
+      "name": "Casa de Antífates",
+      "description": "El rey lestrigón y su familia, cuya hija guía a los exploradores hasta la trampa.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "emboscada-lestrigones",
+      "title": "La emboscada de los Lestrigones",
+      "date": "época heroica",
+      "description": "La hija de Antífates conduce a los exploradores al palacio; los gigantes devoran a uno y apedrean la flota desde los riscos.",
+      "references": [
+        "Odisea, 10.105",
+        "Odisea, 10.121"
+      ],
+      "keyCharacters": [
+        "antifates",
+        "odiseo"
+      ]
+    },
+    {
+      "id": "perdida-flota",
+      "title": "La pérdida de la flota",
+      "date": "época heroica",
+      "description": "Solo la nave de Odiseo, amarrada fuera del puerto, logra huir; el desastre diezma la expedición.",
+      "references": [
+        "Odisea, 10.132"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "antifates",
+      "name": "Antífates",
+      "role": "rey de los Lestrigones",
+      "period": "all",
+      "description": "Gigante que da la señal del ataque y convierte el puerto en matadero.",
+      "references": [
+        "Odisea, 10.114"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Su prudencia al fondear fuera del puerto salva a su única nave.",
+      "references": [
+        "Odisea, 10.126"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Lo monstruoso frente a lo humano: un pueblo gigante sin hospitalidad que devora al huésped.",
+    "presentGroups": [
+      "Lestrigones"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Estrabón la situó en el extremo occidental; otra tradición la lleva al Lacio (Formias). Hipótesis inciertas; no se sabe.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "10.81",
+      "quote": "al séptimo llegamos a Telépilo de Lamos, la excelsa ciudad de la Lestrigonia",
+      "translator": "Segalá",
+      "epithet": "ciudad de los Lestrigones"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "duliquio",
+  "name": "Duliquio",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "semi-legendario",
+  "lat": 38.47,
+  "lng": 21.12,
+  "pleiades_id": "530845",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón (Equínadas/Dólica); solidez media",
+  "geoDescription": "Isla del grupo vecino de Ítaca, de donde procede el mayor número de pretendientes de Penélope. Su identificación se discute (Estrabón: Equínadas o Dólica).",
+  "altitude": "Isla baja",
+  "climate": "Mediterráneo insular.",
+  "resources": [
+    "Trigo",
+    "Pastos"
+  ],
+  "strategicImportance": "Aporta el contingente más numeroso de pretendientes que asedian el palacio de Odiseo en su ausencia.",
+  "otherInhabitants": [
+    {
+      "id": "duliquenses",
+      "name": "Duliquenses",
+      "description": "Habitantes de la isla, súbditos ligados a la casa de Odiseo.",
+      "group": "pueblo jónico"
+    },
+    {
+      "id": "pretendientes-duliquio",
+      "name": "Pretendientes de Duliquio",
+      "description": "Cincuenta y dos jóvenes, el grupo más numeroso que corteja a Penélope.",
+      "group": "pretendientes"
+    }
+  ],
+  "stories": [
+    {
+      "id": "pretendientes-duliquio",
+      "title": "Los pretendientes de Duliquio",
+      "date": "época heroica",
+      "description": "De Duliquio salen cincuenta y dos pretendientes, el grupo más nutrido de los que devoran la hacienda de Odiseo.",
+      "references": [
+        "Odisea, 16.247",
+        "Odisea, 1.245"
+      ],
+      "keyCharacters": [
+        "anfinomo"
+      ]
+    },
+    {
+      "id": "reino-islas",
+      "title": "En el reino de Odiseo",
+      "date": "época heroica",
+      "description": "Duliquio es una de las islas del entorno de Ítaca sobre las que se extiende la casa de Odiseo.",
+      "references": [
+        "Odisea, 9.24"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "anfinomo",
+      "name": "Anfínomo",
+      "role": "pretendiente de Duliquio",
+      "period": "all",
+      "description": "El más sensato de los pretendientes; aun así perece en la matanza final.",
+      "references": [
+        "Odisea, 16.394"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Señor de Ítaca y de las islas vecinas, entre ellas Duliquio.",
+      "references": [
+        "Odisea, 9.24"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El reino insular disputado: en ausencia del rey, las islas vecinas envían pretendientes que asedian su casa.",
+    "presentGroups": [
+      "Duliquenses"
+    ],
+    "themes": []
+  },
+  "notes": "Isla vecina de Ítaca; su identificación se discute (Estrabón la vincula a las Equínadas o a Dólica). No hay certeza.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.24",
+      "quote": "en contorno hay muchas islas cercanas entre sí como Duliquio, Same y la selvosa Zacinto",
+      "translator": "Segalá",
+      "epithet": "en torno a Ítaca"
+    }
+  ]
+}

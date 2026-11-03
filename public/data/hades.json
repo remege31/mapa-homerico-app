@@ -1,0 +1,130 @@
+{
+  "id": "hades",
+  "name": "Entrada al Hades",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 38.96,
+  "lng": 20.76,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: varias (Aqueronte/Tesprotia); solidez baja",
+  "geoDescription": "Confines del Océano, en el país de los cimerios envuelto en niebla perpetua, junto al paraje donde confluyen los ríos infernales. La Antigüedad tardía asoció la entrada con la desembocadura del Aqueronte en Tesprotia (Epiro).",
+  "altitude": "Costa y laguna infernal",
+  "climate": "Nieblas y nubes; jamás lo alumbra el Sol.",
+  "resources": [
+    "Bosque de Perséfone (álamos y sauces)"
+  ],
+  "strategicImportance": "La Nekyia: Odiseo evoca a los muertos y consulta al adivino Tiresias sobre la ruta del regreso y su destino final.",
+  "otherInhabitants": [
+    {
+      "id": "cimerios",
+      "name": "Cimerios",
+      "description": "Pueblo de los confines del mundo, cubierto de niebla y nubes, sobre el que nunca brilla el sol.",
+      "group": "pueblo mítico"
+    },
+    {
+      "id": "sombras-muertos",
+      "name": "Sombras de los muertos",
+      "description": "Almas de los difuntos que acuden atraídas por la sangre del sacrificio.",
+      "group": "difuntos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "nekyia",
+      "title": "La Nekyia",
+      "date": "época heroica",
+      "description": "Odiseo cava una fosa y sacrifica reses; la sangre atrae a las sombras. El adivino Tiresias le anuncia su regreso, el peligro del ganado del Sol y una muerte tardía llegada del mar.",
+      "references": [
+        "Odisea, 11.23",
+        "Odisea, 11.90"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "tiresias"
+      ]
+    },
+    {
+      "id": "encuentro-aquiles",
+      "title": "El encuentro con Aquiles",
+      "date": "época heroica",
+      "description": "La sombra de Aquiles confiesa que preferiría ser jornalero de un pobre en la tierra antes que reinar sobre todos los muertos.",
+      "references": [
+        "Odisea, 11.489"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "aquiles"
+      ]
+    },
+    {
+      "id": "elpenor",
+      "title": "Elpénor sin sepultura",
+      "date": "época heroica",
+      "description": "La sombra de Elpénor, muerto al caer del techo de Circe, ruega a Odiseo que vuelva a darle sepultura para que su alma descanse.",
+      "references": [
+        "Odisea, 11.51"
+      ],
+      "keyCharacters": [
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "tiresias",
+      "name": "Tiresias",
+      "role": "adivino ciego de Tebas",
+      "period": "all",
+      "description": "Única sombra que conserva la razón; profetiza el regreso de Odiseo y su muerte serena venida del mar.",
+      "references": [
+        "Odisea, 11.90"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Desciende vivo al umbral de los muertos para conocer su destino.",
+      "references": [
+        "Odisea, 11.13"
+      ],
+      "route": []
+    },
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "héroe muerto en Troya",
+      "period": "all",
+      "description": "Su sombra prefiere la vida más humilde entre los vivos al reinado sobre los difuntos.",
+      "references": [
+        "Odisea, 11.482"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El umbral entre vivos y muertos: el saber se paga cruzando al reino de las sombras, y la muerte se revela más pobre que la vida.",
+    "presentGroups": [
+      "Cimerios",
+      "Sombras de los muertos"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Homero la pone en los confines del Océano, entre los cimerios; la Antigüedad tardía asoció la entrada con el Aqueronte de Tesprotia (Nekromanteion de Éfira). Hipótesis inciertas; en rigor, no se sabe.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "11.14",
+      "quote": "Allí están el pueblo y la ciudad de los Cimerios entre nieblas y nubes, sin que jamás el Sol resplandeciente los ilumine con sus rayos",
+      "translator": "Segalá",
+      "epithet": "país de los cimerios"
+    }
+  ]
+}

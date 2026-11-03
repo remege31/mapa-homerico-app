@@ -1,0 +1,104 @@
+{
+  "id": "calidon",
+  "name": "Calidón",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.372,
+  "lng": 21.533,
+  "pleiades_id": "540699",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Etolia, célebre por la cacería del jabalí de Calidón; contingente etolio bajo Toante. Identificación firme.",
+  "altitude": 100,
+  "climate": "Mediterráneo; Etolia occidental.",
+  "resources": [
+    "Tierras de labor",
+    "Caza"
+  ],
+  "strategicImportance": "Plaza etolia, escenario de la legendaria cacería del jabalí; aporta cuarenta naves bajo Toante.",
+  "otherInhabitants": [
+    {
+      "id": "etolios-c",
+      "name": "Etolios",
+      "description": "Pueblo de la Etolia occidental, del contingente de Toante.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-eneo",
+      "name": "Casa de Eneo",
+      "description": "El linaje real de Calidón, de Eneo y Meleagro.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "rocosa-calidon",
+      "title": "La rocosa Calidón",
+      "date": "época heroica",
+      "description": "La ciudad, con Pleurón, aporta el contingente etolio bajo Toante.",
+      "references": [
+        "Ilíada, 2.638"
+      ],
+      "keyCharacters": [
+        "toante"
+      ]
+    },
+    {
+      "id": "jabali-calidon",
+      "title": "El jabalí de Calidón",
+      "date": "época heroica",
+      "description": "La tradición recordada por Fénix hace de Calidón el escenario de la gran cacería y de la disputa de Meleagro.",
+      "references": [
+        "Ilíada, 9.529"
+      ],
+      "keyCharacters": [
+        "meleagro"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "toante",
+      "name": "Toante",
+      "role": "caudillo etolio",
+      "period": "all",
+      "description": "Jefe del contingente de Calidón y Pleurón ante Troya.",
+      "references": [
+        "Ilíada, 2.638"
+      ],
+      "route": []
+    },
+    {
+      "id": "meleagro",
+      "name": "Meleagro",
+      "role": "héroe de Calidón",
+      "period": "all",
+      "description": "Protagonista de la cacería del jabalí y de la guerra por sus despojos.",
+      "references": [
+        "Ilíada, 9.543"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La ciudad del jabalí: Calidón trae a la epopeya el eco de una gran saga etolia.",
+    "presentGroups": [
+      "Etolios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Etolia, escenario de la cacería del jabalí de Calidón; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.640",
+      "quote": "Pleurón, Óleno, Pilene, Calcis marítima y Calidón pedregosa",
+      "translator": "Segalá",
+      "epithet": "Calidón pedregosa"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "feras_tesalia",
+  "name": "Feras de Tesalia",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.379,
+  "lng": 22.7539,
+  "pleiades_id": "541044",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Tesalia junto al lago Bebeis, reino de Admeto; en el mito, donde Apolo sirvió como pastor y Alcestis se ofreció a morir por su esposo. Identificación firme.",
+  "altitude": 80,
+  "climate": "Continental; junto al lago Bebeis.",
+  "resources": [
+    "Ganado",
+    "Caballos"
+  ],
+  "strategicImportance": "Plaza tesalia del reino de Admeto; su contingente, con Yolco, lo manda Eumelo.",
+  "otherInhabitants": [
+    {
+      "id": "fereos",
+      "name": "Fereos",
+      "description": "Habitantes de la ciudad tesalia junto al lago Bebeis.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-admeto",
+      "name": "Casa de Admeto",
+      "description": "El linaje real de Feras, de Admeto y Alcestis.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-eumelo",
+      "title": "El contingente de Eumelo",
+      "date": "época heroica",
+      "description": "Feras, junto al lago Bebeis, con Yolco, aporta once naves bajo Eumelo, hijo de Admeto.",
+      "references": [
+        "Ilíada, 2.711"
+      ],
+      "keyCharacters": [
+        "eumelo"
+      ]
+    },
+    {
+      "id": "apolo-alcestis",
+      "title": "Apolo y Alcestis",
+      "date": "época heroica",
+      "description": "La tradición recuerda a Apolo sirviendo a Admeto en Feras y a Alcestis muriendo por su esposo.",
+      "references": [
+        "Ilíada, 2.714"
+      ],
+      "keyCharacters": [
+        "alcestis"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "eumelo",
+      "name": "Eumelo",
+      "role": "caudillo de Feras",
+      "period": "all",
+      "description": "Hijo de Admeto y Alcestis; dueño de las mejores yeguas del ejército.",
+      "references": [
+        "Ilíada, 2.714"
+      ],
+      "route": []
+    },
+    {
+      "id": "alcestis",
+      "name": "Alcestis",
+      "role": "reina de Feras",
+      "period": "all",
+      "description": "Esposa de Admeto que, en el mito, acepta morir en su lugar.",
+      "references": [
+        "Ilíada, 2.715"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El reino de Admeto: plaza tesalia de grandes caballos y de la leyenda de Alcestis.",
+    "presentGroups": [
+      "Fereos"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Tesalia junto al lago Bebeis, reino de Admeto; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.711",
+      "quote": "Los que moraban en Feras situada a orillas del lago Bebeis, Beba, Gláfiras y Yaolco bien edificada",
+      "translator": "Segalá",
+      "epithet": "junto al lago Bebeis"
+    }
+  ]
+}

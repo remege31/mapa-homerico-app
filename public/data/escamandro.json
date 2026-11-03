@@ -1,0 +1,107 @@
+{
+  "id": "escamandro",
+  "name": "Río Escamandro",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "primario",
+  "status": "historico",
+  "lat": 39.9,
+  "lng": 26.2,
+  "pleiades_id": "550871",
+  "weight": 5,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Río de la Tróade (actual Karamenderes) que baña la llanura de Troya; en el mito, dios-río llamado Janto por los dioses. Curso real identificado.",
+  "altitude": "Cauce de llanura",
+  "climate": "Fluvial; crecidas y hondos remolinos.",
+  "resources": [
+    "Agua",
+    "Vados y juncos"
+  ],
+  "strategicImportance": "Frontera natural de la llanura y personaje divino: el río se rebela contra Aquiles cuando sus aguas se colman de muertos.",
+  "otherInhabitants": [
+    {
+      "id": "ninfas-escamandro",
+      "name": "Ninfas del Escamandro",
+      "description": "Divinidades del río y de sus fuentes, ligadas al culto local.",
+      "group": "ninfas"
+    },
+    {
+      "id": "caidos-rio",
+      "name": "Caídos en sus aguas",
+      "description": "Guerreros muertos que colman la corriente durante la matanza de Aquiles.",
+      "group": "difuntos"
+    }
+  ],
+  "stories": [
+    {
+      "id": "colera-rio",
+      "title": "La cólera del río",
+      "date": "época heroica",
+      "description": "Colmado de cadáveres, el dios-río se alza contra Aquiles y está a punto de ahogarlo bajo sus aguas.",
+      "references": [
+        "Ilíada, 21.211",
+        "Ilíada, 21.234"
+      ],
+      "keyCharacters": [
+        "escamandro-dios",
+        "aquiles"
+      ]
+    },
+    {
+      "id": "hefesto-rio",
+      "title": "Hefesto contra el río",
+      "date": "época heroica",
+      "description": "Hera envía a Hefesto, cuyo fuego seca la corriente y doblega al Escamandro.",
+      "references": [
+        "Ilíada, 21.342"
+      ],
+      "keyCharacters": [
+        "escamandro-dios",
+        "aquiles"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "escamandro-dios",
+      "name": "Escamandro (Janto)",
+      "role": "dios-río",
+      "period": "all",
+      "description": "El río hecho divinidad; combate a Aquiles en defensa de los troyanos.",
+      "references": [
+        "Ilíada, 21.214"
+      ],
+      "route": []
+    },
+    {
+      "id": "aquiles",
+      "name": "Aquiles",
+      "role": "caudillo mirmidón",
+      "period": "all",
+      "description": "Su matanza colma el río de muertos y provoca la ira de la corriente.",
+      "references": [
+        "Ilíada, 21.233"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La naturaleza que se vuelve personaje: el río divino se rebela contra el exceso del héroe.",
+    "presentGroups": [
+      "Ninfas del río"
+    ],
+    "themes": []
+  },
+  "notes": "Río de la Tróade (actual Karamenderes) que baña la llanura de Troya; en el mito, dios-río Janto. Curso real identificado.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "20.74",
+      "quote": "el gran río de profundos vórtices llamado por los dioses Janto y por los hombres Escamandro",
+      "translator": "Segalá",
+      "epithet": "los dioses lo llaman Janto"
+    }
+  ]
+}

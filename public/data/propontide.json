@@ -1,0 +1,46 @@
+{
+  "id": "propontide",
+  "name": "Propóntide",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 40.7,
+  "lng": 28.2,
+  "pleiades_id": "511381",
+  "weight": 3,
+  "corpora": [],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "El mar de Mármara, entre el Helesponto y el Bósforo, que enlaza el Egeo con el Ponto Euxino, junto a la Tróade.",
+  "altitude": 0,
+  "climate": "Marítimo; corrientes entre dos estrechos.",
+  "resources": [
+    "Pesca",
+    "Paso entre estrechos"
+  ],
+  "strategicImportance": "Corredor entre el Egeo y el mar Negro, inmediato al Helesponto de Troya; umbral del confín nororiental.",
+  "otherInhabitants": [
+    {
+      "id": "pueblos-propontide",
+      "name": "Pueblos de sus orillas",
+      "description": "Misios y frigios de las costas vecinas de la Tróade.",
+      "group": "pueblos"
+    },
+    {
+      "id": "estrechos-propontide",
+      "name": "Estrechos",
+      "description": "El Helesponto al suroeste y el Bósforo al noreste, que la ciñen.",
+      "group": "estrechos"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "El corredor de los estrechos: la Propóntide enlaza el mar de Troya con el confín del Ponto.",
+    "presentGroups": [
+      "Misios",
+      "Frigios"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar de Mármara, entre el Helesponto y el Bósforo; Homero no lo nombra como tal."
+}

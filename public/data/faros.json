@@ -1,0 +1,117 @@
+{
+  "id": "faros",
+  "name": "Faros",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "semi-legendario",
+  "lat": 31.213,
+  "lng": 29.8856,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "geoDescription": "Islote frente a la desembocadura del Nilo, junto a la futura Alejandría; en la Odisea, morada del viejo del mar Proteo. Identificación firme con la isla de Faro.",
+  "altitude": "Islote costero",
+  "climate": "Cálido; buen fondeadero azotado por los vientos.",
+  "resources": [
+    "Puerto natural",
+    "Focas de Proteo"
+  ],
+  "strategicImportance": "Escala del regreso de Menelao: allí captura a Proteo para arrancarle el camino de vuelta y la suerte de los aqueos.",
+  "otherInhabitants": [
+    {
+      "id": "focas-proteo",
+      "name": "Focas de Proteo",
+      "description": "Rebaño de focas del viejo del mar, que duermen en la playa a mediodía y entre las cuales él se oculta.",
+      "group": "fauna marina"
+    },
+    {
+      "id": "egipcios-costa",
+      "name": "Egipcios de la costa",
+      "description": "Pobladores del delta del Nilo, cercano a la isla.",
+      "group": "pueblo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "emboscada-proteo",
+      "title": "La emboscada a Proteo",
+      "date": "época heroica",
+      "description": "Guiado por Idótea, Menelao y los suyos se disfrazan con pieles de foca y sujetan al viejo del mar pese a sus metamorfosis.",
+      "references": [
+        "Odisea, 4.400",
+        "Odisea, 4.454"
+      ],
+      "keyCharacters": [
+        "menelao",
+        "proteo"
+      ]
+    },
+    {
+      "id": "profecia-proteo",
+      "title": "La profecía del viejo del mar",
+      "date": "época heroica",
+      "description": "Vencido, Proteo revela a Menelao el destino de los caudillos aqueos y el modo de volver a casa.",
+      "references": [
+        "Odisea, 4.485"
+      ],
+      "keyCharacters": [
+        "proteo",
+        "menelao"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "proteo",
+      "name": "Proteo",
+      "role": "viejo del mar",
+      "period": "all",
+      "description": "Dios marino que todo lo sabe y cambia de forma; solo profetiza si es apresado.",
+      "references": [
+        "Odisea, 4.384"
+      ],
+      "route": []
+    },
+    {
+      "id": "menelao",
+      "name": "Menelao",
+      "role": "rey de Esparta",
+      "period": "all",
+      "description": "Retenido en Egipto, fuerza a Proteo a decirle el camino del regreso.",
+      "references": [
+        "Odisea, 4.351"
+      ],
+      "route": []
+    },
+    {
+      "id": "idotea",
+      "name": "Idótea",
+      "role": "hija de Proteo",
+      "period": "all",
+      "description": "Compadecida de Menelao, le enseña cómo tender la emboscada a su padre.",
+      "references": [
+        "Odisea, 4.366"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El saber arrancado por la fuerza: la verdad del mar solo se rinde al que sujeta a quien la posee.",
+    "presentGroups": [
+      "Egipcios"
+    ],
+    "themes": []
+  },
+  "notes": "Islote frente a la desembocadura del Nilo, junto a la futura Alejandría; identificación firme con la isla de Faro.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "4.354",
+      "quote": "Hay en el alborotado ponto una isla, enfrente del Egipto, que la llaman Faro y se halla tan lejos de él cuanto puede andar en todo el día una cóncava embarcación",
+      "translator": "Segalá",
+      "epithet": "enfrente del Egipto"
+    }
+  ]
+}

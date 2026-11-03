@@ -1,0 +1,106 @@
+{
+  "id": "tebas_egipto",
+  "name": "Tebas de Egipto",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 25.684,
+  "lng": 32.641,
+  "pleiades_id": "786017",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Gran ciudad del alto Egipto (la 'de cien puertas'), símbolo homérico de riqueza sin par; sobre el Nilo. Identificación firme con la Tebas egipcia (Lúxor).",
+  "altitude": "Valle del Nilo",
+  "climate": "Cálido y árido; junto al Nilo.",
+  "resources": [
+    "Oro y tesoros",
+    "Grano del Nilo"
+  ],
+  "strategicImportance": "Emblema de la riqueza absoluta en Homero; hito del viaje egipcio de Menelao.",
+  "otherInhabitants": [
+    {
+      "id": "egipcios-tebas",
+      "name": "Egipcios de Tebas",
+      "description": "Pobladores de la ciudad de las cien puertas, dueños de riquezas fabulosas.",
+      "group": "pueblo egipcio"
+    },
+    {
+      "id": "tesoros-tebas",
+      "name": "Tesoros de Tebas",
+      "description": "Las incontables riquezas guardadas en la ciudad, proverbio de opulencia.",
+      "group": "riqueza"
+    }
+  ],
+  "stories": [
+    {
+      "id": "cien-puertas",
+      "title": "La ciudad de las cien puertas",
+      "date": "época heroica",
+      "description": "Aquiles cita Tebas de Egipto como colmo de riqueza que no bastaría a comprar su favor.",
+      "references": [
+        "Ilíada, 9.381"
+      ],
+      "keyCharacters": [
+        "tesoros-tebas"
+      ]
+    },
+    {
+      "id": "escala-menelao",
+      "title": "La escala de Menelao",
+      "date": "época heroica",
+      "description": "La Odisea recuerda a Menelao llegando a Egipto, tierra de tesoros, hospedado cerca de Tebas.",
+      "references": [
+        "Odisea, 4.126"
+      ],
+      "keyCharacters": [
+        "menelao",
+        "polibo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "menelao",
+      "name": "Menelao",
+      "role": "rey de Esparta",
+      "period": "all",
+      "description": "En su regreso pasa por Egipto y recibe ricos dones cerca de Tebas.",
+      "references": [
+        "Odisea, 4.126"
+      ],
+      "route": []
+    },
+    {
+      "id": "polibo",
+      "name": "Polibo",
+      "role": "huésped egipcio",
+      "period": "all",
+      "description": "Habitante de Tebas de Egipto que colma de regalos a Menelao.",
+      "references": [
+        "Odisea, 4.126"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El emblema de la riqueza: Tebas de Egipto es, para Homero, la medida misma de la opulencia.",
+    "presentGroups": [
+      "Egipcios de Tebas"
+    ],
+    "themes": []
+  },
+  "notes": "Gran ciudad del alto Egipto (la de cien puertas), sobre el Nilo; identificación firme (Lúxor).",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "9.383",
+      "quote": "Tebas de Egipto, cuyas casas guardan muchas riquezas—cien puertas dan ingreso a la ciudad y por cada una pasan diariamente doscientos hombres con caballos y carros",
+      "translator": "Segalá",
+      "epithet": "la de cien puertas"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "esqueria",
+  "name": "Esqueria",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 39.62,
+  "lng": 19.92,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Tucídides; solidez alta",
+  "geoDescription": "País de los feacios, navegantes sin par que viven apartados del resto de los hombres. Ya Tucídides la identificó con Corcira (Corfú).",
+  "altitude": "Isla portuaria",
+  "climate": "Marino apacible; jardines y huertos siempre fértiles.",
+  "resources": [
+    "Naves prodigiosas",
+    "Huertos y viñas"
+  ],
+  "strategicImportance": "Última escala antes de Ítaca: los feacios acogen al náufrago Odiseo, escuchan su relato y lo devuelven a casa.",
+  "otherInhabitants": [
+    {
+      "id": "feacios",
+      "name": "Feacios",
+      "description": "Pueblo de marinos favorecidos por los dioses, cuyas naves guían solas hasta cualquier destino.",
+      "group": "pueblo mítico"
+    },
+    {
+      "id": "palacio-alcinoo",
+      "name": "Casa de Alcínoo",
+      "description": "El rey Alcínoo, la reina Arete y su corte, dechado de hospitalidad.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "odiseo-nausicaa",
+      "title": "Odiseo y Nausícaa",
+      "date": "época heroica",
+      "description": "Náufrago y desnudo, Odiseo es hallado por la princesa Nausícaa junto al río y conducido a la ciudad.",
+      "references": [
+        "Odisea, 6.85",
+        "Odisea, 6.255"
+      ],
+      "keyCharacters": [
+        "nausicaa",
+        "odiseo"
+      ]
+    },
+    {
+      "id": "regreso-feacios",
+      "title": "El regreso desde los feacios",
+      "date": "época heroica",
+      "description": "Alcínoo hospeda a Odiseo, oye su historia y lo devuelve dormido a Ítaca en una nave feacia.",
+      "references": [
+        "Odisea, 8.386",
+        "Odisea, 13.70"
+      ],
+      "keyCharacters": [
+        "alcinoo",
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "alcinoo",
+      "name": "Alcínoo",
+      "role": "rey de los feacios",
+      "period": "all",
+      "description": "Anfitrión generoso que arma la nave del regreso de Odiseo.",
+      "references": [
+        "Odisea, 7.55"
+      ],
+      "route": []
+    },
+    {
+      "id": "nausicaa",
+      "name": "Nausícaa",
+      "role": "princesa de los feacios",
+      "period": "all",
+      "description": "Hija de Alcínoo; su compasión encamina a Odiseo al palacio.",
+      "references": [
+        "Odisea, 6.17"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Huésped que, tras narrar sus errancias, alcanza al fin la nave que lo llevará a casa.",
+      "references": [
+        "Odisea, 7.240"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La hospitalidad perfecta: el mundo feacio, umbral entre lo maravilloso y el hogar, hace posible el regreso.",
+    "presentGroups": [
+      "Feacios"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Ya Tucídides identificó Esqueria y a los feacios con Corcira (Corfú); es identificación tradicional, no probada.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "6.7",
+      "quote": "De allí los sacó Nausítoo, semejante a un dios: condújolos a Esqueria, lejos de los hombres industriosos",
+      "translator": "Segalá",
+      "epithet": "país de los feacios"
+    }
+  ]
+}

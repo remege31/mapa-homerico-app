@@ -1,0 +1,135 @@
+{
+  "id": "ciclopes",
+  "name": "Tierra de los Cíclopes",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 37.75,
+  "lng": 15.0,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón/Polibio; solidez alta",
+  "geoDescription": "Tierra fértil pero sin cultivar, frente a una isla boscosa poblada de cabras salvajes. Los Cíclopes, pastores sin naves ni agricultura, habitan cuevas en las alturas. La tradición antigua la sitúa en la costa oriental de Sicilia, junto al Etna.",
+  "altitude": "Costa fértil y cuevas de montaña",
+  "climate": "Mediterráneo; la tierra da trigo, cebada y vides sin necesidad de cultivo.",
+  "resources": [
+    "Cabras salvajes",
+    "Pastos",
+    "Leche y queso",
+    "Vides silvestres"
+  ],
+  "strategicImportance": "Primer gran episodio del regreso: la ceguera de Polifemo desata la cólera de Poseidón, que se convierte en motor del largo nostos de Odiseo.",
+  "otherInhabitants": [
+    {
+      "id": "ciclopes-pueblo",
+      "name": "Cíclopes",
+      "description": "Pueblo de pastores gigantes de un solo ojo, sin leyes, asambleas ni naves; cada cual gobierna a los suyos en su cueva.",
+      "group": "pueblo mítico"
+    },
+    {
+      "id": "cabras-isla",
+      "name": "Cabras de la isla",
+      "description": "Rebaños salvajes de la isleta frontera, nunca cazados por los Cíclopes al carecer de barcos.",
+      "group": "fauna"
+    }
+  ],
+  "stories": [
+    {
+      "id": "polifemo-nadie",
+      "title": "Polifemo y «Nadie»",
+      "date": "época heroica",
+      "description": "Odiseo y doce compañeros quedan encerrados en la cueva de Polifemo, que devora a varios. Odiseo lo embriaga, dice llamarse «Nadie» y le clava una estaca ardiente en el único ojo; escapan aferrados al vientre de los carneros.",
+      "references": [
+        "Odisea, 9.216",
+        "Odisea, 9.366"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "polifemo"
+      ]
+    },
+    {
+      "id": "colera-poseidon",
+      "title": "La cólera de Poseidón",
+      "date": "época heroica",
+      "description": "Al zarpar, Odiseo se jacta y revela su nombre. Polifemo invoca a su padre Poseidón, que perseguirá al héroe por todo el mar y retrasará su vuelta a Ítaca.",
+      "references": [
+        "Odisea, 9.500",
+        "Odisea, 9.526"
+      ],
+      "keyCharacters": [
+        "polifemo",
+        "poseidon"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "polifemo",
+      "name": "Polifemo",
+      "role": "cíclope, hijo de Poseidón",
+      "period": "all",
+      "description": "Gigante pastor de un solo ojo; monstruo antropófago cegado por el ardid de Odiseo.",
+      "references": [
+        "Odisea, 9.187"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Héroe del regreso; su astucia salva a los suyos, pero su jactancia atrae la cólera divina.",
+      "references": [
+        "Odisea, 9.19"
+      ],
+      "route": []
+    },
+    {
+      "id": "poseidon",
+      "name": "Poseidón",
+      "role": "dios del mar",
+      "period": "all",
+      "description": "Padre de Polifemo; venga la ceguera de su hijo hostigando el viaje de Odiseo.",
+      "references": [
+        "Odisea, 9.528"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Mundo salvaje anterior a la civilización: pueblo sin leyes, agricultura ni navegación, que vive de lo que la tierra da por sí sola.",
+    "presentGroups": [
+      "Cíclopes"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. La tradición antigua (Tucídides, Estrabón) situó a los Cíclopes en Sicilia, junto al Etna, pero es una identificación legendaria, no histórica. No se conoce un emplazamiento real.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "9.108",
+      "quote": "quienes, confiados en los dioses inmortales, no plantan árboles, ni labran los campos, sino que todo les nace sin semilla y sin arada—trigo, cebada y vides",
+      "translator": "Segalá",
+      "epithet": "tierra de los Cíclopes"
+    },
+    {
+      "corpus": "odisea",
+      "ref": "9.366–367",
+      "quote": "Mi nombre es Nadie; y Nadie me llaman mi madre, mi padre y mis compañeros todos",
+      "translator": "Segalá",
+      "epithet": "el nombre falso"
+    },
+    {
+      "corpus": "odisea",
+      "ref": "9.502–504",
+      "quote": "quien te privó del ojo fué Ulises",
+      "translator": "Segalá",
+      "epithet": "el nombre verdadero"
+    }
+  ]
+}

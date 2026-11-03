@@ -1,0 +1,116 @@
+{
+  "id": "opunte",
+  "name": "Opunte",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.652,
+  "lng": 22.992,
+  "pleiades_id": "540986",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de la Lócride oriental, patria de Ayante de Oileo y, en la tradición, de Patroclo; contingente locrio. Identificación firme.",
+  "altitude": 20,
+  "climate": "Mediterráneo; costa locria.",
+  "resources": [
+    "Tierras de labor",
+    "Puerto"
+  ],
+  "strategicImportance": "Capital de los locrios de Ayante de Oileo; en el mito, patria de Patroclo.",
+  "otherInhabitants": [
+    {
+      "id": "locrios",
+      "name": "Locrios",
+      "description": "Pueblo de la Lócride oriental, del contingente de Ayante de Oileo.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "subditos-ayante-o",
+      "name": "Súbditos de Ayante de Oileo",
+      "description": "Las tripulaciones locrias de las cuarenta naves.",
+      "group": "ejército aqueo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "locrios-ayante",
+      "title": "Los locrios de Ayante",
+      "date": "época heroica",
+      "description": "Opunte y las ciudades vecinas aportan cuarenta naves bajo Ayante de Oileo, veloz con la lanza.",
+      "references": [
+        "Ilíada, 2.527"
+      ],
+      "keyCharacters": [
+        "ayante-oileo"
+      ]
+    },
+    {
+      "id": "patria-patroclo",
+      "title": "La patria de Patroclo",
+      "date": "época heroica",
+      "description": "La tradición hace de Opunte la ciudad de origen de Patroclo, desterrado de niño a Ftía.",
+      "references": [
+        "Ilíada, 23.85"
+      ],
+      "keyCharacters": [
+        "patroclo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "ayante-oileo",
+      "name": "Ayante de Oileo",
+      "role": "caudillo locrio",
+      "period": "all",
+      "description": "El menor de los dos Ayantes; veloz corredor y lancero, jefe de los locrios.",
+      "references": [
+        "Ilíada, 2.527"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "opunte",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patroclo",
+      "name": "Patroclo",
+      "role": "compañero de Aquiles",
+      "period": "all",
+      "description": "Oriundo de Opunte según la tradición; desterrado, se cría junto a Aquiles.",
+      "references": [
+        "Ilíada, 23.85"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "La ciudad de los locrios: patria de un Ayante y, en el mito, del entrañable Patroclo.",
+    "presentGroups": [
+      "Locrios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de la Lócride oriental, patria de Ayante de Oileo; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.531",
+      "quote": "los locrenses, que vivían en Cino, Opunte, Calíaro, Besa",
+      "translator": "Segalá",
+      "epithet": "de los locrios"
+    }
+  ]
+}

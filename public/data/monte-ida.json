@@ -1,0 +1,112 @@
+{
+  "id": "monte-ida",
+  "name": "Monte Ida",
+  "type": "nature",
+  "pinType": "montania",
+  "importance": "secundario",
+  "lat": 39.7,
+  "lng": 26.9,
+  "pleiades_id": "550592",
+  "weight": 3,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Macizo montañoso de la Tróade, al sureste de Troya; sus laderas boscosas dominan la llanura.",
+  "altitude": 1774,
+  "climate": "Montano; nieves en las cumbres.",
+  "resources": [
+    "Bosques",
+    "Manantiales",
+    "Pastos"
+  ],
+  "strategicImportance": "Atalaya de los dioses en la Ilíada: Zeus observa la batalla desde sus cumbres.",
+  "otherInhabitants": [
+    {
+      "id": "ninfas-ida",
+      "name": "Ninfas del Ida",
+      "description": "Ninfas de las fuentes y laderas del monte.",
+      "group": "ninfas"
+    },
+    {
+      "id": "pastores-ida",
+      "name": "Pastores y rebaños",
+      "description": "En las faldas del Ida apacentaba Paris antes de la guerra.",
+      "group": "pastores"
+    },
+    {
+      "id": "fieras-ida",
+      "name": "Fieras del monte",
+      "description": "El Ida, 'madre de fieras', abunda en animales salvajes.",
+      "group": "fauna"
+    }
+  ],
+  "stories": [
+    {
+      "id": "zeus-ida",
+      "title": "Zeus en el Ida",
+      "date": "época heroica",
+      "description": "Zeus se sienta en las cumbres del Ida para vigilar el combate ante Troya.",
+      "references": [
+        "Ilíada, 8.47"
+      ],
+      "keyCharacters": [
+        "zeus"
+      ]
+    },
+    {
+      "id": "engano-zeus",
+      "title": "El engaño a Zeus",
+      "date": "época heroica",
+      "description": "Hera, para favorecer a los aqueos, seduce a Zeus en las cumbres del Ida y lo sume en el sueño.",
+      "references": [
+        "Ilíada, 14.292",
+        "Ilíada, 14.352"
+      ],
+      "keyCharacters": [
+        "zeus",
+        "hera"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "role": "soberano de los dioses",
+      "period": "all",
+      "description": "Desde el Gárgaro, la cima del Ida, vigila y arbitra la batalla troyana.",
+      "references": [
+        "Ilíada, 8.51",
+        "Ilíada, 11.336"
+      ],
+      "route": []
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "role": "diosa, esposa de Zeus",
+      "period": "all",
+      "description": "En el Ida engaña a Zeus para inclinar la guerra del lado aqueo.",
+      "references": [
+        "Ilíada, 14.292"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Montaña sagrada asociada a Zeus y a las ninfas.",
+    "presentGroups": [],
+    "themes": []
+  },
+  "notes": "Accidente geográfico real (Kaz Dağı, Turquía).",
+  "status": "historico",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "8.47",
+      "quote": "al Ida, abundante en fuentes y criador de fieras",
+      "translator": "Segalá",
+      "epithet": "criador de fieras"
+    }
+  ]
+}

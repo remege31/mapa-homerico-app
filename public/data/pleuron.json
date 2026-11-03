@@ -1,0 +1,117 @@
+{
+  "id": "pleuron",
+  "name": "Pleurón",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 38.402,
+  "lng": 21.417,
+  "pleiades_id": "540999",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad de Etolia vecina de Calidón, en el contingente etolio de Toante. Identificación firme.",
+  "altitude": 100,
+  "climate": "Mediterráneo; Etolia occidental.",
+  "resources": [
+    "Tierras de labor",
+    "Ganado"
+  ],
+  "strategicImportance": "Plaza etolia hermana de Calidón en el contingente de las cuarenta naves de Toante.",
+  "otherInhabitants": [
+    {
+      "id": "etolios-p",
+      "name": "Etolios de Pleurón",
+      "description": "Habitantes de la ciudad etolia, del contingente de Toante.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "curetes",
+      "name": "Curetes",
+      "description": "Pueblo vecino que en el mito guerrea contra los etolios en torno a Pleurón y Calidón.",
+      "group": "pueblo"
+    }
+  ],
+  "stories": [
+    {
+      "id": "etolios-pleuron",
+      "title": "Los etolios de Pleurón",
+      "date": "época heroica",
+      "description": "Pleurón, con Calidón, forma el contingente etolio de las cuarenta naves de Toante.",
+      "references": [
+        "Ilíada, 2.639"
+      ],
+      "keyCharacters": [
+        "toante"
+      ]
+    },
+    {
+      "id": "curetes-etolios",
+      "title": "Curetes y etolios",
+      "date": "época heroica",
+      "description": "La tradición sitúa en torno a Pleurón y Calidón la guerra entre curetes y etolios que recuerda Fénix.",
+      "references": [
+        "Ilíada, 9.529"
+      ],
+      "keyCharacters": [
+        "toante",
+        "curetes-col"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "toante",
+      "name": "Toante",
+      "role": "caudillo etolio",
+      "period": "all",
+      "description": "Jefe del contingente etolio de Calidón y Pleurón.",
+      "references": [
+        "Ilíada, 2.638"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "pleuron",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "curetes-col",
+      "name": "Curetes",
+      "role": "pueblo vecino",
+      "period": "all",
+      "description": "Adversarios de los etolios en la guerra en torno a Pleurón.",
+      "references": [
+        "Ilíada, 9.529"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Plaza hermana de Calidón: Pleurón comparte contingente y saga con su vecina etolia.",
+    "presentGroups": [
+      "Etolios de Pleurón"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad de Etolia vecina de Calidón; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.639",
+      "quote": "los etolos que habitaban en Pleurón, Óleno, Pilene",
+      "translator": "Segalá",
+      "epithet": "de los etolios"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "micenas",
+  "name": "Micenas",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "secundario",
+  "status": "historico",
+  "lat": 37.73,
+  "lng": 22.756,
+  "pleiades_id": "570491",
+  "weight": 3,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Ciudadela de la Argólide, sede de Agamenón, 'rey de reyes'. Sus ruinas —la Puerta de los Leones, las tumbas reales— confirman el gran centro micénico. Emplazamiento cierto.",
+  "altitude": 280,
+  "climate": "Mediterráneo; colina fortificada sobre la llanura.",
+  "resources": [
+    "Ciudadela fortificada",
+    "Oro"
+  ],
+  "strategicImportance": "Corazón del poder aqueo: de Micenas parte Agamenón al frente del mayor contingente contra Troya.",
+  "otherInhabitants": [
+    {
+      "id": "micenicos",
+      "name": "Micénicos",
+      "description": "Súbditos de Agamenón, señores de la Argólide.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "atridas",
+      "name": "Casa de los Atridas",
+      "description": "El linaje maldito de Atreo, marcado por la venganza y el crimen doméstico.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "casa-agamenon",
+      "title": "La casa de Agamenón",
+      "date": "época heroica",
+      "description": "Micenas, 'bien construida', envía cien naves a Troya bajo el rey que manda sobre todos los aqueos.",
+      "references": [
+        "Ilíada, 2.569",
+        "Ilíada, 1.24"
+      ],
+      "keyCharacters": [
+        "agamenon",
+        "clitemnestra"
+      ]
+    },
+    {
+      "id": "regreso-funesto",
+      "title": "El regreso funesto",
+      "date": "época heroica",
+      "description": "La Odisea recuerda el asesinato de Agamenón al volver a casa, a manos de Egisto y Clitemnestra.",
+      "references": [
+        "Odisea, 3.304",
+        "Odisea, 11.409"
+      ],
+      "keyCharacters": [
+        "agamenon",
+        "clitemnestra"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "agamenon",
+      "name": "Agamenón",
+      "role": "rey de Micenas",
+      "period": "all",
+      "description": "Caudillo supremo de los aqueos; asesinado a su regreso de Troya.",
+      "references": [
+        "Ilíada, 1.24"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "micenas",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clitemnestra",
+      "name": "Clitemnestra",
+      "role": "reina de Micenas",
+      "period": "all",
+      "description": "Esposa de Agamenón; con Egisto, urde su muerte, contrafigura de la fiel Penélope.",
+      "references": [
+        "Odisea, 11.410"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Poder y castigo doméstico: el mayor rey aqueo cae, no en la guerra, sino al cruzar el umbral de su casa.",
+    "presentGroups": [
+      "Micénicos",
+      "Atridas"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudadela de la Argólide, sede de Agamenón; sus ruinas confirman el gran centro micénico. Emplazamiento cierto.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.569",
+      "quote": "Los que poseían la bien construída ciudad de Micenas",
+      "translator": "Segalá",
+      "epithet": "la bien construida ciudad"
+    }
+  ]
+}

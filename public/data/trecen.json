@@ -1,0 +1,117 @@
+{
+  "id": "trecen",
+  "name": "Trecén",
+  "type": "place",
+  "pinType": "asentamiento",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 37.5033,
+  "lng": 23.3484,
+  "pleiades_id": "570756",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Ciudad costera de la Argólide frente a Egina, en el reino de Diomedes; en el mito, cuna de Teseo. Identificación firme.",
+  "altitude": 30,
+  "climate": "Mediterráneo; costa argólica.",
+  "resources": [
+    "Tierras de labor",
+    "Puerto"
+  ],
+  "strategicImportance": "Plaza costera de la Argólide en el contingente de Diomedes; en el mito, donde se crió Teseo.",
+  "otherInhabitants": [
+    {
+      "id": "trecenios",
+      "name": "Trecenios",
+      "description": "Habitantes de la costa argólica frente a Egina.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "casa-piteo",
+      "name": "Casa de Piteo",
+      "description": "El linaje del sabio rey Piteo, abuelo de Teseo.",
+      "group": "casa real"
+    }
+  ],
+  "stories": [
+    {
+      "id": "contingente-diomedes-t",
+      "title": "En el contingente de Diomedes",
+      "date": "época heroica",
+      "description": "Trecén, con Eyonas y Epidauro, aporta hombres al ejército argivo.",
+      "references": [
+        "Ilíada, 2.561"
+      ],
+      "keyCharacters": [
+        "diomedes",
+        "estenelo"
+      ]
+    },
+    {
+      "id": "cuna-teseo",
+      "title": "La cuna de Teseo",
+      "date": "época heroica",
+      "description": "La tradición sitúa en Trecén, junto al rey Piteo, la crianza del héroe ateniense Teseo.",
+      "references": [
+        "Ilíada, 2.561"
+      ],
+      "keyCharacters": [
+        "diomedes"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "diomedes",
+      "name": "Diomedes",
+      "role": "rey de Argos",
+      "period": "all",
+      "description": "Caudillo argivo cuyo dominio incluye la costera Trecén.",
+      "references": [
+        "Ilíada, 2.559"
+      ],
+      "route": []
+    },
+    {
+      "id": "estenelo",
+      "name": "Esténelo",
+      "role": "co-caudillo de Argos",
+      "period": "all",
+      "description": "Compañero de Diomedes al mando del contingente argivo.",
+      "references": [
+        "Ilíada, 2.564"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "trecen",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "Plaza costera y cuna heroica: Trecén une el mando de Argos con la leyenda de Teseo.",
+    "presentGroups": [
+      "Trecenios"
+    ],
+    "themes": []
+  },
+  "notes": "Ciudad costera de la Argólide frente a Egina (actual Trecén); en el mito, cuna de Teseo. Identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.561",
+      "quote": "Trecena, Eyonas y Epidauro en vides abundosa",
+      "translator": "Segalá",
+      "epithet": "en el reino de Diomedes"
+    }
+  ]
+}

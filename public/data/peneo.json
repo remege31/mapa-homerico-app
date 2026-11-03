@@ -1,0 +1,116 @@
+{
+  "id": "peneo",
+  "name": "Río Peneo",
+  "type": "nature",
+  "pinType": "rio",
+  "importance": "terciario",
+  "status": "historico",
+  "lat": 39.9298,
+  "lng": 22.7094,
+  "pleiades_id": "541022",
+  "weight": 2,
+  "corpora": [
+    "iliada"
+  ],
+  "geoDescription": "Principal río de Tesalia (actual Piniós), que cruza el valle de Tempe entre el Olimpo y el Osa; en sus aguas vierte el Titaresio. Identificación firme.",
+  "altitude": "Cauce de llanura",
+  "climate": "Fluvial; valle de Tempe.",
+  "resources": [
+    "Agua",
+    "Tierras de labor"
+  ],
+  "strategicImportance": "Gran río de Tesalia que ordena su llanura y desemboca al mar por el valle de Tempe.",
+  "otherInhabitants": [
+    {
+      "id": "tesalios-peneo",
+      "name": "Tesalios ribereños",
+      "description": "Habitantes de la llanura regada por el Peneo.",
+      "group": "pueblo aqueo"
+    },
+    {
+      "id": "ninfas-peneo",
+      "name": "Ninfas del Peneo",
+      "description": "Divinidades del gran río tesalio.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "peneo-titaresio",
+      "title": "El Peneo y el Titaresio",
+      "date": "época heroica",
+      "description": "El Titaresio vierte sus aguas en el Peneo, pero corre sobre él como aceite, pues es un brazo de la Estige.",
+      "references": [
+        "Ilíada, 2.751"
+      ],
+      "keyCharacters": [
+        "guneo"
+      ]
+    },
+    {
+      "id": "rio-tesalia",
+      "title": "El río de Tesalia",
+      "date": "época heroica",
+      "description": "El Peneo recoge las aguas de la llanura tesalia y las lleva al mar por el valle de Tempe.",
+      "references": [
+        "Ilíada, 2.752"
+      ],
+      "keyCharacters": [
+        "guneo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "peneo-dios",
+      "name": "Peneo",
+      "role": "dios-río de Tesalia",
+      "period": "all",
+      "description": "La corriente hecha divinidad que ordena la llanura tesalia.",
+      "references": [
+        "Ilíada, 2.752"
+      ],
+      "route": []
+    },
+    {
+      "id": "guneo",
+      "name": "Guneo",
+      "role": "caudillo tesalio",
+      "period": "all",
+      "description": "Jefe de los hombres de las tierras del Titaresio, afluente del Peneo.",
+      "references": [
+        "Ilíada, 2.748"
+      ],
+      "route": [],
+      "journeys": [
+        {
+          "name": "Movilización hacia Troya",
+          "route": [
+            "peneo",
+            "troya"
+          ],
+          "references": [
+            "Ilíada, 2.494–877 (Catálogo de las Naves)"
+          ]
+        }
+      ]
+    }
+  ],
+  "culturalContext": {
+    "context": "El río que ordena Tesalia: el Peneo recoge sus aguas y las vierte por Tempe.",
+    "presentGroups": [
+      "Tesalios ribereños"
+    ],
+    "themes": []
+  },
+  "notes": "Principal río de Tesalia (actual Piniós), que cruza el valle de Tempe; identificación firme.",
+  "passages": [
+    {
+      "corpus": "iliada",
+      "ref": "2.752",
+      "quote": "los que cultivaban los campos a orillas del hermoso Titaresio que vierte sus cristalinas aguas en el Peneo",
+      "translator": "Segalá",
+      "epithet": "el Peneo tesalio"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "olimpo",
+  "name": "Monte Olimpo",
+  "type": "nature",
+  "pinType": "montania",
+  "importance": "primario",
+  "status": "historico",
+  "lat": 40.085,
+  "lng": 22.358,
+  "pleiades_id": "491677",
+  "weight": 5,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "geoDescription": "Monte real de Tesalia y Macedonia, la cumbre más alta de Grecia (2917 m); en el mito, morada serena de los dioses, por encima de los vientos y las nubes.",
+  "altitude": 2917,
+  "climate": "Alpino en la cima real; en el mito, siempre sereno y sin nubes.",
+  "resources": [
+    "Cumbres nevadas"
+  ],
+  "strategicImportance": "Sede de los dioses: desde el Olimpo, Zeus y las deidades deciden el curso de la guerra y el destino de Odiseo.",
+  "otherInhabitants": [
+    {
+      "id": "dioses-olimpicos",
+      "name": "Dioses olímpicos",
+      "description": "Las deidades que moran en la cumbre, presididas por Zeus, y celebran allí sus asambleas.",
+      "group": "panteón"
+    },
+    {
+      "id": "horas",
+      "name": "Las Horas",
+      "description": "Guardianas de las puertas del cielo, que abren y cierran la espesa nube del Olimpo.",
+      "group": "divinidades"
+    }
+  ],
+  "stories": [
+    {
+      "id": "asamblea-dioses",
+      "title": "La asamblea de los dioses",
+      "date": "época heroica",
+      "description": "Desde el Olimpo, Zeus y las deidades deliberan sobre la guerra de Troya y sobre el regreso de Odiseo.",
+      "references": [
+        "Odisea, 1.26",
+        "Ilíada, 20.4"
+      ],
+      "keyCharacters": [
+        "zeus",
+        "hera"
+      ]
+    },
+    {
+      "id": "cumbre-inaccesible",
+      "title": "La cumbre inaccesible",
+      "date": "época heroica",
+      "description": "Morada perenne de los dioses, que ni el viento agita ni la nieve cubre, envuelta en esplendorosa claridad.",
+      "references": [
+        "Odisea, 6.42"
+      ],
+      "keyCharacters": [
+        "zeus"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "zeus",
+      "name": "Zeus",
+      "role": "padre de los dioses",
+      "period": "all",
+      "description": "Soberano del Olimpo; su voluntad orienta el destino de héroes y ciudades.",
+      "references": [
+        "Ilíada, 1.498"
+      ],
+      "route": []
+    },
+    {
+      "id": "hera",
+      "name": "Hera",
+      "role": "reina de los dioses",
+      "period": "all",
+      "description": "Esposa de Zeus, parcial a los aqueos, interviene en las disputas divinas.",
+      "references": [
+        "Ilíada, 1.536"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "El cielo que gobierna la tierra: en el Olimpo se decide lo que los hombres padecen abajo.",
+    "presentGroups": [
+      "Dioses olímpicos"
+    ],
+    "themes": []
+  },
+  "notes": "Monte real de Tesalia/Macedonia (2917 m), la cumbre más alta de Grecia; morada de los dioses en el mito. Ubicación geográfica cierta.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "6.42",
+      "quote": "el Olimpo, donde dicen que está la mansión perenne y segura de las deidades; a la cual ni la agitan los vientos, ni la lluvia la moja, ni la nieve la cubre",
+      "translator": "Segalá",
+      "epithet": "morada de los dioses"
+    }
+  ]
+}

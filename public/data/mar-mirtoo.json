@@ -1,0 +1,46 @@
+{
+  "id": "mar-mirtoo",
+  "name": "Mar de Mirtoo",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 37.0,
+  "lng": 24.1,
+  "pleiades_id": "570495",
+  "weight": 3,
+  "corpora": [],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Mar entre el sur del Ática, la Argólide oriental y las Cícladas occidentales; parte meridional del Egeo.",
+  "altitude": 0,
+  "climate": "Marítimo mediterráneo.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Paso entre el Ática, el Peloponeso oriental y las Cícladas; enlace del Egeo central con el sur.",
+  "otherInhabitants": [
+    {
+      "id": "cicladas-occ",
+      "name": "Cícladas occidentales",
+      "description": "Las islas del sur del Egeo que lo bordean al este.",
+      "group": "archipiélago"
+    },
+    {
+      "id": "costas-atica-argolide",
+      "name": "Costas del Ática y la Argólide",
+      "description": "Los litorales continentales que lo ciñen al oeste.",
+      "group": "litorales"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Mar de paso del sur del Egeo: enlaza el Ática y la Argólide con las Cícladas.",
+    "presentGroups": [
+      "Atenienses",
+      "Argivos"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del sur del Egeo, entre el Ática, la Argólide y las Cícladas; Homero no lo nombra como tal."
+}

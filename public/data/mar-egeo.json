@@ -1,0 +1,50 @@
+{
+  "id": "mar-egeo",
+  "name": "Mar Egeo",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 37.9,
+  "lng": 24.5,
+  "pleiades_id": "560221",
+  "weight": 5,
+  "corpora": [
+    "iliada",
+    "odisea"
+  ],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "Gran mar entre la Grecia continental y Anatolia, sembrado de islas (Cícladas y Espóradas). Eje marítimo de todo el mundo homérico, entre Troya al este e Ítaca al oeste.",
+  "altitude": 0,
+  "climate": "Marítimo mediterráneo; vientos etesios en verano.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación",
+    "Islas de escala"
+  ],
+  "strategicImportance": "Corazón náutico del corpus: casi todas las travesías de la Ilíada y la Odisea lo cruzan.",
+  "otherInhabitants": [
+    {
+      "id": "cicladas-esporadas",
+      "name": "Cícladas y Espóradas",
+      "description": "Los archipiélagos que salpican el mar y sirven de escala a la navegación.",
+      "group": "archipiélagos"
+    },
+    {
+      "id": "pueblos-egeo",
+      "name": "Pueblos de sus orillas",
+      "description": "Aqueos al oeste, troyanos y aliados anatolios al este, enfrentados a un lado y otro del mar.",
+      "group": "pueblos"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "Los griegos poblaron el mar de divinidades y peligros: Poseidón lo gobierna, y ninfas, monstruos y vientos habitan sus aguas.",
+    "presentGroups": [
+      "Aqueos",
+      "Troyanos y aliados"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del gran mar entre Grecia y Anatolia (type nature / pinType mar); eje de casi todas las travesías del corpus."
+}

@@ -1,0 +1,132 @@
+{
+  "id": "eea",
+  "name": "Eea",
+  "type": "place",
+  "pinType": "escenario",
+  "importance": "primario",
+  "status": "mitico",
+  "lat": 41.24,
+  "lng": 13.09,
+  "weight": 5,
+  "corpora": [
+    "odisea"
+  ],
+  "coordNote": "Ubicación aproximada — hipótesis: Estrabón (trad. antigua); solidez alta",
+  "geoDescription": "Isla boscosa donde mora la maga Circe, hija del Sol, rodeada de fieras amansadas. La tradición antigua la identificó con el promontorio del Circeo (Lacio), antaño tenido por isla.",
+  "altitude": 541,
+  "climate": "Mediterráneo; espesos bosques y claros con fuentes.",
+  "resources": [
+    "Bosque",
+    "Caza",
+    "Fuentes"
+  ],
+  "strategicImportance": "Estancia de un año. Circe instruye a Odiseo para descender al Hades y le advierte del paso de las Sirenas, Escila y Caribdis.",
+  "otherInhabitants": [
+    {
+      "id": "fieras-circe",
+      "name": "Fieras de Circe",
+      "description": "Lobos y leones de montaña amansados por los filtros de la diosa, que acarician a los recién llegados en vez de atacarlos.",
+      "group": "fauna encantada"
+    },
+    {
+      "id": "servidoras-circe",
+      "name": "Servidoras de Circe",
+      "description": "Ninfas nacidas de fuentes y bosques que atienden el palacio de la maga.",
+      "group": "ninfas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "maga-circe",
+      "title": "La maga Circe",
+      "date": "época heroica",
+      "description": "Circe recibe a los compañeros de Odiseo, los agasaja con un brebaje y los convierte en cerdos con su varita. Solo Euríloco, que desconfió, escapa para avisar.",
+      "references": [
+        "Odisea, 10.210",
+        "Odisea, 10.237"
+      ],
+      "keyCharacters": [
+        "circe",
+        "euriloco"
+      ]
+    },
+    {
+      "id": "hermes-moly",
+      "title": "Hermes y la hierba moly",
+      "date": "época heroica",
+      "description": "Hermes entrega a Odiseo la planta moly, que lo hace inmune al filtro. Circe, vencida, devuelve la forma humana a los compañeros y los hospeda un año.",
+      "references": [
+        "Odisea, 10.302"
+      ],
+      "keyCharacters": [
+        "odiseo",
+        "circe"
+      ]
+    },
+    {
+      "id": "consejo-circe",
+      "title": "El consejo de Circe",
+      "date": "época heroica",
+      "description": "Antes de partir, Circe traza a Odiseo la ruta: el descenso al Hades, y luego el peligro de las Sirenas, de Escila y Caribdis y del ganado del Sol.",
+      "references": [
+        "Odisea, 12.37"
+      ],
+      "keyCharacters": [
+        "circe",
+        "odiseo"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "circe",
+      "name": "Circe",
+      "role": "maga, hija de Helios",
+      "period": "all",
+      "description": "Diosa de lindas trenzas que transforma a los hombres en bestias; se vuelve aliada y guía de Odiseo.",
+      "references": [
+        "Odisea, 10.136"
+      ],
+      "route": []
+    },
+    {
+      "id": "odiseo",
+      "name": "Odiseo",
+      "role": "rey de Ítaca",
+      "period": "all",
+      "description": "Resiste el hechizo gracias al moly y obliga a Circe a liberar a sus hombres.",
+      "references": [
+        "Odisea, 10.274"
+      ],
+      "route": []
+    },
+    {
+      "id": "euriloco",
+      "name": "Euríloco",
+      "role": "compañero de Odiseo",
+      "period": "all",
+      "description": "Prudente y receloso; su desconfianza lo salva de la pocilga y alerta a Odiseo.",
+      "references": [
+        "Odisea, 10.232"
+      ],
+      "route": []
+    }
+  ],
+  "culturalContext": {
+    "context": "Frontera entre lo humano y lo divino: la hospitalidad se torna hechizo, y el saber de la maga es a la vez amenaza y guía.",
+    "presentGroups": [
+      "Circe y su séquito"
+    ],
+    "themes": []
+  },
+  "notes": "Ubicación mítica. Ya en la Antigüedad Eea se identificó con el promontorio del Circeo (Lacio), antiguamente tenido por isla; otras versiones la sitúan en el confín oriental del mundo, junto al orto del Sol. No se sabe con certeza.",
+  "passages": [
+    {
+      "corpus": "odisea",
+      "ref": "10.135",
+      "quote": "Llegamos luego a la isla Eea, donde moraba Circe, la de lindas trenzas, deidad poderosa, dotada de voz, hermana carnal del terrible Eetes",
+      "translator": "Segalá",
+      "epithet": "la de lindas trenzas"
+    }
+  ]
+}

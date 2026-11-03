@@ -1,0 +1,45 @@
+{
+  "id": "ponto-euxino",
+  "name": "Ponto Euxino",
+  "type": "nature",
+  "pinType": "mar",
+  "importance": "primario",
+  "lat": 41.3,
+  "lng": 29.6,
+  "pleiades_id": "1224",
+  "weight": 2,
+  "corpora": [],
+  "coordNote": "Rótulo aproximado: una masa de agua no tiene punto exacto.",
+  "geoDescription": "El mar Negro, al noreste, más allá del Helesponto y la Propóntide; en el horizonte del mundo homérico, sus orillas son el confín de pueblos remotos.",
+  "altitude": 0,
+  "climate": "Marítimo frío; brumas del norte.",
+  "resources": [
+    "Pesca",
+    "Rutas de navegación"
+  ],
+  "strategicImportance": "Límite nororiental del mundo conocido: más allá de los estrechos de Troya se abren las tierras de pueblos lejanos.",
+  "otherInhabitants": [
+    {
+      "id": "pueblos-remotos",
+      "name": "Pueblos remotos del confín",
+      "description": "Tracios, misios y gentes lejanas que el horizonte homérico apenas entrevé.",
+      "group": "pueblos"
+    },
+    {
+      "id": "estrechos-acceso",
+      "name": "Estrechos de acceso",
+      "description": "El Helesponto y la Propóntide, corredor hacia este mar.",
+      "group": "estrechos"
+    }
+  ],
+  "stories": [],
+  "characters": [],
+  "culturalContext": {
+    "context": "El confín del mundo: para el horizonte homérico, el Ponto Euxino es el borde de lo conocido, aún por navegar.",
+    "presentGroups": [
+      "Pueblos del confín"
+    ],
+    "themes": []
+  },
+  "notes": "Rótulo cartográfico del mar Negro; los griegos aún no lo navegaban en el horizonte homérico y Homero no lo nombra."
+}
