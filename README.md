@@ -33,10 +33,14 @@ npm run lint
 El motor viene de `mapa-engine`, extraído de Mapa AT.
 
 ## Licencias y créditos
+- **Código:** MIT ([`LICENSE`](LICENSE)). © 2026 Rebeca Martínez.
+- **Textos propios** (fichas, relatos y glosarios): CC BY-NC-SA 4.0 ([`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)). © 2026 Rebeca Martínez. Hay que citar la autoría, no se permite el uso comercial y las adaptaciones deben compartirse con la misma licencia.
 - Citas de Homero: Luis Segalá y Estalella (dominio público). Numeración de versos según Perseus/Scaife (solo números).
 - Lugares: [Pleiades](https://pleiades.stoa.org) (CC BY 3.0) y ToposText, con atribución.
 - Costa: Natural Earth (dominio público). Tipografías Inter y Spectral (SIL OFL 1.1).
-- Textos propios (fichas y relatos): © 2026 Rebeca Martinez Garcia, CC BY-NC-SA 4.0.
-- Concepto, dirección de producto y edición: Rebeca Martinez Garcia. Desarrollo y redacción asistidos por IA (Claude, de Anthropic), bajo su dirección.
+- Concepto, dirección de producto y edición: Rebeca Martínez. Desarrollo y redacción asistidos por IA (Claude, de Anthropic), bajo su dirección.
 
-La lista completa está en la sección «Créditos» del propio mapa.
+Detalle de fuentes y licencias de terceros: [`FUENTES_Y_LICENCIAS.md`](FUENTES_Y_LICENCIAS.md). La lista completa también está en la sección «Créditos» del propio mapa.
+
+## Historial
+Este repositorio empezó en limpio el 2026-11-03, con un solo commit. El historial anterior se conserva en un repositorio privado.

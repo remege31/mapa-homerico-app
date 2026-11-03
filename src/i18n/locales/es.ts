@@ -149,9 +149,9 @@ export const es: Dict = {
   cred_soft_l: 'Software',
   cred_soft_d: 'Leaflet (Volodymyr Agafonkin y colaboradores, licencia BSD de 2 cláusulas), React y Vite (licencia MIT).',
   cred_author_l: 'Autoría',
-  cred_author_d: 'Rebeca Martinez Garcia: concepto, dirección de producto y edición. Desarrollo y redacción asistidos por IA (Claude, de Anthropic), bajo su dirección.',
+  cred_author_d: 'Rebeca Martínez: concepto, dirección de producto y edición. Desarrollo y redacción asistidos por IA (Claude, de Anthropic), bajo su dirección.',
   cred_license_l: 'Textos propios',
-  cred_license_d: '© 2026 Rebeca Martinez Garcia. Los textos, fichas y relatos de este mapa se publican con licencia CC BY-NC-SA 4.0: puedes compartirlos citando la autoría, sin uso comercial y con la misma licencia. Las citas de Homero (Segalá) son de dominio público.',
+  cred_license_d: '© 2026 Rebeca Martínez. Los textos, fichas y relatos de este mapa se publican con licencia CC BY-NC-SA 4.0: puedes compartirlos citando la autoría, sin uso comercial y con la misma licencia. Las citas de Homero (Segalá) son de dominio público.',
 
   /* ── Glosario: el mar en Homero ── */
   pleiades_link: 'Ver en Pleiades',

@@ -2,6 +2,8 @@
   "name": "mapa-engine",
   "private": true,
   "version": "0.1.0",
+  "license": "MIT",
+  "author": "Rebeca Martínez",
   "type": "module",
   "scripts": {
     "dev": "vite",

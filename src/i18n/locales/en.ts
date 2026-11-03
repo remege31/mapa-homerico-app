@@ -138,9 +138,9 @@ export const en: Dict = {
   cred_soft_l: 'Software',
   cred_soft_d: 'Leaflet (Volodymyr Agafonkin and contributors, BSD 2-Clause), React and Vite (MIT).',
   cred_author_l: 'Authorship',
-  cred_author_d: 'Rebeca Martinez Garcia: concept, product direction and editing. Development and writing assisted by AI (Claude, by Anthropic), under her direction.',
+  cred_author_d: 'Rebeca Martínez: concept, product direction and editing. Development and writing assisted by AI (Claude, by Anthropic), under her direction.',
   cred_license_l: 'Original texts',
-  cred_license_d: '© 2026 Rebeca Martinez Garcia. The texts, entries and narratives on this map are published under CC BY-NC-SA 4.0: you may share them with attribution, non-commercially and under the same license. The quotations from Homer (Segalá) are in the public domain.',
+  cred_license_d: '© 2026 Rebeca Martínez. The texts, entries and narratives on this map are published under CC BY-NC-SA 4.0: you may share them with attribution, non-commercially and under the same license. The quotations from Homer (Segalá) are in the public domain.',
 
   /* ── Glossary: the sea in Homer ── */
   sea_glossary: 'The sea in Homer',
