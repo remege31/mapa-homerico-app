@@ -76,7 +76,7 @@ export function MenuNav({ lastPlace, onGoToPlace, onClose, onShowWelcome, places
   return (
     <LangContext.Provider value={lang}>
       <>
-        <DrawerHeader title={APP.brand} onClose={onClose} onBack={onBack} />
+        <DrawerHeader title={t(lang, 'app_title')} onClose={onClose} onBack={onBack} />
         <div id="panel-body" className="panel-body-scroll">
           {lastPlace && (
             <button className="menu-last-place" onClick={onGoToPlace}>

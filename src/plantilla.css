@@ -1,0 +1,69 @@
+/* PLANTILLA COMÚN de Mundo Bíblico y Mundo Homérico.
+ * Este archivo es idéntico en los dos repos: si cambia en uno, se copia al otro.
+ * Aquí vive el marco (tipografía, título, buscador, menú, fichas y botones).
+ * Lo propio de cada mapa (pines, filtros, línea de tiempo, relato) sigue en App.css. */
+:root {
+  --font: 'Spectral', Georgia, serif;                       /* títulos y lectura */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif; /* controles y datos */
+}
+#app { font-family: var(--font-ui); }
+
+/* ─── Título y bajada ─── */
+#map-title-card { max-width: 260px; padding: 8px 14px 9px; border-radius: 10px; }
+h1#map-title { font-family: var(--font); font-size: 21px; font-weight: 500; line-height: 1.2; letter-spacing: 0; }
+#map-title-tag { font-family: var(--font); font-size: 14px; font-style: italic; line-height: 1.35; margin-top: 1px; }
+#map-title-desc { display: none; }
+
+/* ─── Selector bajo el título ─── */
+#testament-toggle { padding: 4px; border-radius: 10px; }
+#testament-card #testament-toggle { padding: 0; }
+.testament-btn { font-family: var(--font-ui); font-size: 14px; font-weight: 500; min-height: 36px; padding: 5px 14px; border-radius: 7px; }
+
+/* ─── Buscador ─── */
+#topbar-search-input { height: 100%; font-family: var(--font-ui); font-size: 14px; }
+.search-result-name { font-family: var(--font); font-size: 16px; }
+
+/* ─── Botón de capas y zoom ─── */
+.layers-pill, #map-ctl-toggle { min-height: 44px; padding: 0 16px; gap: 8px; border-radius: 22px; background: var(--ink); color: var(--paper); font-family: var(--font-ui); font-size: 15px; font-weight: 500; }
+.layers-pill-ch { display: inline-flex; transform: none; }
+.layers-pill-ch.open { transform: rotate(180deg); }
+.leaflet-control-zoom a.leaflet-control-zoom-in, .leaflet-control-zoom a.leaflet-control-zoom-out { font-family: var(--font-ui) !important; font-size: 20px !important; font-weight: 400 !important; }
+.leaflet-control-scale-line { font-family: var(--font-ui); font-size: 12px; }
+
+/* ─── Cabecera y pie de ficha y menú ─── */
+#app .drawer-header-title { font-family: var(--font); font-size: 19px; font-weight: 500; line-height: 1.25; }
+.drawer-close-btn { font-family: var(--font-ui); }
+
+/* ─── Menú ─── */
+.menu-section-label { padding: 0; border: 0; font-family: var(--font-ui); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.menu-section-label svg { display: none; }
+
+/* ─── Fichas ─── */
+.acc-h { min-height: 44px; font-family: var(--font-ui); font-size: 16px; font-weight: 500; }
+.sec-label { font-family: var(--font-ui); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; }
+.desc, .hab-desc, .rel-desc, .civ-desc, .ctx-block { font-family: var(--font); font-size: 16px; line-height: 1.55; }
+
+/* ─── Cómo explorar el mapa ─── */
+.cx-title { font-family: var(--font); font-size: 21px; font-weight: 500; line-height: 1.25; margin: 0 0 4px; color: var(--ink); }
+.cx-sub { font-size: 14px; color: var(--gray); line-height: 1.5; margin: 0 0 14px; }
+
+@media (max-width: 768px) {
+  #map-title-card { max-width: 52vw; padding: 6px 12px; }
+  h1#map-title { font-size: 18px; }
+  #map-title-tag { display: none; }
+  .testament-btn { min-height: 44px; }
+  #app .drawer-header-title { font-size: 18px; }
+}
+@media (max-width: 360px) {
+  h1#map-title { font-size: 15px; }
+}
+
+/* pasos de la guía: .cx- en el Bíblico, .how- en el Homérico */
+.cx-step, .how-step { padding: 10px 12px; border-radius: 8px; }
+.cx-num, .how-num { font-size: 14px; font-weight: 600; }
+.cx-step-title, .how-title { font-size: 15px; font-weight: 600; }
+.cx-step-desc, .how-desc { font-size: 14px; line-height: 1.5; color: var(--gray); }
+.cx-cta, .how-btn { min-height: 44px; padding: 8px 10px; border-radius: 6px; font-size: 14px; font-weight: 500; }
+
+/* pie de ficha y menú */
+.nav-note { font-family: var(--font); font-size: 14px; font-style: italic; }

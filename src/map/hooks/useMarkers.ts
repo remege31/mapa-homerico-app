@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import type { RefObject } from 'react'
 import L from 'leaflet'
 import type { Place } from '../../types/place'
@@ -42,6 +42,14 @@ export function useMarkers(opts: {
     mapRef, markersRef, cbRef, setShowHint,
     places, placesActive, natureActive, territoriesActive, corpus, statusActive, typeActive, selectedId, showHint, periodId, zoom,
   } = opts
+
+  /* el hueco de cada nombre se mide con su letra: se recoloca cuando esa letra ha cargado */
+  const [letraLista, setLetraLista] = useState(false)
+  useEffect(() => {
+    let vivo = true
+    document.fonts.load(`500 14px ${LABEL_FONT}`).then(() => { if (vivo) setLetraLista(true) }, () => {})
+    return () => { vivo = false }
+  }, [])
 
   useEffect(() => {
     const map = mapRef.current
@@ -179,5 +187,5 @@ export function useMarkers(opts: {
     map.on('moveend', sync)
     return () => { map.off('moveend', sync) }
   // eslint-disable-next-line react-hooks/exhaustive-deps -- los refs son estables; el efecto solo debe repetirse cuando cambian las dependencias listadas
-  }, [places, selectedId, zoom, showHint, periodId, corpus, statusActive, typeActive, placesActive, natureActive, territoriesActive])
+  }, [places, selectedId, zoom, showHint, periodId, corpus, statusActive, typeActive, placesActive, natureActive, territoriesActive, letraLista])
 }

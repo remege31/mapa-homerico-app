@@ -13,6 +13,7 @@ import '@fontsource/spectral/300-italic.css'
 import '@fontsource/spectral/400-italic.css'
 import './index.css'
 import App from './App.tsx'
+import './plantilla.css' // después de App.css: el marco común manda
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

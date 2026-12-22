@@ -15,7 +15,7 @@ import type { Lang } from './i18n'
  * src/i18n/locales/*.ts, no aquí. Aquí solo va el nombre técnico del proyecto. */
 export const APP = {
   /* Nombre corto que aparece en <title> y en el pie de los paneles. */
-  brand: 'Mundo Homérico',
+  brand: 'Mundo Homérico · Mapa interactivo',
   /* Clave i18n del título grande y del subtítulo (definidas en locales). */
   titleKey: 'app_title',
   subtitleKey: 'map_subtitle',

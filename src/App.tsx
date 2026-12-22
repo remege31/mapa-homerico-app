@@ -668,8 +668,8 @@ function Welcome({ fromMenu, onClose, onBack, onStory, onOpenPlace, onOpenLayers
       <div id="panel-body" className="panel-body-scroll">
         <div style={{ padding: '16px 16px 20px' }}>
           <div style={{ marginBottom: 14 }}>
-            <div style={{ fontFamily: 'var(--font)', fontSize: 15, color: 'var(--ink)', marginBottom: 4 }}>{t(lang, 'welcome_h')}</div>
-            <div style={{ fontSize: 12, color: 'var(--gray)', lineHeight: 1.55 }}>{t(lang, 'welcome_sub')}</div>
+            <h2 className="cx-title">{t(lang, 'welcome_h')}</h2>
+            <p className="cx-sub">{t(lang, 'welcome_sub')}</p>
           </div>
           {step(1, 'search')}
           {step(2, 'story', { label: t(lang, 'how_2_b'), onClick: onStory })}
