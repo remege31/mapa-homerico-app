@@ -5,6 +5,8 @@ import type { Dict } from '../index'
 export const es: Dict = {
   /* ── Identidad (config.APP.*Key) ── */
   app_title: 'Mundo Homérico',
+  support: 'Apoya este proyecto',
+  new_tab: 'se abre en una pestaña nueva',
   map_subtitle: '· Ilíada y Odisea',
   map_tag: 'La geografía de Homero: ciudades, islas y rutas',
 

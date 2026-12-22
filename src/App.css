@@ -528,3 +528,26 @@ h1#map-title { margin: 0; font-weight: inherit; }
 @media (max-width: 768px) {
   #load-error { top: 104px; }
 }
+
+/* ─── Enlace de apoyo: burbuja centrada arriba, siempre visible ───────────── */
+#support-link {
+  /* centro del hueco entre el título (270px) y el buscador (352px) */
+  position: absolute; top: 10px; left: calc(50% - 41px); transform: translateX(-50%); z-index: 999;
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 0 18px; box-sizing: border-box;
+  background: var(--terra); color: #fff; border-radius: 22px;
+  font-family: var(--font-ui); font-size: 15px; font-weight: 600; white-space: nowrap; text-decoration: none;
+  box-shadow: 0 2px 8px rgba(60,48,32,0.30);
+  transition: background 0.15s;
+}
+#support-link:hover { background: #7E4125; }
+#support-link:focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; }
+/* sin hueco en la fila superior: baja debajo de las pestañas */
+@media (max-width: 880px) { #support-link { top: 160px; left: calc((100% - var(--panel-w)) / 2); } }
+@media (max-width: 768px) {
+  #support-link { top: 108px; left: 50%; font-size: 14px; padding: 0 16px; }
+  /* los cajones son translúcidos: se oculta para que no se lea a través */
+  #app:has(#panel.drawer-open:not(.story-sheet), #menu-drawer.drawer-open) #support-link { visibility: hidden; }
+  #load-error { top: 160px; }
+}
+@media (prefers-reduced-motion: reduce) { #support-link { transition: none; } }

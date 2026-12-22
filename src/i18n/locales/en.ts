@@ -3,6 +3,8 @@ import type { Dict } from '../index'
 
 export const en: Dict = {
   app_title: 'World of Homer',
+  support: 'Support this project',
+  new_tab: 'opens in a new tab',
   map_subtitle: '· Iliad and Odyssey',
   map_tag: 'The geography of Homer: cities, islands and routes',
 
