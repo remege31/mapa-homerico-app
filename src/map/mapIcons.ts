@@ -11,9 +11,11 @@ import type { Place } from '../types/place'
 import type { PinShape, StatusDef } from '../config'
 import { PIN_TYPES, DEFAULT_PIN_TYPE, FEATURED, STATUS_BY_ID } from '../config'
 import { t, currentLang } from '../i18n'
+import { textoLegible, FONDOS_MAPA } from '../utils/contraste'
+import { labelStyle, type LabelPos } from './labelLayout'
 
 const STROKE = '#fff'
-const LABEL_SIZE = 9
+const LABEL_SIZE = 12
 
 /* ── Canal ESTATUS: relleno del pin (brandbook §3b) ─────────────────────────
  * solid  (histórico)       → relleno pleno, contorno firme.
@@ -85,7 +87,7 @@ function statusShapeHtml(
         border-radius:50%;background:${st.color};filter:blur(3px);opacity:.28;
         pointer-events:none;z-index:0;animation:fog-breathe 4.2s ease-in-out infinite;"></div>`
     : ''
-  return `<div style="position:relative;width:${sw}px;height:${sh}px;z-index:1;
+  return `<div style="flex:none;position:relative;width:${sw}px;height:${sh}px;z-index:1;
       display:flex;align-items:center;justify-content:center;">
       ${ring}${halo}
       <svg width="${sw}" height="${sh}" viewBox="0 0 ${sw} ${sh}"
@@ -112,6 +114,30 @@ function shapeCss(shape: string): string {
   }
 }
 
+/* Familia de --font: el lienzo que mide las etiquetas no entiende variables CSS. */
+export const LABEL_FONT = 'Spectral, Georgia, serif'
+export const SEA_SPACING = 0.14
+
+/* Medidas que comparten el dibujo y la colocación de etiquetas */
+export function seaMetrics(place: Place, zoom: number) {
+  const fontSize = Math.round(12 * Math.max(1, Math.min(1.5, (zoom - 3) / 3)))
+  return { fontSize, label: place.labelPrefix ? `${place.labelPrefix} ${place.name}` : place.name }
+}
+
+export function pinMetrics(place: Place, zoom: number, selected: boolean) {
+  const zoomScale = Math.max(0.6, Math.min(1.6, (zoom - 3) / 4))
+  const pin = PIN_TYPES[place.pinType ?? DEFAULT_PIN_TYPE] ?? PIN_TYPES[DEFAULT_PIN_TYPE]
+  const d = Math.max(Math.round(pin.radius * zoomScale), 2) * 2
+  // La estela (lugar_sagrado) es un rectángulo vertical: más alto que ancho.
+  const isRectV = pin.shape === 'rect-v'
+  const sw = isRectV ? Math.max(Math.round(d * 0.66), 6) : d
+  const sh = isRectV ? Math.round(d * 1.4) : d
+  const labelSize = Math.min(16, Math.max(12, Math.round(LABEL_SIZE * zoomScale)))
+  const base = FEATURED.id !== null && place.id === FEATURED.id ? `${place.name} ${FEATURED.star}` : place.name
+  const label = place.labelPrefix ? `${place.labelPrefix} ${base}` : base
+  return { d, sw, sh, labelSize, label, gap: Math.round(sh / 2) + (selected ? 11 : 2), gapX: Math.round(sw / 2) + (selected ? 13 : 4) }
+}
+
 export function makeIcon(
   place: Place,
   selected: boolean,
@@ -119,55 +145,40 @@ export function makeIcon(
   showPulse: boolean,
   showTooltip: boolean,
   dimmed: boolean,
-  hideLabelOverride = false
+  labelPos: LabelPos | null = 'below',
+  hit = 24,
+  seaOffset: [number, number] = [0, 0],
+  extraGap = 0
 ): L.DivIcon {
-  const zoomScale = Math.max(0.6, Math.min(1.6, (zoom - 3) / 4))
   const pin = PIN_TYPES[place.pinType ?? DEFAULT_PIN_TYPE] ?? PIN_TYPES[DEFAULT_PIN_TYPE]
 
   /* ── Rótulo cartográfico (shape 'label', p. ej. mares): SOLO texto, sin pin.
    * Estilo de mapa antiguo: itálica, versalitas espaciadas, azul-mar apagado,
    * con halo del papel para separarlo del fondo. Sigue siendo clicable. */
   if (pin.shape === 'label') {
-    const ls = Math.max(0.85, Math.min(1.7, (zoom - 3) / 3))
-    const fs = Math.round(12 * ls)
+    const { fontSize: fs, label: nameL } = seaMetrics(place, zoom)
     const stL = place.status ? STATUS_BY_ID[place.status] : undefined
     const colBase = stL ? stL.color : pin.color
     const colSel = stL ? stL.colorSelected : pin.colorSelected
-    const col = selected ? colSel : colBase
-    const nameL = place.labelPrefix ? `${place.labelPrefix} ${place.name}` : place.name
-    const dimOp = dimmed ? '0.4' : '1'
+    const col = textoLegible(selected ? colSel : colBase, FONDOS_MAPA)
     return L.divIcon({
-      className: '',
+      className: 'pin-icon',
       iconSize: [240, 40],
-      iconAnchor: [120, 20],
+      iconAnchor: [120 - seaOffset[0], 20 - seaOffset[1]],
       html: `
-        <div
-          tabindex="${dimmed ? '-1' : '0'}"
-          role="${dimmed ? 'none' : 'button'}"
-          aria-label="${dimmed ? '' : place.name}"
-          aria-disabled="${dimmed ? 'true' : 'false'}"
-          onkeydown="if(!${dimmed}&&(event.key==='Enter'||event.key===' ')){event.preventDefault();this.click();}"
-          style="display:flex;align-items:center;justify-content:center;
-            cursor:${dimmed ? 'default' : 'pointer'};opacity:${dimOp};overflow:visible;">
-          <span style="font-family:var(--font);font-style:italic;font-weight:${selected ? 600 : 500};
-            font-size:${fs}px;letter-spacing:0.22em;text-transform:uppercase;color:${col};
-            white-space:nowrap;user-select:none;
-            text-shadow:0 0 4px var(--label-halo),0 0 9px var(--label-halo),0 0 13px var(--label-halo);">
+        <div class="sea-label${dimmed ? ' is-dimmed' : ''}">
+          <span class="sea-hit"
+            ${dimmed ? 'aria-hidden="true"' : `tabindex="0" role="button" aria-label="${t(currentLang, 'explore_v')} ${place.name}"`}
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"
+            style="font-weight:${selected ? 600 : 500};font-size:${fs}px;letter-spacing:${SEA_SPACING}em;color:${col};">
             ${nameL}</span>
         </div>`,
     })
   }
 
-  const rawR = Math.round(pin.radius * zoomScale)
-  const r = Math.max(rawR, 2)
-  const d = r * 2
-  // Dimensiones de la caja de la forma: cuadrada por defecto; la estela
-  // (lugar_sagrado) es un rectángulo vertical (más alto que ancho).
+  const { d, sw, sh, labelSize, label, gap, gapX } = pinMetrics(place, zoom, selected)
   const isRectV = pin.shape === 'rect-v'
-  const sw = isRectV ? Math.max(Math.round(d * 0.66), 6) : d
-  const sh = isRectV ? Math.round(d * 1.4) : d
   const hasBorder = pin.shape === 'circle' || pin.shape === 'square' || pin.shape === 'drop' || pin.shape === 'arc' || isRectV
-  const labelSize = Math.max(7, Math.round(LABEL_SIZE * zoomScale))
 
   /* Doble canal: la FORMA viene del pinType; el COLOR, del estatus editorial
    * (config.STATUS). Sin estatus declarado, se conserva el color del pinType. */
@@ -175,16 +186,10 @@ export function makeIcon(
   const baseColor = st ? st.color : pin.color
   const baseSelected = st ? st.colorSelected : pin.colorSelected
   const fill = selected ? baseSelected : baseColor
-  const labelColor = fill
+  const labelColor = textoLegible(fill, FONDOS_MAPA)
   const shadow = selected
     ? `box-shadow:0 0 0 3px ${baseSelected},0 2px 6px rgba(0,0,0,.35);`
     : 'box-shadow:0 1px 4px rgba(0,0,0,.25);'
-
-  const isFeatured = FEATURED.id !== null && place.id === FEATURED.id
-  const labelBase = isFeatured ? `${place.name} ${FEATURED.star}` : place.name
-  const label = place.labelPrefix ? `${place.labelPrefix} ${labelBase}` : labelBase
-  const hideLabel = dimmed || hideLabelOverride
-  const opacity = dimmed ? '0.45' : '1'
 
   const pulseHtml = showPulse ? `
     <div class="pin-pulse" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
@@ -193,8 +198,8 @@ export function makeIcon(
       pointer-events:none;"></div>` : ''
 
   const tooltipHtml = showTooltip ? `
-    <div style="position:absolute;bottom:${d + 22}px;left:50%;transform:translateX(-50%);
-      background:#1F1E1C;color:#F5F0E8;font-size:10px;font-family:var(--font);
+    <div style="position:absolute;bottom:calc(50% + ${Math.round(sh / 2) + 12}px);left:50%;transform:translateX(-50%);
+      background:#1F1E1C;color:#F5F0E8;font-size:12px;font-family:var(--font);
       padding:4px 8px;border-radius:6px;white-space:nowrap;pointer-events:none;
       box-shadow:0 2px 6px rgba(0,0,0,0.3);">${t(currentLang, 'tap_explore')}
       <div style="position:absolute;bottom:-5px;left:50%;transform:translateX(-50%);
@@ -202,28 +207,22 @@ export function makeIcon(
         border-top:5px solid #1F1E1C;"></div></div>` : ''
 
   return L.divIcon({
-    className: '',
-    iconSize: [d + 120, d + 60],
-    iconAnchor: [(d + 120) / 2, r],
+    className: 'pin-icon',
+    iconSize: [hit, hit],
+    iconAnchor: [hit / 2, hit / 2],
     html: `
       <div
-        tabindex="${dimmed ? '-1' : '0'}"
-        role="${dimmed ? 'none' : 'button'}"
-        aria-label="${dimmed ? '' : t(currentLang, 'explore_v') + ' ' + place.name}"
-        aria-disabled="${dimmed ? 'true' : 'false'}"
-        onkeydown="if(!${dimmed}&&(event.key==='Enter'||event.key===' ')){event.preventDefault();this.click();}"
-        style="position:relative;display:flex;flex-direction:column;align-items:center;cursor:${dimmed ? 'default' : 'pointer'};opacity:${opacity};overflow:visible;">
+        class="pin-hit${dimmed ? ' is-dimmed' : ''}"
+        ${dimmed ? 'aria-hidden="true"' : `tabindex="0" role="button" aria-label="${t(currentLang, 'explore_v')} ${place.name}"`}
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
         ${tooltipHtml}
         ${pulseHtml}
         ${st
           ? statusShapeHtml(pin.shape, sw, sh, fill, st, selected)
-          : `<div style="width:${sw}px;height:${sh}px;${shapeCss(pin.shape)}
+          : `<div style="flex:none;width:${sw}px;height:${sh}px;${shapeCss(pin.shape)}
           background:${fill};${hasBorder ? `border:2px solid ${STROKE};` : ''}
           ${shadow}transition:all .2s;position:relative;z-index:1;"></div>`}
-        <span style="font-size:${labelSize}px;font-weight:500;color:${labelColor};
-          font-family:var(--font);white-space:nowrap;margin-top:2px;
-          text-shadow:0 0 4px var(--label-halo),0 0 8px var(--label-halo),0 0 12px var(--label-halo);
-          visibility:${hideLabel ? 'hidden' : 'visible'};">${label}</span>
+        ${dimmed || !labelPos ? '' : `<span class="pin-label" aria-hidden="true" style="${labelStyle(labelPos, gap + extraGap, gapX + extraGap)}font-size:${labelSize}px;color:${labelColor};font-family:var(--font);">${label}</span>`}
       </div>`,
   })
 }

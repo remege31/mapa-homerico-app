@@ -8,7 +8,7 @@ import { useRoutes } from './hooks/useRoutes'
 import { useStoryTrail, type StoryTrail } from './hooks/useStoryTrail'
 import { GEOJSON_NAME_PROP } from '../config'
 import { MAP, DEFAULT_LANG, dataBase } from '../config'
-import type { Lang } from '../i18n'
+import { t, type Lang } from '../i18n'
 
 type TLayer = L.Path & { feature?: { properties?: Record<string, unknown> } }
 
@@ -50,6 +50,7 @@ export function MapView({
   const routesLayerRef = useRef<L.LayerGroup | null>(null)
 
   const onSelectRouteRef = useRef(onSelectRoute)
+  const zoomTitles = useRef({ zoomInTitle: t(lang, 'zoom_in'), zoomOutTitle: t(lang, 'zoom_out') })
   useEffect(() => { onSelectRouteRef.current = onSelectRoute }, [onSelectRoute])
   const onMapReadyRef = useRef(onMapReady)
   useEffect(() => { onMapReadyRef.current = onMapReady }, [onMapReady])
@@ -89,7 +90,7 @@ export function MapView({
   useEffect(() => {
     if (!flyToTarget || !mapRef.current) return
     const map = mapRef.current
-    const targetZoom = flyToTarget.zoom ?? Math.max(map.getZoom(), 10)
+    const targetZoom = flyToTarget.zoom ?? Math.max(map.getZoom(), MAP.placeZoom)
     const timer = window.setTimeout(() => {
       map.invalidateSize({ animate: false })
       const offsetX = panelOffsetRef.current
@@ -127,12 +128,12 @@ export function MapView({
     const map = L.map(containerRef.current, {
       center: isMobile ? MAP.centerMobile : MAP.center,
       zoom: isMobile ? MAP.zoomMobile : MAP.zoom,
-      minZoom: MAP.minZoom,
+      minZoom: isMobile ? MAP.minZoomMobile : MAP.minZoom,
       maxZoom: MAP.maxZoom,
       zoomControl: false,
     })
     L.control.scale({ position: 'bottomright', imperial: false, maxWidth: 120 }).addTo(map)
-    L.control.zoom({ position: 'bottomright' }).addTo(map)
+    L.control.zoom({ position: 'bottomright', ...zoomTitles.current }).addTo(map)
     // Atribución mínima en el mapa (detalle completo en Menú → El mapa → Créditos).
     map.attributionControl.addAttribution(
       '<a href="https://pleiades.stoa.org/" target="_blank" rel="noopener noreferrer">Pleiades</a> (CC BY) · ' +

@@ -97,7 +97,7 @@ export function Panel({ place, onClose, onBack, onGlossary, lang }: { place: Pla
                 ))}
               </div>
             </>)}
-            {place.notes && <p style={{ fontSize: 11, color: 'var(--gray)', marginTop: 12, fontStyle: 'italic' }}>{place.notes}</p>}
+            {place.notes && <p style={{ fontSize: 12, color: 'var(--gray)', marginTop: 12, fontStyle: 'italic' }}>{place.notes}</p>}
             </div>
           ) : (<>
           <Acc title={t(lang, 'acc_lugar')} open={openAcc === 0} onToggle={() => toggle(0)}>
@@ -126,7 +126,7 @@ export function Panel({ place, onClose, onBack, onGlossary, lang }: { place: Pla
                 ))}
               </div>
             </>)}
-            {place.notes && <p style={{ fontSize: 11, color: 'var(--gray)', marginTop: 12, fontStyle: 'italic' }}>{place.notes}</p>}
+            {place.notes && <p style={{ fontSize: 12, color: 'var(--gray)', marginTop: 12, fontStyle: 'italic' }}>{place.notes}</p>}
           </Acc>
           <Acc title={t(lang, 'acc_historias')} open={openAcc === 1} onToggle={() => toggle(1)}>
             {place.stories.length > 0 ? place.stories.map(s => <StoryCard key={s.id} s={s} />)

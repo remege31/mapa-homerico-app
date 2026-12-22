@@ -4,6 +4,10 @@ import type { Dict } from '../index'
 
 export const es: Dict = {
   /* ── Identidad (config.APP.*Key) ── */
+  zoom_in: 'Acercar',
+  zoom_out: 'Alejar',
+  prev_journey: 'Viaje anterior',
+  next_journey: 'Viaje siguiente',
   app_title: 'Mundo Homérico',
   support: 'Apoya este proyecto',
   new_tab: 'se abre en una pestaña nueva',

@@ -29,8 +29,10 @@ export const MAP = {
   zoom: 6,
   centerMobile: [39.0, 25.0] as [number, number],
   zoomMobile: 5,
-  minZoom: 2,
+  minZoom: 5,        // más lejos solo hay mapa vacío fuera de la cuenca
+  minZoomMobile: 4,
   maxZoom: 11,
+  placeZoom: 8,      // al abrir un lugar: más cerca, la costa 50m se ve basta
   /* Base vectorial propia (pergamino): costa de Natural Earth 50m (dominio
    * público), recortada a la cuenca. Reemplaza las teselas raster ESRI. */
   coastUrl: '/data/geo/costa_hom.geojson',
@@ -107,6 +109,12 @@ export const IMPORTANCE: Record<string, ImportanceDef> = {
   terciario:  { minZoom: 8, rank: 2 },
 }
 export const DEFAULT_IMPORTANCE = 'primario'
+
+/* Prioridad de los nombres de mar cuando no caben todos: primero los grandes. */
+export const SEA_ORDER = [
+  'mar-egeo', 'mar-jonico', 'mar-de-creta', 'ponto-euxino', 'mar-tirreno', 'mar-libio',
+  'mar-de-tracia', 'helesponto', 'mar-icario', 'mar-mirtoo', 'propontide',
+]
 
 /* Tipos funcionales que cuelgan de la capa "Lugares" (type: 'place').
  * Definen el sub-filtro anidado y la leyenda de forma. El orden es el de la UI.

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import type { RefObject } from 'react'
 import L from 'leaflet'
+import { textoLegible, FONDOS_MAPA } from '../../utils/contraste'
 import type { Place, Character, Journey, SelectedRoute } from '../../types/place'
 import { WAYPOINTS } from '../../content/waypoints'
 import { routeColor } from '../../content/routeColors'
@@ -60,7 +61,7 @@ export function useRoutes(opts: {
     }
     const labelIcon = (text: string, color: string) => L.divIcon({
       className: '', iconSize: [100, 20], iconAnchor: [50, 10],
-      html: `<div style="font-family:var(--font);font-size:9px;font-weight:600;color:${color};
+      html: `<div style="font-family:var(--font);font-size:12px;font-weight:600;color:${textoLegible(color, FONDOS_MAPA)};
         background:rgba(245,240,232,0.9);border:1px solid ${color};border-radius:4px;padding:2px 8px;
         white-space:nowrap;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,0.15);cursor:pointer;">${text}</div>`,
     })

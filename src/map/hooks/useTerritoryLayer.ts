@@ -125,9 +125,9 @@ export function useTerritoryLayer(opts: {
           const center = getPolygonCenter(feature)
           if (!center) return
           const color = getTerritoryColor(name)
-          const labelFontSize = zoom >= 7 ? 11 : zoom === 6 ? 9 : 7
+          const labelFontSize = zoom >= 7 ? 13 : 12
           const showCat = zoom >= 6
-          const catFontSize = Math.max(7, labelFontSize - 2)
+          const catFontSize = 12
           const cat = getTerritoryCategory(name)
 
           const labelIcon = L.divIcon({

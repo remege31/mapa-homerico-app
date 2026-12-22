@@ -2,6 +2,10 @@
 import type { Dict } from '../index'
 
 export const en: Dict = {
+  zoom_in: 'Zoom in',
+  zoom_out: 'Zoom out',
+  prev_journey: 'Previous journey',
+  next_journey: 'Next journey',
   app_title: 'World of Homer',
   support: 'Support this project',
   new_tab: 'opens in a new tab',

@@ -341,7 +341,7 @@ export default function App() {
     wasOpen.current = panelOpen
   }, [panelOpen])
   /* Diálogo modal: Tab y Mays+Tab no salen del menú (o del panel en móvil). */
-  const trapId = menuOpen ? 'menu-drawer' : (isMobile && drawerOpen && !story.state?.visible ? 'panel' : null)
+  const trapId = menuOpen ? 'menu-drawer' : (isMobile && drawerOpen && !story.state?.visible && (selected || selectedRoute || selectedTerritory) ? 'panel' : null)
   useEffect(() => {
     if (!trapId) return
     const onKey = (e: KeyboardEvent) => {
@@ -367,6 +367,9 @@ export default function App() {
   }, [panelOpen, menuOpen, selected?.id, selectedRoute, selectedTerritory, welcomeFromMenu, story.state?.visible])
   const drawerStyle = isMobile ? { top: 0 } : undefined
   const storySheet = isMobile && !!story.state?.visible
+  /* «Cómo explorar» en móvil: hoja inferior no modal, con el mapa a la vista */
+  const welcomeSheet = isMobile && !storySheet && !selectedRoute && !selectedTerritory && !selected
+  const sheet = storySheet || welcomeSheet
   const panelStyle = isMobile ? (storySheet ? undefined : { top: 0 }) : undefined
   const statusFiltered = statusEnabled && statusActiveIds.length !== ALL_STATUS_IDS.length
   const typeFiltered = typesEnabled && typeActiveIds.length !== PLACE_TYPES.length
@@ -378,7 +381,7 @@ export default function App() {
         <div id="map-title-card">
           <div id="map-title-line">
             <h1 id="map-title">{t(lang, APP.titleKey)}</h1>
-            <span id="map-title-desc">{t(lang, APP.subtitleKey)}</span>
+            <span id="map-title-desc">{t(lang, APP.subtitleKey).replace(/^·\s*/, '')}</span>
           </div>
           <div id="map-title-tag">{t(lang, APP.tagKey)}</div>
         </div>
@@ -468,7 +471,7 @@ export default function App() {
         <svg className="ctl-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6" /></svg>
         <span className="sr-only">{ctlOpen ? (lang === 'es' ? '(abierto; pulsa para cerrar)' : '(open; press to close)') : (lang === 'es' ? '(cerrado; pulsa para abrir)' : '(closed; press to open)')}</span>
       </button>
-      <div id="map-ctl-bl" className={`map-ctl${ctlOpen ? ' ctl-open' : ''}`} inert={isMobile && !ctlOpen}>
+      <div id="map-ctl-bl" className={`map-ctl${ctlOpen ? ' ctl-open' : ''}`} inert={!ctlOpen}>
         {hasActiveFilters && (
           <button className="reset-chip" onClick={resetView} title={t(lang, 'reset_title')}>
             {t(lang, 'reset')} <span aria-hidden="true">×</span>
@@ -565,8 +568,8 @@ export default function App() {
             lang={lang}
           />
         </div>
-        <div id="panel" className={[drawerOpen ? 'drawer-open' : '', storySheet ? 'story-sheet' : '', (!isMobile && panelCollapsed) ? 'panel-collapsed' : ''].filter(Boolean).join(' ')} style={panelStyle}
-          role={isMobile && drawerOpen && !storySheet ? 'dialog' : 'complementary'} aria-modal={isMobile && drawerOpen && !storySheet ? true : undefined} aria-label={t(lang, 'panel_aria')}
+        <div id="panel" className={[drawerOpen ? 'drawer-open' : '', storySheet ? 'story-sheet' : '', welcomeSheet ? 'welcome-sheet' : '', (!isMobile && panelCollapsed) ? 'panel-collapsed' : ''].filter(Boolean).join(' ')} style={panelStyle}
+          role={isMobile && drawerOpen && !sheet ? 'dialog' : 'complementary'} aria-modal={isMobile && drawerOpen && !sheet ? true : undefined} aria-label={t(lang, 'panel_aria')}
           inert={isMobile ? !drawerOpen : panelCollapsed}>
           {story.state?.visible && story.scene ? (
             <StoryPanel scene={story.scene} idx={story.state.idx} total={story.total} journey={story.state.journey}
@@ -616,7 +619,7 @@ export default function App() {
             lang={lang}
           />
         </div>
-        {showOverlay && <div id="drawer-overlay" className={[!isMobile ? 'desktop-active' : '', storySheet ? 'story-sheet-overlay' : ''].filter(Boolean).join(' ')} onClick={closeAll} />}
+        {showOverlay && <div id="drawer-overlay" className={[!isMobile ? 'desktop-active' : '', sheet && !menuOpen ? 'story-sheet-overlay' : ''].filter(Boolean).join(' ')} onClick={closeAll} />}
       </div>
     </main>
   )

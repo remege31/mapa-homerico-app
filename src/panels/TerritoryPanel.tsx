@@ -34,7 +34,7 @@ export function TerritoryPanel({ territory, onClose, onBack, places, onSelectPla
         <div id="panel-body" className="panel-body-scroll">
           <div style={{ padding: '16px 16px 0' }}>
             {getTerritoryCategory(territory.nameEN) && (
-              <div style={{ display: 'inline-block', background: `${c}22`, border: `1px solid ${c}66`, borderRadius: 4, padding: '3px 10px', fontSize: 11, fontWeight: 600, color: c, marginBottom: 16, letterSpacing: '0.04em' }}>
+              <div style={{ display: 'inline-block', background: `${c}22`, border: `1px solid ${c}66`, borderRadius: 4, padding: '3px 10px', fontSize: 12, fontWeight: 600, color: c, marginBottom: 16, letterSpacing: '0.04em' }}>
                 {getTerritoryCategory(territory.nameEN)}
               </div>
             )}
@@ -67,7 +67,7 @@ export function TerritoryPanel({ territory, onClose, onBack, places, onSelectPla
               <div className="sec-label">{t(lang, 'terr_pueblos')}</div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                 {info.peoples.map(p => (
-                  <span key={p} style={{ fontSize: 11, padding: '3px 9px', borderRadius: 20, background: 'var(--surface-1)', border: '0.5px solid var(--border)', color: 'var(--gray)' }}>{p}</span>
+                  <span key={p} style={{ fontSize: 12, padding: '3px 9px', borderRadius: 20, background: 'var(--surface-1)', border: '0.5px solid var(--border)', color: 'var(--gray)' }}>{p}</span>
                 ))}
               </div>
             </>)}
@@ -79,7 +79,7 @@ export function TerritoryPanel({ territory, onClose, onBack, places, onSelectPla
               </Acc>
             </>)}
 
-            <div style={{ marginTop: 20, marginBottom: 4, padding: '10px 12px', background: 'var(--surface-1)', borderRadius: 6, fontSize: 11, color: 'var(--gray)', lineHeight: 1.55 }}>
+            <div style={{ marginTop: 20, marginBottom: 4, padding: '10px 12px', background: 'var(--surface-1)', borderRadius: 6, fontSize: 12, color: 'var(--gray)', lineHeight: 1.55 }}>
               {t(lang, 'terr_src_pre')} {t(lang, 'terr_src_post')}
             </div>
           </div>

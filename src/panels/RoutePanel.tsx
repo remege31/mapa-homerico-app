@@ -6,6 +6,7 @@ import { t, LangContext } from '../i18n'
 import { APP } from '../config'
 import { isLinkable, refHref } from '../content/references'
 import { DrawerHeader } from './InfoCards'
+import { textoLegible, FONDOS_FICHA } from '../utils/contraste'
 import { scenesOf, STORY_JOURNEY_BY_ROUTE } from '../content/scenes'
 
 /* Panel de ruta: cabecera del personaje, navegador de viajes (si hay varios),
@@ -48,6 +49,9 @@ export function RoutePanel({ route, places, onClose, onBack, onSelectPlace, acti
     return i >= 0 ? timeLeft.splice(i, 1)[0].narrativeTime : undefined
   })
 
+  /* texto en el color de la ruta, oscurecido lo justo para leerse sobre la ficha */
+  const colorTexto = textoLegible(route.color, FONDOS_FICHA)
+
   return (
     <LangContext.Provider value={lang}>
       <>
@@ -59,35 +63,37 @@ export function RoutePanel({ route, places, onClose, onBack, onSelectPlace, acti
             <div className="avatar">{route.name.slice(0, 1).toUpperCase()}</div>
             <div>
               <div className="pname">{route.name}</div>
-              <div className="prole" style={{ color: route.color }}>{route.role}</div>
+              <div className="prole" style={{ color: colorTexto }}>{route.role}</div>
             </div>
           </div>
 
           {totalKmRound > 0 && (
             <div title={kmTitle} style={{ display: 'flex', alignItems: 'baseline', gap: 6, padding: '10px 0 2px' }}>
               <span style={{ fontSize: 15, fontWeight: 600, color: 'var(--ink)' }}>≈ {totalKmRound} km</span>
-              <span style={{ fontSize: 11, color: 'var(--gray)' }}>· {stops.length} {t(lang, 'stops')}</span>
+              <span style={{ fontSize: 12, color: 'var(--gray)' }}>· {stops.length} {t(lang, 'stops')}</span>
             </div>
           )}
 
           {hasJourneys && (
             <div style={{ padding: '10px 14px', borderBottom: '1px solid var(--divider)', background: 'var(--surface-1)' }}>
-              <div style={{ fontSize: 9, fontWeight: 600, color: 'var(--gray)', letterSpacing: '0.07em', textTransform: 'uppercase', marginBottom: 4 }}>
+              <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--gray)', letterSpacing: '0.07em', textTransform: 'uppercase', marginBottom: 4 }}>
                 {t(lang, 'journey').toUpperCase()} {activeJourneyIdx + 1} {t(lang, 'of_word').toUpperCase()} {journeys.length}
               </div>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
                 <div style={{ fontSize: 13, fontWeight: 500, color: 'var(--ink)', flex: 1 }}>{current?.name}</div>
                 <div style={{ display: 'flex', gap: 4, flexShrink: 0 }}>
-                  <button onClick={() => onNavigateJourney(Math.max(0, activeJourneyIdx - 1))} disabled={activeJourneyIdx === 0}
-                    style={{ width: 26, height: 26, borderRadius: 6, border: '1px solid var(--divider)', background: 'var(--surface-2)', cursor: activeJourneyIdx === 0 ? 'default' : 'pointer', fontSize: 12, color: 'var(--ink)', opacity: activeJourneyIdx === 0 ? 0.3 : 1 }}>←</button>
-                  <button onClick={() => onNavigateJourney(Math.min(journeys.length - 1, activeJourneyIdx + 1))} disabled={activeJourneyIdx === journeys.length - 1}
-                    style={{ width: 26, height: 26, borderRadius: 6, border: '1px solid var(--divider)', background: 'var(--surface-2)', cursor: activeJourneyIdx === journeys.length - 1 ? 'default' : 'pointer', fontSize: 12, color: 'var(--ink)', opacity: activeJourneyIdx === journeys.length - 1 ? 0.3 : 1 }}>→</button>
+                  <button aria-label={t(lang, 'prev_journey')} onClick={() => onNavigateJourney(Math.max(0, activeJourneyIdx - 1))} disabled={activeJourneyIdx === 0}
+                    style={{ width: 32, height: 32, borderRadius: 6, border: '1px solid var(--divider)', background: 'var(--surface-2)', cursor: activeJourneyIdx === 0 ? 'default' : 'pointer', fontSize: 12, color: 'var(--ink)', opacity: activeJourneyIdx === 0 ? 0.3 : 1 }}>←</button>
+                  <button aria-label={t(lang, 'next_journey')} onClick={() => onNavigateJourney(Math.min(journeys.length - 1, activeJourneyIdx + 1))} disabled={activeJourneyIdx === journeys.length - 1}
+                    style={{ width: 32, height: 32, borderRadius: 6, border: '1px solid var(--divider)', background: 'var(--surface-2)', cursor: activeJourneyIdx === journeys.length - 1 ? 'default' : 'pointer', fontSize: 12, color: 'var(--ink)', opacity: activeJourneyIdx === journeys.length - 1 ? 0.3 : 1 }}>→</button>
                 </div>
               </div>
               <div style={{ display: 'flex', gap: 4, justifyContent: 'center', marginTop: 7 }}>
-                {journeys.map((_v, i) => (
-                  <button key={i} onClick={() => onNavigateJourney(i)}
-                    style={{ width: i === activeJourneyIdx ? 14 : 5, height: 5, borderRadius: 3, background: i === activeJourneyIdx ? route.color : 'var(--divider)', border: 'none', padding: 0, cursor: 'pointer', transition: 'width 0.2s, background 0.2s' }} />
+                {journeys.map((v, i) => (
+                  <button key={i} type="button" className="journey-dot" onClick={() => onNavigateJourney(i)}
+                    aria-label={`${t(lang, 'journey')} ${i + 1} ${t(lang, 'of_word')} ${journeys.length}: ${v.name}`} aria-current={i === activeJourneyIdx ? 'true' : undefined}>
+                    <span style={{ width: i === activeJourneyIdx ? 16 : 8, background: i === activeJourneyIdx ? route.color : undefined }} />
+                  </button>
                 ))}
               </div>
             </div>
@@ -96,8 +102,8 @@ export function RoutePanel({ route, places, onClose, onBack, onSelectPlace, acti
           {route.description && !hasJourneys && <p className="desc" style={{ marginBottom: 14, marginTop: 12 }}>{route.description}</p>}
 
           <div className="sec-label" style={{ marginTop: 14 }}>{t(lang, 'paradas')}</div>
-          <div style={{ position: 'relative', paddingLeft: 28, marginTop: 10 }}>
-            <div style={{ position: 'absolute', left: 7, top: 10, bottom: 10, width: 2, background: `linear-gradient(to bottom, ${route.color}, ${route.color}30)`, borderRadius: 1 }} />
+          <div style={{ position: 'relative', paddingLeft: 32, marginTop: 10 }}>
+            <div style={{ position: 'absolute', left: 12, top: 10, bottom: 10, width: 2, background: `linear-gradient(to bottom, ${route.color}, ${route.color}30)`, borderRadius: 1 }} />
             {stops.map((id, i) => {
               const place = placeMap.get(id)
               const isLast = i === stops.length - 1
@@ -106,23 +112,23 @@ export function RoutePanel({ route, places, onClose, onBack, onSelectPlace, acti
               const truncated = importance ? importance.length > 80 : false
               return (
                 <div key={id + i} style={{ position: 'relative', paddingBottom: isLast ? 4 : 16 }}>
-                  <div style={{ position: 'absolute', left: -21, top: 3, width: 14, height: 14, borderRadius: '50%', background: route.color, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <span style={{ fontSize: 8, fontWeight: 700, color: '#fff', lineHeight: 1 }}>{i + 1}</span>
+                  <div style={{ position: 'absolute', left: -29, top: 0, width: 20, height: 20, borderRadius: '50%', background: route.color, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                    <span style={{ fontSize: 12, fontWeight: 700, color: '#fff', lineHeight: 1 }}>{i + 1}</span>
                   </div>
                   {place ? (
-                    <button onClick={() => onSelectPlace(place)} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontSize: 13, fontWeight: 600, color: route.color, textDecoration: 'underline', textDecorationColor: `${route.color}44`, textUnderlineOffset: '2px', textAlign: 'left', fontFamily: 'inherit' }}>{place.name}</button>
+                    <button onClick={() => onSelectPlace(place)} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontSize: 13, fontWeight: 600, color: colorTexto, textDecoration: 'underline', textDecorationColor: `${route.color}44`, textUnderlineOffset: '2px', textAlign: 'left', fontFamily: 'inherit' }}>{place.name}</button>
                   ) : (
                     <div style={{ fontSize: 13, fontWeight: 600, color: 'var(--ink)' }}>{id}</div>
                   )}
-                  {timeAt[i] && <div style={{ fontSize: 10, color: 'var(--terra)', marginTop: 3 }}>{t(lang, 'story_time')}: {timeAt[i]}</div>}
-                  {snippet && <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 3, lineHeight: 1.45 }}>{snippet}</div>}
+                  {timeAt[i] && <div style={{ fontSize: 12, color: 'var(--terra)', marginTop: 3 }}>{t(lang, 'story_time')}: {timeAt[i]}</div>}
+                  {snippet && <div style={{ fontSize: 12, color: 'var(--text-secondary)', marginTop: 3, lineHeight: 1.45 }}>{snippet}</div>}
                   {place && (
-                    <button onClick={() => onSelectPlace(place)} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontSize: 11, color: route.color, fontFamily: 'inherit', marginTop: 4, opacity: truncated ? 1 : 0.7 }}>
+                    <button onClick={() => onSelectPlace(place)} style={{ background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontSize: 12, color: colorTexto, fontFamily: 'inherit', marginTop: 4 }}>
                       {truncated ? t(lang, 'leer_mas') : t(lang, 'ver_lugar')}
                     </button>
                   )}
                   {!isLast && segKm[i] != null && (
-                    <div title={kmTitle} style={{ fontSize: 9, color: 'var(--gray)', marginTop: 8 }}>≈ {Math.max(5, Math.round((segKm[i] as number) / 5) * 5)} km</div>
+                    <div title={kmTitle} style={{ fontSize: 12, color: 'var(--gray)', marginTop: 8 }}>≈ {Math.max(5, Math.round((segKm[i] as number) / 5) * 5)} km</div>
                   )}
                 </div>
               )
