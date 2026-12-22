@@ -2,7 +2,7 @@
 
 Mapa interactivo de la Ilíada y la Odisea que trata la geografía del Egeo y el Mediterráneo antiguo como un personaje más: 87 lugares con cita literal y verso, estatus (histórico, semi-legendario, mítico), rutas, modo relato y glosarios.
 
-**En vivo:** https://mundohomerico-mapainteractivo.vercel.app
+**En vivo:** https://mundohomerico.pages.dev
 
 ## Qué incluye
 - Mapa Leaflet con base de pergamino vectorial (costa Natural Earth, dominio público).

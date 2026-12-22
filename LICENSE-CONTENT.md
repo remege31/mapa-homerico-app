@@ -19,7 +19,7 @@ Los textos propios de Mundo Homérico: las descripciones y los relatos de cada f
 - **SA — compartir igual:** si lo adaptas, debes publicar tu versión con esta misma licencia.
 
 ## Cómo citar
-«Rebeca Martínez — Mundo Homérico (https://mundohomerico-mapainteractivo.vercel.app)». Enlaza la licencia e indica si hiciste cambios.
+«Rebeca Martínez — Mundo Homérico (https://mundohomerico.pages.dev)». Enlaza la licencia e indica si hiciste cambios.
 
 ## Asistencia de IA
 Concepto, dirección de producto y edición: Rebeca Martínez. Desarrollo y redacción asistidos por IA (Claude, de Anthropic), bajo su dirección.
