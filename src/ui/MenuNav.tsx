@@ -3,6 +3,7 @@ import type { Place, SelectedRoute } from '../types/place'
 import type { Lang } from '../i18n'
 import { t, LangContext } from '../i18n'
 import { APP } from '../config'
+import { MenuAtlas } from '../atlas'
 import { getTerritoryName } from '../content/territories'
 import { DrawerHeader } from '../panels/InfoCards'
 import { scenesOf, type StoryJourneyId } from '../content/scenes'
@@ -78,6 +79,7 @@ export function MenuNav({ lastPlace, onGoToPlace, onClose, onShowWelcome, places
       <>
         <DrawerHeader title={t(lang, 'app_title')} onClose={onClose} onBack={onBack} />
         <div id="panel-body" className="panel-body-scroll">
+          <MenuAtlas mapa="homerico" bajada={t(lang, APP.tagKey)} lang={lang} />
           {lastPlace && (
             <button className="menu-last-place" onClick={onGoToPlace}>
               <span className="menu-last-text"><em>{labelPrefix}</em><strong>{displayPlace}</strong></span>

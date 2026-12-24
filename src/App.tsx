@@ -3,6 +3,7 @@ import { MapView } from './map/MapView'
 import { Timeline } from './ui/Timeline'
 import { Panel } from './panels/Panel'
 import { MenuNav } from './ui/MenuNav'
+import { TituloMapa } from './atlas'
 import { RoutePanel } from './panels/RoutePanel'
 import { TerritoryPanel } from './panels/TerritoryPanel'
 import { HamburgerIcon, BackArrow } from './panels/InfoCards'
@@ -378,13 +379,7 @@ export default function App() {
   return (
     <main id="app" className={[(!isMobile && !panelCollapsed) ? 'panel-open' : '', !periodsEnabled ? 'no-timeline' : ''].filter(Boolean).join(' ')}>
       <div id="map-ctl-tl" className="map-ctl">
-        <div id="map-title-card">
-          <div id="map-title-line">
-            <h1 id="map-title">{t(lang, APP.titleKey)}</h1>
-            <span id="map-title-desc">{t(lang, APP.subtitleKey).replace(/^·\s*/, '')}</span>
-          </div>
-          <div id="map-title-tag">{t(lang, APP.tagKey)}</div>
-        </div>
+        <TituloMapa mapa="homerico" titulo={t(lang, APP.titleKey)} lang={lang} />
         {corpusEnabled && (
           <div id="corpus-ctl" role="group" aria-label={t(lang, 'corpus_filter')}>
             <div id="testament-toggle">

@@ -8,11 +8,12 @@
 }
 #app { font-family: var(--font-ui); }
 
-/* ─── Título y bajada ─── */
-#map-title-card { max-width: 260px; padding: 8px 14px 9px; border-radius: 10px; }
+/* ─── Título y firma ─── */
+#map-title-card { display: flex; align-items: center; gap: 10px; box-sizing: border-box; max-width: 260px; padding: 8px 14px 8px 8px; border-radius: 10px; }
+#map-title-card .simbolo { width: 46px; height: 46px; }
+.simbolo { flex: none; display: block; }
 h1#map-title { font-family: var(--font); font-size: 21px; font-weight: 500; line-height: 1.2; letter-spacing: 0; }
-#map-title-tag { font-family: var(--font); font-size: 14px; font-style: italic; line-height: 1.35; margin-top: 1px; }
-#map-title-desc { display: none; }
+#map-title-firma { margin: 0; font-family: var(--font); font-size: 14px; font-style: italic; line-height: 1.35; color: var(--ink-2); white-space: nowrap; }
 
 /* ─── Selector bajo el título ─── */
 #testament-toggle { padding: 4px; border-radius: 10px; }
@@ -34,6 +35,21 @@ h1#map-title { font-family: var(--font); font-size: 21px; font-weight: 500; line
 #app .drawer-header-title { font-family: var(--font); font-size: 19px; font-weight: 500; line-height: 1.25; }
 .drawer-close-btn { font-family: var(--font-ui); }
 
+/* ─── Menú: Atlas de Relatos ─── */
+.atlas { margin: 0 0 16px; }
+.atlas-cab { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-family: var(--font); font-size: 19px; font-weight: 500; line-height: 1.25; color: var(--ink); }
+.atlas-cab .simbolo { width: 28px; height: 28px; }
+.atlas-lista { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.atlas-lista li + li { border-top: 1px solid var(--border); }
+.atlas-fila { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 14px 8px 8px; box-sizing: border-box; color: var(--ink); text-decoration: none; }
+.atlas-fila .simbolo { width: 34px; height: 34px; }
+.atlas-fila.aqui, a.atlas-fila:hover { background: var(--surface-2); }
+#app a.atlas-fila:focus-visible { outline: 2px solid var(--terra); outline-offset: -2px; }
+.atlas-nombre { flex: 1; font-family: var(--font); font-size: 16px; font-weight: 500; }
+.atlas-estado { font-family: var(--font-ui); font-size: 14px; white-space: nowrap; color: var(--ink-2); }
+a.atlas-fila .atlas-estado { font-weight: 500; color: var(--terra); }
+.atlas-bajada { margin: 8px 0 0; font-family: var(--font); font-size: 14px; font-style: italic; line-height: 1.35; color: var(--ink-2); }
+
 /* ─── Menú ─── */
 .menu-section-label { padding: 0; border: 0; font-family: var(--font-ui); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
 .menu-section-label svg { display: none; }
@@ -48,9 +64,11 @@ h1#map-title { font-family: var(--font); font-size: 21px; font-weight: 500; line
 .cx-sub { font-size: 14px; color: var(--gray); line-height: 1.5; margin: 0 0 14px; }
 
 @media (max-width: 768px) {
-  #map-title-card { max-width: 52vw; padding: 6px 12px; }
+  #map-title-card { max-width: 52vw; gap: 8px; padding: 6px 10px 6px 6px; }
+  #map-title-card .simbolo { width: 24px; height: 24px; }
   h1#map-title { font-size: 18px; }
-  #map-title-tag { display: none; }
+  #map-title-firma { display: none; }
+  .atlas-fila { gap: 8px; padding-right: 8px; }
   .testament-btn { min-height: 44px; }
   #app .drawer-header-title { font-size: 18px; }
 }

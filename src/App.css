@@ -207,9 +207,7 @@
   #search-dropdown { width: 220px; }
   #map-ctl-tl { left: 8px; flex-direction: column; }
   #map-ctl-tr { right: 8px; }
-  #map-title-card { max-width: 190px; padding: 6px 10px; }
   #map-title { font-size: 16px; }
-  #map-title-tag { display: none; }
   #map-ctl-bl { bottom: 90px; left: 8px; }
   #app.no-timeline #map-ctl-bl { bottom: 12px; }
   #topbar-lang .topbar-lang-btn { padding: 0 6px; }
@@ -223,7 +221,6 @@
   /* 2d.2 — cabecera sin solapes */
   #map-ctl-tl, #map-title-card { max-width: 40vw; }
   #map-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  #map-title-desc { display: none; }
   #topbar-search-wrap { width: 34vw; min-width: 96px; }
   #topbar-search-wrap:focus-within { width: 60vw; }
 }
@@ -276,10 +273,7 @@
 #map-ctl-tl { left: 10px; flex-direction: column; }
 #map-ctl-tr { right: 12px; }
 #map-title-card { background: var(--surface-float); border: 0.5px solid var(--beige); border-radius: 10px; padding: 8px 14px; box-shadow: 0 1px 5px rgba(60,48,32,0.18); max-width: 260px; }
-#map-title-line { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 #map-title { font-family: var(--font-ui); font-size: 18.5px; color: var(--ink); letter-spacing: 0.02em; }
-#map-title-desc { font-size: 12.5px; color: var(--gray); }
-#map-title-tag { font-size: 12.5px; color: var(--gray); font-style: italic; font-family: var(--font-ui); line-height: 1.4; margin-top: 2px; }
 #map-ctl-bl { top: auto; bottom: 96px; left: 10px; flex-direction: column; gap: 8px; }
 #app.no-timeline #map-ctl-bl { bottom: 12px; }
 #map-ctl-bl .layers-card { width: 190px; box-sizing: border-box; }
@@ -545,10 +539,10 @@ h1#map-title { margin: 0; font-weight: inherit; }
 /* sin hueco en la fila superior: baja debajo de las pestañas */
 @media (max-width: 880px) { #support-link { top: 160px; left: calc((100% - var(--panel-w)) / 2); } }
 @media (max-width: 768px) {
-  #support-link { top: 108px; left: 50%; font-size: 14px; padding: 0 16px; }
+  #support-link { top: 118px; left: 50%; font-size: 14px; padding: 0 16px; }
   /* los cajones son translúcidos: se oculta para que no se lea a través */
   #app:has(#panel.drawer-open:not(.story-sheet), #menu-drawer.drawer-open) #support-link { visibility: hidden; }
-  #load-error { top: 160px; }
+  #load-error { top: 170px; }
 }
 @media (prefers-reduced-motion: reduce) { #support-link { transition: none; } }
 
